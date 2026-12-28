@@ -6,6 +6,8 @@ Versão atual: **0.17.2** (28/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 997
 - App do CurseForge: [O_Abismo_CurseForge.zip](https://github.com/mis-nono/o-abismo-pack/raw/main/completo/O_Abismo_CurseForge.zip)
 - App do Modrinth: [O_Abismo_Modrinth.mrpack](https://github.com/mis-nono/o-abismo-pack/raw/main/completo/O_Abismo_Modrinth.mrpack)
 
+**Já joga com o pack 0.17 ou mais novo?** Não precisa reinstalar: baixe o [abismo-atualizador.jar](https://github.com/mis-nono/o-abismo-pack/raw/main/completo/abismo-atualizador.jar), ponha na pasta `mods` do pack e abra o jogo. É só uma vez.
+
 **Depois disso** o pack se atualiza sozinho: ao abrir o jogo aparece uma janela com as novidades e o botão Atualizar pack.
 
 ## Novidades
