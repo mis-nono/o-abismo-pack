@@ -1,8 +1,8 @@
-EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0Dl3QBg==
+deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+XHlOaAg==
 {
 "formato": 1,
-"serie": 3,
-"versao": "0.17.3",
+"serie": 4,
+"versao": "0.18.0",
 "minecraft": "1.21.1",
 "neoforge": "21.1.268",
 "completo": "https://github.com/mis-nono/o-abismo-pack",
@@ -11,6 +11,22 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 "https://cdn.jsdelivr.net/gh/mis-nono/o-abismo-pack@main/"
 ],
 "novidades": [
+{
+"serie": 4,
+"versao": "0.18.0",
+"data": "28/12/2026",
+"itens": [
+"Livro de missões novo, com uma pasta para cada camada.",
+"Dá para formar uma party com outras pessoas pelo próprio jogo.",
+"Cenas de viagem refeitas entre o Vale, os Jardins e as Minas.",
+"Os Jardins Submersos têm mapa, plantas e luz novos.",
+"Itens do servidor redesenhados em 16x16.",
+"Opção de movimento reduzido em Acessibilidade.",
+"O jogo ocupa uns 500 MB a menos de memória: animações e modelos agora só são abertos quando aparecem.",
+"As folhas escondidas dentro das copas não são mais desenhadas, o que alivia a placa de vídeo.",
+"Seus mundos, mapas, opções e mods próprios ficam como estão."
+]
+},
 {
 "serie": 3,
 "versao": "0.17.3",
@@ -181,6 +197,26 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 ],
 "modo": "inicial",
 "desde": 1
+},
+{
+"caminho": "config/modernfix-mixins.properties",
+"tamanho": 135,
+"sha512": "007dd3437eee1a655a58bdb1caa46d61c1712a2f7f7a5f772aac02e08d6604bb5b71909087beb3fdc3b762c18d129ac19e96b3ee4c14ff27c756cbe87585831d",
+"links": [
+"arquivos/007dd3437eee1a65/modernfix-mixins.properties"
+],
+"modo": "inicial",
+"desde": 4
+},
+{
+"caminho": "config/moreculling.toml",
+"tamanho": 64,
+"sha512": "e279989c9678a5f5f276e7b808f37696cd59ad52f112be05574bae5e648eab2c48f646e79d4621ca676fed5b1fc43b794228ff02f54a228ec9c2db92ba1a9eda",
+"links": [
+"arquivos/e279989c9678a5f5/moreculling.toml"
+],
+"modo": "inicial",
+"desde": 4
 },
 {
 "caminho": "config/mutantmonsters-common.toml",
@@ -451,12 +487,12 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/block/mineral_01.png",
-"tamanho": 6217,
-"sha512": "b9f2d39acb08ad230afe06ea5b76103485fd8924a446467aec2f95bbfd2b956719cec6f044e814fc536190a5d73dc7624dfc35d47c6bfd4e086c0b0d401c4da8",
+"tamanho": 576,
+"sha512": "72ac1cd4bcb29e9317d15908b9e146dc41feae3a4cf0ef2384b19da06467509062ea710d0aba55e3a4d1ad116b2e7aa41b0a272cacfbb3eb873016af86f15ee5",
 "links": [
-"arquivos/b9f2d39acb08ad23/mineral_01.png"
+"arquivos/72ac1cd4bcb29e93/mineral_01.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/block/mineral_02.png",
@@ -560,20 +596,20 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 {
 "caminho": "kubejs/assets/abismo/textures/block/mineral_14.png",
 "tamanho": 6254,
-"sha512": "c4a554467bb726dc6a8b7465f81e82c2845b96299927eba46ffa573b02ee98b75ed98273e2a1fb0300280f1133997142b38df0c190e9de58031e35532536f1e8",
+"sha512": "aa5c0a10450091e9fac91fe5999b26d4ca780863fdc772d3af3fcb4ec71fef87a9fdd6c5ee182e0701d2b29e63200ce50b763f59486e0bc72f6c2084edee2614",
 "links": [
-"arquivos/c4a554467bb726dc/mineral_14.png"
+"arquivos/aa5c0a10450091e9/mineral_14.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/block/mineral_15.png",
-"tamanho": 515,
-"sha512": "76697bda261559a693058da6a182ff3b61475230217b172edeb97e5c9c591be3734c1d543c977503d861b91564e02145c16e476a3a53593b70c6094b1fa63b61",
+"tamanho": 6285,
+"sha512": "ec623ebbdf3f14566c6b3b0520865d2cd45221f8fe21552217a891c126d43ccc71196866b061734d09c147ed8620a8e659dc7e77ec63abfef5a665e02d70b1eb",
 "links": [
-"arquivos/76697bda261559a6/mineral_15.png"
+"arquivos/ec623ebbdf3f1456/mineral_15.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/block/rocha_salina.png",
@@ -613,57 +649,57 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/ampulheta_gravitacional.png",
-"tamanho": 7056,
-"sha512": "51367c8d61f8c33b6e127155a596da0e697f0cb39b3561d30979b4709421f82531942fa75f39c341a9992804c7db44686e96385a2f4e2f54a5d503bbea27052a",
+"tamanho": 544,
+"sha512": "3cb9b611c6e7b8faf56f64e67b575a39105389d044c0b2895f040aca1710ea5f4c9856a55996dec7c3460095bc065881dd4615e225a19d1c821282b64fa1e36f",
 "links": [
-"arquivos/51367c8d61f8c33b/ampulheta_gravitacional.png"
+"arquivos/3cb9b611c6e7b8fa/ampulheta_gravitacional.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/aspecto_da_origem.png",
-"tamanho": 6528,
-"sha512": "58164b453a4bd0b13c614edd9c73e48000161dcbd14c287be3d2c61ff62a38003c87caeceefe9a7fabed5629e23a79174b72678bd8ac442277b8683fff66985a",
+"tamanho": 397,
+"sha512": "9cf1db52e1ea1858c86bd9852cffb7e56689320bf8a81a17bf0da4cedbf1856bdc7f1f4bfdede9e0c383cd304818b324b02c0863f72468a61ef6807e3e15991f",
 "links": [
-"arquivos/58164b453a4bd0b1/aspecto_da_origem.png"
+"arquivos/9cf1db52e1ea1858/aspecto_da_origem.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/astrolabio.png",
-"tamanho": 6687,
-"sha512": "ee725619ecb925fa34563ebdc7f50f90da8c5953047e15b1eed9866330cacaebf1038c4e7098af8568c3c0124cb47697bf3199cfcdb1805883d83c5bf1805358",
+"tamanho": 485,
+"sha512": "2e7f74629e802c88f7a07aba97c1581b8501f584ca32f2c30c7f6624e043727fc06a639e4ff58e1f01fdac3b83067206abf4a8e1637a9059a82201391cc5845f",
 "links": [
-"arquivos/ee725619ecb925fa/astrolabio.png"
+"arquivos/2e7f74629e802c88/astrolabio.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/aurita_colossal_barra.png",
-"tamanho": 1020,
-"sha512": "f06fcef13acafe8736b0bb6181ed1ec6b59a19e22c6c2b20636d5d332f84f39d6202a414f48b6e98128ba6b5c7337eee2430cc7dbc1a627da28a90213a9eb8c3",
+"tamanho": 477,
+"sha512": "08eb38337a73fde2b767dd386826dcf57bc85f518d52a2d7adae3a274dfe47bbe7239d6f87a5638a7cad4f12f13e957c8a631bf362fba861d87c0fd9d36778f0",
 "links": [
-"arquivos/f06fcef13acafe87/aurita_colossal_barra.png"
+"arquivos/08eb38337a73fde2/aurita_colossal_barra.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/aurita_colossal_bruto.png",
-"tamanho": 1143,
-"sha512": "d5df7f7abfdaf0f93b3848008157ababdfe6ebbafb6421be043f10e068a1e277726fdf622abb0b91f9bebb915e26537737bd65c1d0264c74112ee3576d651434",
+"tamanho": 573,
+"sha512": "0ee985a089d778df41d5c0294fb24bd0c7f5b5bf65e2302c813b5282a989f4e799e472df0db7884c352435cddf1917d0c21b91f170c5b36baa256bf008e63ce3",
 "links": [
-"arquivos/d5df7f7abfdaf0f9/aurita_colossal_bruto.png"
+"arquivos/0ee985a089d778df/aurita_colossal_bruto.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/aurita_colossal_po.png",
-"tamanho": 860,
-"sha512": "89976f3c0ab2296b6445741b9987e9d5f8b0fcc72a5166efec0cd08df8bea2bb58e8b9cfa38dc47433640a4704bfe2975c168d5ca6573725e8e10e5116b884fd",
+"tamanho": 412,
+"sha512": "837bebd997130998e72fde873105915c9012d605eb26e2dd2f44ac660dd932980938b19a3628df441f2cbfdb8813aab683e834ac67f23f7d4ffb4254d0e29cc8",
 "links": [
-"arquivos/89976f3c0ab2296b/aurita_colossal_po.png"
+"arquivos/837bebd997130998/aurita_colossal_po.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/barometro_das_mares.png",
@@ -685,12 +721,12 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/blindagem_colossal.png",
-"tamanho": 1004,
-"sha512": "69e3df24f6433a793144ad097104ccd6b30db8877138b52bca2b98a58d7d148828470215dd2e9b1037d728f4dd0c08356c0fd929e4f4946e4ae53b50efdc4801",
+"tamanho": 486,
+"sha512": "ac5f2ab28f2f748c2bc3c0af181106cae1a2a7e5911b8441c0f0d8ee6945cbdb5b22ac50ee0da2e373ff4aa0f4823b078b4920c64ced822dcd3ab9e15818a280",
 "links": [
-"arquivos/69e3df24f6433a79/blindagem_colossal.png"
+"arquivos/ac5f2ab28f2f748c/blindagem_colossal.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/blindagem_final.png",
@@ -703,57 +739,57 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/bobina.png",
-"tamanho": 1240,
-"sha512": "1f830ea3beee3b5b7b31209fd5d9a6a9d17aff25985f9f8f8476a197f2b630314b43f1b71175411cd180ab07ca489b14946f3017cbea2638f6b60d9b0c31727e",
+"tamanho": 6003,
+"sha512": "e764e6f9475716c7cc7155ad1a789211f0a5d4d8e8b390f3fa699ea5610b99610be6f1cb8c2bceebae6ce8ac4cb4f70a2a7a5cd264761043d30cacd17f65e1b5",
 "links": [
-"arquivos/1f830ea3beee3b5b/bobina.png"
+"arquivos/e764e6f9475716c7/bobina.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/bucha_glacial.png",
-"tamanho": 15242,
-"sha512": "57bae28f447137955b0fd7c9a67c7efdd026c6d8485e8fd20cb4ddedd4ab4a4e9117d828b8c0eee74f4a6b252ff27c6e214ac70b47ae66bd935ec9d5827709bf",
+"tamanho": 440,
+"sha512": "6221e5a30f50e2d48e65d314e5c6975cc94e07a3d1a45722276e449ea8fa3505939d72d6db50205bbdef9bcbd7c67160973bff54a4595d4edf82f4f2a9752ee8",
 "links": [
-"arquivos/57bae28f44713795/bucha_glacial.png"
+"arquivos/6221e5a30f50e2d4/bucha_glacial.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/bussola_das_fendas_desperta.png",
-"tamanho": 19060,
-"sha512": "b537ef475c7b7ed887f5e0b05b0d1ed3201236a870db8dbcc5d689e279f46bfb7bdbbdb883663b303e8422cb413f5cd48715c87cb8c21872c44ff1c62f72e9c8",
+"tamanho": 475,
+"sha512": "bd26ea58872616414a564ec66c5db554de1266083b32103f44496f0b97291e515aeaa77464ebbc48e10c7e363e94ebc4292ef248706339963e4b07d19960886d",
 "links": [
-"arquivos/b537ef475c7b7ed8/bussola_das_fendas_desperta.png"
+"arquivos/bd26ea5887261641/bussola_das_fendas_desperta.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/bussola_das_fendas_dormente.png",
-"tamanho": 17339,
-"sha512": "6d4b7b9168017e8413dd894c26ca69b53a6eb7bc4bcce9b0f03541acdb1b0a5964159848a397aa512c66773ee0018f117ffd60ebf3bc1727a644d97e2f7dfce7",
+"tamanho": 494,
+"sha512": "8a443f27c1e8394a0bb8f24c8cc21d40701654cf5d1bb3a5e91681abffd0acffb363f6e4270264552e0d517b557c7950c26548a25a653394ad0c9fa0c7157756",
 "links": [
-"arquivos/6d4b7b9168017e84/bussola_das_fendas_dormente.png"
+"arquivos/8a443f27c1e8394a/bussola_das_fendas_dormente.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/cadinho_do_fundidor.png",
-"tamanho": 6439,
-"sha512": "6eb34b32c14dee95ecd5965e41feb4516df2a1cd535d9cb5e37f362a66326d5a9898090ee61330aad64efa52481b64c856c4686f9de545b7fd57f358f52c3565",
+"tamanho": 405,
+"sha512": "3c1a82f393e2cd3fe2808f5990d8e6db936508c0c9a3cde98459b238f2fa85d5f5ca56a484455950ad7b11db0b660a63618856e65a5790ef2e18252510aace66",
 "links": [
-"arquivos/6eb34b32c14dee95/cadinho_do_fundidor.png"
+"arquivos/3c1a82f393e2cd3f/cadinho_do_fundidor.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/cal_viva.png",
-"tamanho": 956,
-"sha512": "0ac406eba28d6781912cbdb159df3e0e7a7d2c790b2c4087279658b439fb6bab50da04aad7b9952e176cbbff59b22f0f3ef10a3d4ddd37483b3efa5ccbb584a3",
+"tamanho": 291,
+"sha512": "9e01ea1df99accbf739ec6ac6c49c60bfab523d063dbd8b62d18d369b8a3a0bd07011a6cb94ab267e03e7c811bfe9fb0ad5443a5853c9845257f07c4bf31478b",
 "links": [
-"arquivos/0ac406eba28d6781/cal_viva.png"
+"arquivos/9e01ea1df99accbf/cal_viva.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/camisa_pressao.png",
@@ -766,21 +802,21 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/capacitor_de_emergencia.png",
-"tamanho": 6195,
-"sha512": "07748c954d4896afa6779420e83f8f6c81c355d6f354ac3d5fb642ecba724f88dbf62b14b04538916c2ab0ccb670b64027963f9dece4839632d3c4a6e4194bed",
+"tamanho": 317,
+"sha512": "4530234852723880ae2e0aa8ee95021e5f463da8885a091b07f52a01bf539a5567049b29cec4b9d9734d383fb1e5fc7f1b6f3c27889bf7f83b8dff3989e48bb7",
 "links": [
-"arquivos/07748c954d4896af/capacitor_de_emergencia.png"
+"arquivos/4530234852723880/capacitor_de_emergencia.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/ceramica.png",
-"tamanho": 1246,
-"sha512": "c9c6ee9dced08e6f0b48c304a9e0f82b34fd3dc8cf2f4d7975fd41491c9d0f722ed7e381ce3fbc7e229830794b039c6a4121f65a161e6a006bf6a267cd1407aa",
+"tamanho": 6008,
+"sha512": "775fa2f70bbe07319f75ad6ea8da4621d7ef5873ee55f410be080a7afe00f271b25121ae60db8f8c7f56a90c0b72f5cc03ff9e38e70f3b2cd85a2a3468ee3bd0",
 "links": [
-"arquivos/c9c6ee9dced08e6f/ceramica.png"
+"arquivos/775fa2f70bbe0731/ceramica.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/chassi.png",
@@ -793,12 +829,12 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/condutor.png",
-"tamanho": 452,
-"sha512": "8a1333e1b047ec95a0fbffee8f0cd688e21411d0aa72a60cc49c6e37bcf518b661c1a0b48def23646558ed63dbe7dc74aaccc9601a50a9786824b438d9be6e97",
+"tamanho": 274,
+"sha512": "0ce7a771d36df92c8aab33f094fe96dabd8b858ef551b55b39c389c7009d833b25d1b4b318b9c8f086a468b6406f9fa0529c2887e0dfa4897b588fae218548ee",
 "links": [
-"arquivos/8a1333e1b047ec95/condutor.png"
+"arquivos/0ce7a771d36df92c/condutor.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/coracao.png",
@@ -811,30 +847,30 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/diapasao_desperto.png",
-"tamanho": 544,
-"sha512": "1e969c3a868f7761b80917052c517a62d5518b53c29c32d9640520927400bf134801298996f82376fe35c9fb0012084d9a3e8f6393cbc4a3a7788d65b0ad3d0e",
+"tamanho": 279,
+"sha512": "6b57a3b55f5407cb37e26eaf73a78b3b8f5081aad80efddfd084ddbcba6d904cd7963598358bbb448b663a7ab9d0cfaf08b7e701fc2f2c50adc8e7befb9cab71",
 "links": [
-"arquivos/1e969c3a868f7761/diapasao_desperto.png"
+"arquivos/6b57a3b55f5407cb/diapasao_desperto.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/diapasao_dormente.png",
-"tamanho": 400,
-"sha512": "65b3b31345924ac2c3735b51c43a6b08f842a813773c9f464a6db014135aa6c576c78ab33353a9b2774fa464bddbce9c62c3c8ee2ee7362b2f8684f5dc5ec70b",
+"tamanho": 234,
+"sha512": "aaab8abcf91bb6525aa86eb2805caed7b08bb3900528ec42ace24ebb4df61aaffc5dcf1c097b26c0b21d760c217b3f9f54933c3a1bb5f4ad98179a737da90296",
 "links": [
-"arquivos/65b3b31345924ac2/diapasao_dormente.png"
+"arquivos/aaab8abcf91bb652/diapasao_dormente.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/diapasao_mudo.png",
-"tamanho": 6299,
-"sha512": "57aa5a061ed3520aea6b399380f55d67d3dc20e5dd76f6397a9e3cba63a4ee7700140ff14bea427249b53447fc438c9d92f47921a447cd8bba6f115f299df9db",
+"tamanho": 232,
+"sha512": "62ac8874342e1de481b082528e8523dac063f1fb671ec36670c3499294fa2db5a84ea7783cc925d15d359b39275b41fae77aafac52812fb20f329e0064f67043",
 "links": [
-"arquivos/57aa5a061ed3520a/diapasao_mudo.png"
+"arquivos/62ac8874342e1de4/diapasao_mudo.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/disparador_naval.png",
@@ -856,21 +892,21 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/encomenda.png",
-"tamanho": 7274,
-"sha512": "105ae5bc7c535b5ee543425bf1dee5e0270732c55ca520840d4091c4f9848e48852f5e5a95980a552c08faf19cfbfa0027ac900742927c12aa9e33e9080b0a39",
+"tamanho": 412,
+"sha512": "27207cddc8f378cc6592d94ee015189dc54fed0dc5ac399bd11d62561623852754da87b432d1d61b803baa13f22dc92fdd4a407804947c54a6cea96133575e37",
 "links": [
-"arquivos/105ae5bc7c535b5e/encomenda.png"
+"arquivos/27207cddc8f378cc/encomenda.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/espelho_da_duplicidade.png",
-"tamanho": 6816,
-"sha512": "9a8833abe0545f4895044a815922bb03aaf0fcdd571c5b18e59a203fe368a5094e66b6c64c91c9a248493aec560260a1961fec4b54754de7fd11ff4976e36a64",
+"tamanho": 499,
+"sha512": "db43718d945c285e05e97e950fad99ce2474530fd824d3b77f694d39425d53adc8804cdb18a336b7bf0e890e591362686e31a3b076900bbc6349096d5100a0b7",
 "links": [
-"arquivos/9a8833abe0545f48/espelho_da_duplicidade.png"
+"arquivos/db43718d945c285e/espelho_da_duplicidade.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/espinela_pura.png",
@@ -883,12 +919,12 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/estabilizador.png",
-"tamanho": 6283,
-"sha512": "47f2c14b2b48983a264ef47a2f56018b572159b54992f4e81f9563973042ddb01f427f5d44c2cc5582d36e24a60d3a64b32f0e0f121f05bdb772e564b88fa31d",
+"tamanho": 372,
+"sha512": "98666de3bed384a59cdb64b9a3641441bd058985c79df82beecc4589e4febba02f8d01d57067a6a58711a9d2c23f191d3e817ca6eaa13d50eadc574a7b152d5b",
 "links": [
-"arquivos/47f2c14b2b48983a/estabilizador.png"
+"arquivos/98666de3bed384a5/estabilizador.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/fio.png",
@@ -919,165 +955,165 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/fulgarita_barra.png",
-"tamanho": 994,
-"sha512": "30c6836cf7e6420db6de3cf12cc7a69f47d9ea1914bf2d542c4f53b328cd040317ef350c2ddc3855b4061303523f7f94afc4a2bf9fddb3dcc5ae3e6d9a112fd2",
+"tamanho": 487,
+"sha512": "ca62221c3bc98b8212c818a908227098f7eb933b78dfded02b484b0e32bd20570ec78ed051380e212f5877991cb383caa53c352f8682975acf537dbfe342b45c",
 "links": [
-"arquivos/30c6836cf7e6420d/fulgarita_barra.png"
+"arquivos/ca62221c3bc98b82/fulgarita_barra.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/fulgarita_bruto.png",
-"tamanho": 1130,
-"sha512": "f7f21ef9f069e95619383595e4615248dee82b85c23a5c51f3424943e6bb42e314d7c18f6d704024091e0a835e50e09e3fdb7ed6c280f819bcfadce4a62db101",
+"tamanho": 545,
+"sha512": "dc6f1e6715be16a9451b0f14edfc6abde8820061197f8bcaac99e94a0197f64299948eead3e7190c88edaf412caef25669d958f6b837a06be4f4ded9290a4779",
 "links": [
-"arquivos/f7f21ef9f069e956/fulgarita_bruto.png"
+"arquivos/dc6f1e6715be16a9/fulgarita_bruto.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/fulgarita_po.png",
-"tamanho": 860,
-"sha512": "8d8e1a8718fe51ccd558642ef71b36a9007e2a7e9fcb0814da620970d0f01fff14f40414be045125d6266333b2f4a81fff0d06c5809e6d9ef400792814c30bb7",
+"tamanho": 431,
+"sha512": "3c01229925bf090900f1c86bf48cd7d50bc91e387bee68f5b31299985f9524df2104f61d6ef62c7ba4b8ad64797d2d77833030a633906da184d80100c7fb9ca9",
 "links": [
-"arquivos/8d8e1a8718fe51cc/fulgarita_po.png"
+"arquivos/3c01229925bf0909/fulgarita_po.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/gravitita_verde_barra.png",
-"tamanho": 6803,
-"sha512": "75e79ffa1facc7930fb8485228d1fca71f0f3af28342e3773f94c7b7aa7bcf7c8a5b126d28b6d58dd719f85fa823cdd7b48f02dca7722b2b773fcd234df93f1f",
+"tamanho": 497,
+"sha512": "8bd299e6a352c49ec3a05681d3eaa3600a94a1a42b9e1fb31c0329a33d4557f21661917ce3ae7e9a11a696e00689d348230b815e2064ab4030bb450e1888b6ff",
 "links": [
-"arquivos/75e79ffa1facc793/gravitita_verde_barra.png"
+"arquivos/8bd299e6a352c49e/gravitita_verde_barra.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/gravitita_verde_bruto.png",
-"tamanho": 6981,
-"sha512": "3ba69f089a9e6d59f8b15f97b7dbc04ab13b5a2e67d4a418227698844e7b6d0542d2c2799c3c88cb198cff3e06bb846236bf37a358ce3fa540cea6fd42057fa4",
+"tamanho": 533,
+"sha512": "d71638b9a75b8bea369e022bc7dde2dd20a0439ca8c2cae0850916bed1502e38c2e1f7d5cb7a3c2fd1ee230eb9a37bc8347e0de32d0b12dca572320289ab1cfc",
 "links": [
-"arquivos/3ba69f089a9e6d59/gravitita_verde_bruto.png"
+"arquivos/d71638b9a75b8bea/gravitita_verde_bruto.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/gravitita_verde_po.png",
-"tamanho": 6614,
-"sha512": "a080164803e1e0dcc35f9ec5f5fa1c0d77c334554ccdb1b0b10a99d249af7cb1c34d3323a03133f1e14efa06088e0a591b7874d1383a1a3ff66a0cd67e6ba552",
+"tamanho": 407,
+"sha512": "a08032be38cbfc61a888ba72ed1bdf0bbe8961ff1f6945318283feee45d0af58972b23a9ebaf57f1bb3169f18f19083d6276e79b38c1d4b49a70faaeb58c3e12",
 "links": [
-"arquivos/a080164803e1e0dc/gravitita_verde_po.png"
+"arquivos/a08032be38cbfc61/gravitita_verde_po.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/grimorio_do_eclipse.png",
-"tamanho": 6621,
-"sha512": "7e43d13d8882c2edbff7f603ecebe6755ae19da701dec75e07facd00571c3b3441c933c2fc32eafe96d1f863c626a7e831b5385ff35e935b124dac89eba172f2",
+"tamanho": 433,
+"sha512": "fad11ff549572252279442b9fabad73c7d3e1e2cae0060a0bb0e137b0ec10d6bcc499a92478361d247ab3f25361c97cfbabd5cd3e43f899e77e5f8bc27bbbb30",
 "links": [
-"arquivos/7e43d13d8882c2ed/grimorio_do_eclipse.png"
+"arquivos/fad11ff549572252/grimorio_do_eclipse.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/isolante.png",
-"tamanho": 1057,
-"sha512": "25cd5c3b858888c0780ed8fde2453d9ef24cc89a7d07dabf2b8e6132cc479fc57489e7e546b7aa019c71509b72bbc78b8d00918be94d5c35f37f174605f0b9dc",
+"tamanho": 5971,
+"sha512": "512e5441abc378f56c73aa3aaba271a67a58dae94c06bba7e36a8d44d12b35abd22a0e908291ff179d75a8c7a43a2b20140823cbd4ba28371e9441cfca04e549",
 "links": [
-"arquivos/25cd5c3b858888c0/isolante.png"
+"arquivos/512e5441abc378f5/isolante.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/junta_de_alivio.png",
-"tamanho": 6482,
-"sha512": "96986370fdfd2c8a82302e98a50b663cfb04c4dbba5f4345ac09d75acfb389b5114fd784616f9b0a3983372bf7c85051f3064d9747aac11d69256e040eef51ea",
+"tamanho": 466,
+"sha512": "e8f6a86a131dc502a6c6982116664534ca1d5b68851dba8d84b617d4501b26fb73a0898c0bd7d5cabafd069961a34d18676fed3c723c816c012c872659317cd0",
 "links": [
-"arquivos/96986370fdfd2c8a/junta_de_alivio.png"
+"arquivos/e8f6a86a131dc502/junta_de_alivio.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/lente.png",
-"tamanho": 1263,
-"sha512": "477fe0f5f40fa7e465111cd4b06c01e1f0822caa739b906173dd4869d54726119d8b5e476cfd16d9e0fa39901bd51e087dc7f982f8dd276f502ab98fcc2f4047",
+"tamanho": 6040,
+"sha512": "f3d4d0df24d545ef3f17bdbbe1d0ca9b95bfa52be61da14e83677b87949ec9d32e0d09eb7b37a92a0ffb08263f0177dc0c83d7cc05d49b41a28373451a589c76",
 "links": [
-"arquivos/477fe0f5f40fa7e4/lente.png"
+"arquivos/f3d4d0df24d545ef/lente.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/lente_de_sal.png",
-"tamanho": 6650,
-"sha512": "18455f8f592bacb4fd6f193c9817aebe6cdc20e4d1c684a8f8ee531880283b5445a9ba38bb4db7d8ee60b159d8e644c12fcdf9043993d58190a60ffd047948aa",
+"tamanho": 449,
+"sha512": "4b8547cc6468e3f03b49dfb864c3da26ac345fdbd3b07e611ff5a01bfa27ad4a1ac93cfdc3803f9786446fa4d92b84ab448f46f1d42b68d144649e905887fa03",
 "links": [
-"arquivos/18455f8f592bacb4/lente_de_sal.png"
+"arquivos/4b8547cc6468e3f0/lente_de_sal.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/mancal.png",
-"tamanho": 1195,
-"sha512": "7a2243c2a26214e1e9d0ebce31ba1776d22c04cd9cbe31f7a70b89c39350e6a0325f72825f7ad439feee0fc685a1489b62805bc2c7f220f83edca2a0d8eac802",
+"tamanho": 6056,
+"sha512": "2eb09f47b725f9db34bf9dabeb6ca47ead918c2ec2c67872ebc202a9aa6fffd98264acfee9df85cfb1727402c221907c1b23a6dcd66d39b85ab65d71f56dd647",
 "links": [
-"arquivos/7a2243c2a26214e1/mancal.png"
+"arquivos/2eb09f47b725f9db/mancal.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/marca_agulha.png",
-"tamanho": 12726,
-"sha512": "b26858e7b64411c7c50ee06bff1eb5fbc4ec6108ada04b307c9960504e3da00992faba5dcf60079b7689c8d533a0da9d8ae1e1a75f1f6befd60005e88da94f6b",
+"tamanho": 314,
+"sha512": "be23019ea7548be30324c63c2722de19ac07467e339ff5208700bfa5153359ccdf40f92fbc87ec56280885d5dd6f8241d46fb12f7cbd9e8b520e3a38baa45efd",
 "links": [
-"arquivos/b26858e7b64411c7/marca_agulha.png"
+"arquivos/be23019ea7548be3/marca_agulha.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/marca_da_caca.png",
-"tamanho": 14626,
-"sha512": "1c993f251e0a6cd1b54747b9e339b879c1352f7ceb6610f1c2d407616b9d94a4659fd399565b2f08267891e96b32e4a2d8893f220ddead10ffbad65be524cfce",
+"tamanho": 411,
+"sha512": "77d8f6c3d787bbf78e48eb585fe6faa3dd65bc6de0553f4883f25affcaa60065c88460858bb32eec5d2f2622d35314afd993cd82c0254ec129ab598eba48e12b",
 "links": [
-"arquivos/1c993f251e0a6cd1/marca_da_caca.png"
+"arquivos/77d8f6c3d787bbf7/marca_da_caca.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/marca_fenda.png",
-"tamanho": 17826,
-"sha512": "f96f625f95b3406307c9b608680c8e9eb5d0de746008d990684f68aadf66564bdd576553baab244077629d0ea447bc1d787bc1f2e5532fdba1cf2ef3e0dceb92",
+"tamanho": 460,
+"sha512": "34eb27134b7fe610cb387e251dd29c964c979fe16311f7e4e1011a3d2b7ccb234ab0d72397e556afc0f1b413081fa598c75173764e871bb589b6b61b23166b0f",
 "links": [
-"arquivos/f96f625f95b34063/marca_fenda.png"
+"arquivos/34eb27134b7fe610/marca_fenda.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/marca_onda.png",
-"tamanho": 13777,
-"sha512": "632056c82e2325745f4b81ad586dd15a2b812815df4deb23eb675f17507665d8b71e663caadaa24cdc39eb2315c8717e9c4733a1add60eaf816c2c29cb88dbbf",
+"tamanho": 349,
+"sha512": "f7af6f0deaba969f109c01281be8ce3fa0bca864cf59813361e80e89596ff6223845844dfc5f7b5e008b930dd16fe8319e0de2ba8bc6c4272e59c6b161506c15",
 "links": [
-"arquivos/632056c82e232574/marca_onda.png"
+"arquivos/f7af6f0deaba969f/marca_onda.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/martelo_sismico.png",
-"tamanho": 6512,
-"sha512": "edb94047b933c4b192bad30e3c66bfe8d65e958b2516d81fd3c689768cab7adc6eb96b1bd392c25f05118503072fc5bed8d83635327f71a38d626f0c54e8f230",
+"tamanho": 444,
+"sha512": "3922e45b5bcd6a7cb8b47fad46b446f00239f8dc72d0045f2e3592fce73ffd1a65587a467c25ad97f58f2627fcccee0b0277b5632daf510ad50214359ee0adef",
 "links": [
-"arquivos/edb94047b933c4b1/martelo_sismico.png"
+"arquivos/3922e45b5bcd6a7c/martelo_sismico.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/matriz.png",
-"tamanho": 1244,
-"sha512": "5f835f9d57f668cfa5015891be6caaefdb4cb1a9e075902468a631a72c85e44d49c51dcbe2f0d9a4e6dfe1c1038581ab7c95a357d67fd8c381d428281f6b1cc7",
+"tamanho": 6032,
+"sha512": "896c845884f5fba555bce5b9411a506160653b5fe43c7c62f174dc7d69758109da913350b743344a984ee06ce73a169499d30f7292d3942538a9275b2afd87d9",
 "links": [
-"arquivos/5f835f9d57f668cf/matriz.png"
+"arquivos/896c845884f5fba5/matriz.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/medalhao_das_mares.png",
@@ -1090,12 +1126,12 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/nucleo_de_calcita.png",
-"tamanho": 6111,
-"sha512": "b3af56811f9dc936c625067c58815142d51bfe02526a39f84a542ce9bc52980760f9a6882e7e92a6b7bbe7e7a0eab14aab70f397893364fbf0fa9dcc1d706421",
+"tamanho": 326,
+"sha512": "3281ff0c757c8ffb3565800bcb6d95d645fcd29b31f8a0fd7b91e57f660cf93f33593bbc8da04cb88eedae687c7d045734aca2ff4266ae230cf86118dcbba39e",
 "links": [
-"arquivos/b3af56811f9dc936/nucleo_de_calcita.png"
+"arquivos/3281ff0c757c8ffb/nucleo_de_calcita.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/nucleo_de_ferro.png",
@@ -1108,12 +1144,12 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/objetiva_sideral.png",
-"tamanho": 6515,
-"sha512": "0fe89aa82f62d853d53b5dca6d0e983d28868ad4827303870275f80314123081f8282caaa33105d9f8a5b535a06a23d9f1a33f94f6199627787505845f9ae13a",
+"tamanho": 445,
+"sha512": "39e8329d17070e72451070ba102e7d098826b037682dc4a68338a574d66d4a1dff0adff2a40fe6eba1f8c0cfac2f258af60846ce55ae51c50b5d71cc448f9fcf",
 "links": [
-"arquivos/0fe89aa82f62d853/objetiva_sideral.png"
+"arquivos/39e8329d17070e72/objetiva_sideral.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/painel_controle.png",
@@ -1126,12 +1162,12 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/pastilha_de_cal.png",
-"tamanho": 5984,
-"sha512": "2c92eed26cbc5e1c57d1c1a20506e3a497a7a6a4c56aae1bc661aed4d91fcc8ff7c25a2566b33b18a1972c782df98436d2a1f2d43959da1691fd19b19855bd3c",
+"tamanho": 252,
+"sha512": "4231f60ac7338e51015f6122356aef71117b4ab428dc38f0ed454e660c8d99e0d761e0a40ad9a80abc6da63195bc2c662b71c35a01b6e46de9580b7882c7dff5",
 "links": [
-"arquivos/2c92eed26cbc5e1c/pastilha_de_cal.png"
+"arquivos/4231f60ac7338e51/pastilha_de_cal.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/pirita_moida.png",
@@ -1144,30 +1180,30 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/placa_de_aurita.png",
-"tamanho": 898,
-"sha512": "32de83ef145a35abc2a2d4cecd707755e3ae36d442c28478fbbe14530735568e6e443a627e0716c4b825a46d7c8d831c283aed873c1b9809cd5c601af1efc9af",
+"tamanho": 409,
+"sha512": "a78ed7a2958e190e8f01038824193bc79d2940019fde5b3bb8ab7398d646faf8a0e283fe7fab11a9d442001d8a6a21d9b2efd740ce0b7ae31528b429f7e1c273",
 "links": [
-"arquivos/32de83ef145a35ab/placa_de_aurita.png"
+"arquivos/a78ed7a2958e190e/placa_de_aurita.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/placa_de_sal.png",
-"tamanho": 6486,
-"sha512": "be0b62241bda7c05cf8d91b3ae9a4be7765e219ff04c12fb0a8ef9cb2790733be2ad71f2ca19cde89d69d45777e9b9af575bd1bedae560273cc14b43bc82e2a6",
+"tamanho": 397,
+"sha512": "fe0ee9a1e7e7d82792ed159ddad3a80e550b9e3565660f1065c5c22186c590728c859e1232a7fbd592f8b18f5d096bdd8a9d5613c454021bb7cf04446ee6fc67",
 "links": [
-"arquivos/be0b62241bda7c05/placa_de_sal.png"
+"arquivos/fe0ee9a1e7e7d827/placa_de_sal.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/pluma_do_juizo.png",
-"tamanho": 6326,
-"sha512": "4959c185b6845fa8bcb43b758c617bf4920def9fe07dea29737666c70cb0eb8049afda6d121078332216c489bcc54938acdcad5eff2dcb31346034b328bdf25b",
+"tamanho": 358,
+"sha512": "a0b2292445c92d1cdb5d6d7f3c1b6fd9d07a1be54dddbe1760b0bc646330320f9b884b66183525bfb77856c43dd2866f05c04529f240786450e8ef13200de427",
 "links": [
-"arquivos/4959c185b6845fa8/pluma_do_juizo.png"
+"arquivos/a0b2292445c92d1c/pluma_do_juizo.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/po_frio.png",
@@ -1180,39 +1216,39 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/prisma_das_salinas.png",
-"tamanho": 6564,
-"sha512": "8d1d9ba501ce097855ee54d9a9dff53d4c1348da2048e0f88efe9b6da366c263729a6f372ead2a5d808b6f09e6c1a43f65b260948806dcef463a91133152a4b4",
+"tamanho": 409,
+"sha512": "bb019ebd8d368d72ece89428ab5acb9013413acb0a1c4fbe0b0371f63df9bfe0f13c3defba18b349165ce0b2c2906cd67c9bda7eea450c479fe933778014dc2d",
 "links": [
-"arquivos/8d1d9ba501ce0978/prisma_das_salinas.png"
+"arquivos/bb019ebd8d368d72/prisma_das_salinas.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/refratario.png",
-"tamanho": 990,
-"sha512": "a25fd966a8c1f76a911e72f9cbf2f897a5c08bbe12026cbccd81a38348cb0d3d28dc900262e0671c6696060aa02697a1e98af3c44a9c07b4d80c2c2ef8d63e73",
+"tamanho": 6001,
+"sha512": "c67349848df64c8691445fd74be89c4a197b2ca06a88b9f1955a116c674bd88a7925df5bfe82f8bcd27e085eb79a0f1371afccaf46c6403de532c43fc6f43418",
 "links": [
-"arquivos/a25fd966a8c1f76a/refratario.png"
+"arquivos/c67349848df64c86/refratario.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/registro_solar.png",
-"tamanho": 6288,
-"sha512": "c46f4558533bf138175a3e3e2c83d8695c2a3228462564bc057405b9a7d6955932cde9109f91221c79fd2707561df420d772b299e9d2d798c4b92d0b1b6cc5ba",
+"tamanho": 306,
+"sha512": "11b9ed143a465b26957c97689131f519a434962d209e024981a545a5abe0cca34cab7318a074c742e5bbdc000c7191ae08c3a70f88b7a3de5977943b7b1705dc",
 "links": [
-"arquivos/c46f4558533bf138/registro_solar.png"
+"arquivos/11b9ed143a465b26/registro_solar.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/rele_silencioso.png",
-"tamanho": 6238,
-"sha512": "5a3d026c2e3e09e2d211bf8958433e5270ab699416378856282246615491773326050a6e7cdb32196c106c4dfae9341ebda8cfaa1aee80638c9932432daae2b8",
+"tamanho": 376,
+"sha512": "3dc878bd9c61cab50bfaffc7a6176598acf7c2a27bb6ad2b4fffb408b9b034ef574e2d62937e83fac83c76503fac9d46620391a5abc8e70c274b94fe772104a5",
 "links": [
-"arquivos/5a3d026c2e3e09e2/rele_silencioso.png"
+"arquivos/3dc878bd9c61cab5/rele_silencioso.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/reliquia_contrapeso_desperta.png",
@@ -1234,66 +1270,66 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/reliquia_desperta.png",
-"tamanho": 6145,
-"sha512": "5b410e16f9ab1d86bf901b0c368c52a8789ae2af31c0d0ef63b19720473da028e4c98c16d2b72c2d2a12f0cb77845d008f1f2b3f0db511d50a0f8910a55444c7",
+"tamanho": 379,
+"sha512": "7a8263617ab74b80a00edecd68da7096a437be572afbcb342c6afd97f82ac81131d41c6fe38af8fcee5b18ff81f4ffde756716a4f8b5bd8238b78cca2ab1881b",
 "links": [
-"arquivos/5b410e16f9ab1d86/reliquia_desperta.png"
+"arquivos/7a8263617ab74b80/reliquia_desperta.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/reliquia_dormente.png",
-"tamanho": 6141,
-"sha512": "e7b179d713028b96d1ba36380c750e1d8fbc462ed6aac26b8942ebb00db245ea87a0e8f43f1c8ffea2655b6cdd2bfd336fc667044617952b86e36c42f7e6757a",
+"tamanho": 357,
+"sha512": "8e72c2464db6724fa530bfd38b85497f2652e2925683afa7b543c65fa37046834fa54f77991db2bb784ca0097ec3f6dd3feb16f07b94651c182cf492f0ac18b2",
 "links": [
-"arquivos/e7b179d713028b96/reliquia_dormente.png"
+"arquivos/8e72c2464db6724f/reliquia_dormente.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/rolamento_frio.png",
-"tamanho": 1667,
-"sha512": "0e163855fd5f7b7b85a3711d9c494823be51e5a67867de7f893ea9ba17b35ced0a87f7983b03bd5329c7daccacacd145110f9bc15467e18cabddfe754a75b426",
+"tamanho": 6038,
+"sha512": "2471faa1c5794c3eea7d07106a00f370a151cf4d9e86f70237a73c1764992fc3c32d16b40cebe85b294313e10f0784b30143b27a2279c94c0a9315ded375e15a",
 "links": [
-"arquivos/0e163855fd5f7b7b/rolamento_frio.png"
+"arquivos/2471faa1c5794c3e/rolamento_frio.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/ruina_dos_deuses.png",
-"tamanho": 1143,
-"sha512": "595c497195cb20eea86c50718e31720711a0ae087af9bec0caba2fb9b5abb1ca686a03d0c8da361a422b5a06d0daef3eecb75e35e7b5f20511364e88c89d4b52",
+"tamanho": 248,
+"sha512": "7e1f054571a06ed4be249b868daecdd852fcf8f660ef3f1eaa73bbcdce44e531e68646981f9957ecd15a8691cb200f8b5ba5ea538a73199e319a5a023ecdd0a3",
 "links": [
-"arquivos/595c497195cb20ee/ruina_dos_deuses.png"
+"arquivos/7e1f054571a06ed4/ruina_dos_deuses.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/sal_prismatico_bruto.png",
-"tamanho": 7068,
-"sha512": "930457268ff7f0b680eab3b20c94dc277b1a2d4411f1ab861af33440bec9916f559aa67294ebe0cd411341025406376f26d6e4763505e6e32d024bd28f1af032",
+"tamanho": 594,
+"sha512": "bd4b7262fcad4d1edb7f2109873da30955b176e1bcd771e469e9a0fb43c6e0b00d8671265a4e5a6a7c46eff47b12e991c07c8753a057c09fd07cace495653acf",
 "links": [
-"arquivos/930457268ff7f0b6/sal_prismatico_bruto.png"
+"arquivos/bd4b7262fcad4d1e/sal_prismatico_bruto.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/sal_prismatico_gema.png",
-"tamanho": 6875,
-"sha512": "fdd0c10c849ae37d316ae90d944ab3c7a791cb4b3afc1753c0af775e2eef4cd1414eff75a58a7456a5670e02ce41c13494f5533bdfc5b8e7daa04583bfb30071",
+"tamanho": 523,
+"sha512": "fb98cbe256fc91e2da1013955ddf539548e9d99e47ef4bbd1930c307e380a71b7676a22721230ce4d5d5ff81adddb25b82169fc9cc683661a8188f61f7200dac",
 "links": [
-"arquivos/fdd0c10c849ae37d/sal_prismatico_gema.png"
+"arquivos/fb98cbe256fc91e2/sal_prismatico_gema.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/sal_prismatico_po.png",
-"tamanho": 6653,
-"sha512": "2c0a9339efd4eca0a613d788786f012d8d6704912b1ed586e899040d504250d9a3c6e466734c9ff3c886cfe50f8ad14cefb0dae8392bbfa87903c99919ec607f",
+"tamanho": 414,
+"sha512": "9cdc185fe743e432a68a1360f3c2ab2c8e57a91acec0251e923ba3c4cecc90d63e559e4ae272c587211d6e9308a8af3254ef0fb38a687b7ba85bb755a9b65ff8",
 "links": [
-"arquivos/2c0a9339efd4eca0/sal_prismatico_po.png"
+"arquivos/9cdc185fe743e432/sal_prismatico_po.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/sapata_do_contrapeso.png",
@@ -1324,84 +1360,84 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/semicondutor.png",
-"tamanho": 1407,
-"sha512": "502bdfb370275f796cd5559fbcece775642d4c45eb68f9f81807c3abaa92e889a60764b24d066bfa462f5aa2a2f4bb01ee240c8fb98de66339a3c3ac764d11bb",
+"tamanho": 6039,
+"sha512": "1ac521503ff700d9a529e6176f9a9dc7d5d30e6f3a8290818f25b45a55d436140feb2e302b52d8a01aaea429f5d3bb4f367164d07965e16b73c43142d9d3c40b",
 "links": [
-"arquivos/502bdfb370275f79/semicondutor.png"
+"arquivos/1ac521503ff700d9/semicondutor.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/talher_do_gourmet.png",
-"tamanho": 6284,
-"sha512": "61affeb3d2950e6c585972480f64dbb7855383fa1776bcd1ea0a22b287d6bb6ce5f1896f43332e050001415ae9680d12f87c83986a19aca626f64add98081b89",
+"tamanho": 263,
+"sha512": "761608f648ef45c1c418969bfef53c091a5d2be925f4b514bdb13021b1bfe1db1879f58e63218b6b1117a574a03d565ac80e88df4bd8280dd8fb3cf42a730609",
 "links": [
-"arquivos/61affeb3d2950e6c/talher_do_gourmet.png"
+"arquivos/761608f648ef45c1/talher_do_gourmet.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/tridente_da_tempestade.png",
-"tamanho": 1106,
-"sha512": "14dd48e84c02869b8cb16370fc8c8a8e90da263f0e255f7f8d1588d06febbc38678cf0dac993539eca639169237cc3f798807ab5c380e42cdef7633b079e8461",
+"tamanho": 306,
+"sha512": "edefef8ce4058700fd9c3a088c7b17655a774fdd907aabf63abfef574d2fd6a591964b932800696fc216112aff650a959ae87b44f86b35964a3fc89cfb3bdf71",
 "links": [
-"arquivos/14dd48e84c02869b/tridente_da_tempestade.png"
+"arquivos/edefef8ce4058700/tridente_da_tempestade.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/valvula.png",
-"tamanho": 1296,
-"sha512": "2fb0605a62efad15f587060759e39b518c05bcd758f211d1c0623eaca37daab90d55b43ef847742597a298ff2c852bf407e81e7ba7cc6ea6e4bbf311b7779ef7",
+"tamanho": 6040,
+"sha512": "a89f0554c52319aca6ba8b4c249d1b10b47d172d2a1486e805cdc15805e069fce5185f69041e1e61745518c10531e3f913a490fd92538974a3003677b3b70dee",
 "links": [
-"arquivos/2fb0605a62efad15/valvula.png"
+"arquivos/a89f0554c52319ac/valvula.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/valvula_mestra.png",
-"tamanho": 6557,
-"sha512": "f6effd44807a89f609e1f95c3e54a26fa699474d199b00583efb80fb31e0bbfc8c6a1b7a74e81759549c4059b39e3c0fb85f2aec8c539464d270be73833eafff",
+"tamanho": 480,
+"sha512": "47d5a23b78e5ac9f5f9482078e752b353d71bfa39b6aa0a2111b5417cff986b872f10443254cec9f95451246c8958aecec5b3d13fe616fa657b7e8948e12f9cd",
 "links": [
-"arquivos/f6effd44807a89f6/valvula_mestra.png"
+"arquivos/47d5a23b78e5ac9f/valvula_mestra.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/vara_de_alento.png",
-"tamanho": 6276,
-"sha512": "1b2608e2a24cbec6c77e95522f97d92ffa101b2301be35334bb579b3586836795dfdef4bec94a21747a101d940006109ccf5341d88a4023abcca43c09f7cce3a",
+"tamanho": 273,
+"sha512": "14b0e676ba27100eb209aad00b7c5ab0401f3a7e440709ace9c0ae169464592c93d5fed0eb8d3138247e935e8a3d0cd08dd3744005e36789b6166c838e3afa4f",
 "links": [
-"arquivos/1b2608e2a24cbec6/vara_de_alento.png"
+"arquivos/14b0e676ba27100e/vara_de_alento.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/vara_de_broquel.png",
-"tamanho": 6221,
-"sha512": "788b5adaa7c03cf5ca4a59f5641942a04252ba8c4b403f9280f45123cf0372fe5b1473abc4d0fb3ff8eb54a7b5fca65274bd960c1373fa7ec19ba796cd4aa5db",
+"tamanho": 254,
+"sha512": "5d91bb887e71881415d54d8bd27eed0d55e93ebfbe1e342b83b51d3a9ac0995ade539daf9884dd5316225ba83afaad7582ecac3d8412e4ac2afb2e9b1d4bf1dc",
 "links": [
-"arquivos/788b5adaa7c03cf5/vara_de_broquel.png"
+"arquivos/5d91bb887e718814/vara_de_broquel.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/vara_de_faisca.png",
-"tamanho": 6301,
-"sha512": "96812860bb614b255bef279b6575328a63279bf490ce24db5c9e72234f6ef8e516d02e16d3681fa95118b6362f2793b914ef14bb5864fa5d6d4941105d1f676f",
+"tamanho": 243,
+"sha512": "e20209875a04934bcc2cc313a16296fbc33141f84490e4324bdad229ab1b7166d042c16d5481acb59c1b291dd20455daaf1c3e7c19b1514c6ffe6e093a4938bb",
 "links": [
-"arquivos/96812860bb614b25/vara_de_faisca.png"
+"arquivos/e20209875a04934b/vara_de_faisca.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/item/vedacao.png",
-"tamanho": 1054,
-"sha512": "fb3eab8c4d7452f41048298697fe633f1fb13d09e76e5c07a20eae83189cbc8306d9ea3c17088ac7c6a2c4bc49b5fba1bcbf903bcf434350c9f56a2d42661a3d",
+"tamanho": 6032,
+"sha512": "0e6f567f5289eb5b120f8053d2192544bd8a5063b9d73c1b0dea395c043fa7baba5e477b949702aa845ece7978bc6f5c66493925eb3bd11f8cbecbbaf6ea0459",
 "links": [
-"arquivos/fb3eab8c4d7452f4/vedacao.png"
+"arquivos/0e6f567f5289eb5b/vedacao.png"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/assets/abismo/textures/mob_effect/anticongelante.png",
@@ -1474,6 +1510,24 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 "arquivos/428ff50b172e8568/pt_br.json"
 ],
 "desde": 1
+},
+{
+"caminho": "kubejs/assets/ftbquests/lang/en_us.json",
+"tamanho": 65,
+"sha512": "59b1e425112edfd096702bdd9743e77bbf51a45019b862a85b2fe4a6e29ff9487f8452e4d8d8ad658de84572ebebbeb2941c513d59cfe91783707724d955282e",
+"links": [
+"arquivos/59b1e425112edfd0/en_us.json"
+],
+"desde": 4
+},
+{
+"caminho": "kubejs/assets/ftbquests/lang/pt_br.json",
+"tamanho": 72,
+"sha512": "5180f41e6cabc9cda17ff7af33ee805ecf6260ee2f5fbd36b4b4577c7737aceeaa181f468493c2e11713d343f51a73f9889e7dd9a6368d146b4b5d6d58f553e1",
+"links": [
+"arquivos/5180f41e6cabc9cd/pt_br.json"
+],
+"desde": 4
 },
 {
 "caminho": "kubejs/client_scripts/abismo_ponder.js",
@@ -11423,12 +11477,12 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 },
 {
 "caminho": "kubejs/startup_scripts/abismo.js",
-"tamanho": 8791,
-"sha512": "e88480ea5bf826c2b56f923ce4dfa02aac975aee74ee47a332e13851b3401a790f9701239c89ee1a53d031909ddc17e447e95fe94a89b60e0d6c54898ecc2c65",
+"tamanho": 8768,
+"sha512": "a538116ec9a0edbc22b81b8bd58a4d9dbe8815201dc532d1c1e1afebbcff0805fa3161c838717492003b63379217edfc2ccf95c4d82e73116170f81775e924c8",
 "links": [
-"arquivos/e88480ea5bf826c2/abismo.js"
+"arquivos/a538116ec9a0edbc/abismo.js"
 ],
-"desde": 1
+"desde": 4
 },
 {
 "caminho": "kubejs/startup_scripts/abismo_c04.js",
@@ -11560,16 +11614,28 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 "desde": 2
 },
 {
-"caminho": "mods/abismo-cenas-1.6.2.jar",
-"tamanho": 5635695,
-"sha512": "ec0974735115fca5e7e7f76a59af9f2b150fc6b8442deeccef58074137f0a5be847e9d7121f66c03bce0b64a374de3232f4dbe1b21603eec495a1e0f180fe2d7",
+"caminho": "mods/abismo-cenas-1.8.2.jar",
+"tamanho": 5772771,
+"sha512": "f25e98784f64d61d82fb649e9b43850a0a29a34c7001998857148c2d1f5bc100ad8aed4a077cf28def03c115b62f3c51225b20c8e726ff809a9773158eb7322b",
 "links": [
-"arquivos/ec0974735115fca5/abismo-cenas-1.6.2.jar"
+"arquivos/f25e98784f64d61d/abismo-cenas-1.8.2.jar"
 ],
 "ids": [
 "abismo_cenas"
 ],
-"desde": 1
+"desde": 4
+},
+{
+"caminho": "mods/abismo-leve-1.0.0.jar",
+"tamanho": 14736,
+"sha512": "c682c2ecad9858c1c93c8b24a38860a72e945c2b85d60994c4fa5fdb27231f58f526e6d9d21d6c084db0217cae93b412fbf6bd8a91c7d864ec67b4816f913697",
+"links": [
+"arquivos/c682c2ecad9858c1/abismo-leve-1.0.0.jar"
+],
+"ids": [
+"abismo_leve"
+],
+"desde": 4
 },
 {
 "caminho": "mods/abismo-nevoa-1.4.0.jar",
@@ -13324,16 +13390,300 @@ EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0
 ],
 "pacote": {
 "caminho": "kubejs/pequenos.zip",
-"tamanho": 704443,
-"sha512": "f80763e074a8420d4f348001a40b5445cec052c264136a494438ede5b2f7c937d770ae5a4e6de9dd0f35015895048fd6023a0d618de606690a14feb47528218a",
+"tamanho": 561954,
+"sha512": "d6f6f4e7507d2aa3daf12205b11d3ea079229ac16a08da73b175ca1ee8c57e17e6e0c02f403b8fc690d698ca69cb5d72fed2985d431b2a802d2df36954fe473b",
 "links": [
-"arquivos/f80763e074a8420d/pequenos.zip"
+"arquivos/d6f6f4e7507d2aa3/pequenos.zip"
 ]
 },
 "antigos": [
 {
 "caminho": "config/lss-client-config.yaml",
 "sha512": "e4c9799c856e1dacd15c3603c0e691d825a9b3d2383d2043a59dd4c70998911261efbdb0c30152fa1782832a132242897e73cb3e89d52bd8553ff1ba37b63767"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/block/mineral_01.png",
+"sha512": "b9f2d39acb08ad230afe06ea5b76103485fd8924a446467aec2f95bbfd2b956719cec6f044e814fc536190a5d73dc7624dfc35d47c6bfd4e086c0b0d401c4da8"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/block/mineral_14.png",
+"sha512": "c4a554467bb726dc6a8b7465f81e82c2845b96299927eba46ffa573b02ee98b75ed98273e2a1fb0300280f1133997142b38df0c190e9de58031e35532536f1e8"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/block/mineral_15.png",
+"sha512": "76697bda261559a693058da6a182ff3b61475230217b172edeb97e5c9c591be3734c1d543c977503d861b91564e02145c16e476a3a53593b70c6094b1fa63b61"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/ampulheta_gravitacional.png",
+"sha512": "51367c8d61f8c33b6e127155a596da0e697f0cb39b3561d30979b4709421f82531942fa75f39c341a9992804c7db44686e96385a2f4e2f54a5d503bbea27052a"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/aspecto_da_origem.png",
+"sha512": "58164b453a4bd0b13c614edd9c73e48000161dcbd14c287be3d2c61ff62a38003c87caeceefe9a7fabed5629e23a79174b72678bd8ac442277b8683fff66985a"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/astrolabio.png",
+"sha512": "ee725619ecb925fa34563ebdc7f50f90da8c5953047e15b1eed9866330cacaebf1038c4e7098af8568c3c0124cb47697bf3199cfcdb1805883d83c5bf1805358"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/aurita_colossal_barra.png",
+"sha512": "f06fcef13acafe8736b0bb6181ed1ec6b59a19e22c6c2b20636d5d332f84f39d6202a414f48b6e98128ba6b5c7337eee2430cc7dbc1a627da28a90213a9eb8c3"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/aurita_colossal_bruto.png",
+"sha512": "d5df7f7abfdaf0f93b3848008157ababdfe6ebbafb6421be043f10e068a1e277726fdf622abb0b91f9bebb915e26537737bd65c1d0264c74112ee3576d651434"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/aurita_colossal_po.png",
+"sha512": "89976f3c0ab2296b6445741b9987e9d5f8b0fcc72a5166efec0cd08df8bea2bb58e8b9cfa38dc47433640a4704bfe2975c168d5ca6573725e8e10e5116b884fd"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/blindagem_colossal.png",
+"sha512": "69e3df24f6433a793144ad097104ccd6b30db8877138b52bca2b98a58d7d148828470215dd2e9b1037d728f4dd0c08356c0fd929e4f4946e4ae53b50efdc4801"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/bobina.png",
+"sha512": "1f830ea3beee3b5b7b31209fd5d9a6a9d17aff25985f9f8f8476a197f2b630314b43f1b71175411cd180ab07ca489b14946f3017cbea2638f6b60d9b0c31727e"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/bucha_glacial.png",
+"sha512": "57bae28f447137955b0fd7c9a67c7efdd026c6d8485e8fd20cb4ddedd4ab4a4e9117d828b8c0eee74f4a6b252ff27c6e214ac70b47ae66bd935ec9d5827709bf"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/bussola_das_fendas_desperta.png",
+"sha512": "b537ef475c7b7ed887f5e0b05b0d1ed3201236a870db8dbcc5d689e279f46bfb7bdbbdb883663b303e8422cb413f5cd48715c87cb8c21872c44ff1c62f72e9c8"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/bussola_das_fendas_dormente.png",
+"sha512": "6d4b7b9168017e8413dd894c26ca69b53a6eb7bc4bcce9b0f03541acdb1b0a5964159848a397aa512c66773ee0018f117ffd60ebf3bc1727a644d97e2f7dfce7"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/cadinho_do_fundidor.png",
+"sha512": "6eb34b32c14dee95ecd5965e41feb4516df2a1cd535d9cb5e37f362a66326d5a9898090ee61330aad64efa52481b64c856c4686f9de545b7fd57f358f52c3565"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/cal_viva.png",
+"sha512": "0ac406eba28d6781912cbdb159df3e0e7a7d2c790b2c4087279658b439fb6bab50da04aad7b9952e176cbbff59b22f0f3ef10a3d4ddd37483b3efa5ccbb584a3"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/capacitor_de_emergencia.png",
+"sha512": "07748c954d4896afa6779420e83f8f6c81c355d6f354ac3d5fb642ecba724f88dbf62b14b04538916c2ab0ccb670b64027963f9dece4839632d3c4a6e4194bed"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/ceramica.png",
+"sha512": "c9c6ee9dced08e6f0b48c304a9e0f82b34fd3dc8cf2f4d7975fd41491c9d0f722ed7e381ce3fbc7e229830794b039c6a4121f65a161e6a006bf6a267cd1407aa"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/condutor.png",
+"sha512": "8a1333e1b047ec95a0fbffee8f0cd688e21411d0aa72a60cc49c6e37bcf518b661c1a0b48def23646558ed63dbe7dc74aaccc9601a50a9786824b438d9be6e97"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/diapasao_desperto.png",
+"sha512": "1e969c3a868f7761b80917052c517a62d5518b53c29c32d9640520927400bf134801298996f82376fe35c9fb0012084d9a3e8f6393cbc4a3a7788d65b0ad3d0e"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/diapasao_dormente.png",
+"sha512": "65b3b31345924ac2c3735b51c43a6b08f842a813773c9f464a6db014135aa6c576c78ab33353a9b2774fa464bddbce9c62c3c8ee2ee7362b2f8684f5dc5ec70b"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/diapasao_mudo.png",
+"sha512": "57aa5a061ed3520aea6b399380f55d67d3dc20e5dd76f6397a9e3cba63a4ee7700140ff14bea427249b53447fc438c9d92f47921a447cd8bba6f115f299df9db"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/encomenda.png",
+"sha512": "105ae5bc7c535b5ee543425bf1dee5e0270732c55ca520840d4091c4f9848e48852f5e5a95980a552c08faf19cfbfa0027ac900742927c12aa9e33e9080b0a39"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/espelho_da_duplicidade.png",
+"sha512": "9a8833abe0545f4895044a815922bb03aaf0fcdd571c5b18e59a203fe368a5094e66b6c64c91c9a248493aec560260a1961fec4b54754de7fd11ff4976e36a64"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/estabilizador.png",
+"sha512": "47f2c14b2b48983a264ef47a2f56018b572159b54992f4e81f9563973042ddb01f427f5d44c2cc5582d36e24a60d3a64b32f0e0f121f05bdb772e564b88fa31d"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/fulgarita_barra.png",
+"sha512": "30c6836cf7e6420db6de3cf12cc7a69f47d9ea1914bf2d542c4f53b328cd040317ef350c2ddc3855b4061303523f7f94afc4a2bf9fddb3dcc5ae3e6d9a112fd2"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/fulgarita_bruto.png",
+"sha512": "f7f21ef9f069e95619383595e4615248dee82b85c23a5c51f3424943e6bb42e314d7c18f6d704024091e0a835e50e09e3fdb7ed6c280f819bcfadce4a62db101"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/fulgarita_po.png",
+"sha512": "8d8e1a8718fe51ccd558642ef71b36a9007e2a7e9fcb0814da620970d0f01fff14f40414be045125d6266333b2f4a81fff0d06c5809e6d9ef400792814c30bb7"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/gravitita_verde_barra.png",
+"sha512": "75e79ffa1facc7930fb8485228d1fca71f0f3af28342e3773f94c7b7aa7bcf7c8a5b126d28b6d58dd719f85fa823cdd7b48f02dca7722b2b773fcd234df93f1f"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/gravitita_verde_bruto.png",
+"sha512": "3ba69f089a9e6d59f8b15f97b7dbc04ab13b5a2e67d4a418227698844e7b6d0542d2c2799c3c88cb198cff3e06bb846236bf37a358ce3fa540cea6fd42057fa4"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/gravitita_verde_po.png",
+"sha512": "a080164803e1e0dcc35f9ec5f5fa1c0d77c334554ccdb1b0b10a99d249af7cb1c34d3323a03133f1e14efa06088e0a591b7874d1383a1a3ff66a0cd67e6ba552"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/grimorio_do_eclipse.png",
+"sha512": "7e43d13d8882c2edbff7f603ecebe6755ae19da701dec75e07facd00571c3b3441c933c2fc32eafe96d1f863c626a7e831b5385ff35e935b124dac89eba172f2"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/isolante.png",
+"sha512": "25cd5c3b858888c0780ed8fde2453d9ef24cc89a7d07dabf2b8e6132cc479fc57489e7e546b7aa019c71509b72bbc78b8d00918be94d5c35f37f174605f0b9dc"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/junta_de_alivio.png",
+"sha512": "96986370fdfd2c8a82302e98a50b663cfb04c4dbba5f4345ac09d75acfb389b5114fd784616f9b0a3983372bf7c85051f3064d9747aac11d69256e040eef51ea"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/lente.png",
+"sha512": "477fe0f5f40fa7e465111cd4b06c01e1f0822caa739b906173dd4869d54726119d8b5e476cfd16d9e0fa39901bd51e087dc7f982f8dd276f502ab98fcc2f4047"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/lente_de_sal.png",
+"sha512": "18455f8f592bacb4fd6f193c9817aebe6cdc20e4d1c684a8f8ee531880283b5445a9ba38bb4db7d8ee60b159d8e644c12fcdf9043993d58190a60ffd047948aa"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/mancal.png",
+"sha512": "7a2243c2a26214e1e9d0ebce31ba1776d22c04cd9cbe31f7a70b89c39350e6a0325f72825f7ad439feee0fc685a1489b62805bc2c7f220f83edca2a0d8eac802"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/marca_agulha.png",
+"sha512": "b26858e7b64411c7c50ee06bff1eb5fbc4ec6108ada04b307c9960504e3da00992faba5dcf60079b7689c8d533a0da9d8ae1e1a75f1f6befd60005e88da94f6b"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/marca_da_caca.png",
+"sha512": "1c993f251e0a6cd1b54747b9e339b879c1352f7ceb6610f1c2d407616b9d94a4659fd399565b2f08267891e96b32e4a2d8893f220ddead10ffbad65be524cfce"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/marca_fenda.png",
+"sha512": "f96f625f95b3406307c9b608680c8e9eb5d0de746008d990684f68aadf66564bdd576553baab244077629d0ea447bc1d787bc1f2e5532fdba1cf2ef3e0dceb92"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/marca_onda.png",
+"sha512": "632056c82e2325745f4b81ad586dd15a2b812815df4deb23eb675f17507665d8b71e663caadaa24cdc39eb2315c8717e9c4733a1add60eaf816c2c29cb88dbbf"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/martelo_sismico.png",
+"sha512": "edb94047b933c4b192bad30e3c66bfe8d65e958b2516d81fd3c689768cab7adc6eb96b1bd392c25f05118503072fc5bed8d83635327f71a38d626f0c54e8f230"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/matriz.png",
+"sha512": "5f835f9d57f668cfa5015891be6caaefdb4cb1a9e075902468a631a72c85e44d49c51dcbe2f0d9a4e6dfe1c1038581ab7c95a357d67fd8c381d428281f6b1cc7"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/nucleo_de_calcita.png",
+"sha512": "b3af56811f9dc936c625067c58815142d51bfe02526a39f84a542ce9bc52980760f9a6882e7e92a6b7bbe7e7a0eab14aab70f397893364fbf0fa9dcc1d706421"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/objetiva_sideral.png",
+"sha512": "0fe89aa82f62d853d53b5dca6d0e983d28868ad4827303870275f80314123081f8282caaa33105d9f8a5b535a06a23d9f1a33f94f6199627787505845f9ae13a"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/pastilha_de_cal.png",
+"sha512": "2c92eed26cbc5e1c57d1c1a20506e3a497a7a6a4c56aae1bc661aed4d91fcc8ff7c25a2566b33b18a1972c782df98436d2a1f2d43959da1691fd19b19855bd3c"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/placa_de_aurita.png",
+"sha512": "32de83ef145a35abc2a2d4cecd707755e3ae36d442c28478fbbe14530735568e6e443a627e0716c4b825a46d7c8d831c283aed873c1b9809cd5c601af1efc9af"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/placa_de_sal.png",
+"sha512": "be0b62241bda7c05cf8d91b3ae9a4be7765e219ff04c12fb0a8ef9cb2790733be2ad71f2ca19cde89d69d45777e9b9af575bd1bedae560273cc14b43bc82e2a6"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/pluma_do_juizo.png",
+"sha512": "4959c185b6845fa8bcb43b758c617bf4920def9fe07dea29737666c70cb0eb8049afda6d121078332216c489bcc54938acdcad5eff2dcb31346034b328bdf25b"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/prisma_das_salinas.png",
+"sha512": "8d1d9ba501ce097855ee54d9a9dff53d4c1348da2048e0f88efe9b6da366c263729a6f372ead2a5d808b6f09e6c1a43f65b260948806dcef463a91133152a4b4"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/refratario.png",
+"sha512": "a25fd966a8c1f76a911e72f9cbf2f897a5c08bbe12026cbccd81a38348cb0d3d28dc900262e0671c6696060aa02697a1e98af3c44a9c07b4d80c2c2ef8d63e73"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/registro_solar.png",
+"sha512": "c46f4558533bf138175a3e3e2c83d8695c2a3228462564bc057405b9a7d6955932cde9109f91221c79fd2707561df420d772b299e9d2d798c4b92d0b1b6cc5ba"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/rele_silencioso.png",
+"sha512": "5a3d026c2e3e09e2d211bf8958433e5270ab699416378856282246615491773326050a6e7cdb32196c106c4dfae9341ebda8cfaa1aee80638c9932432daae2b8"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/reliquia_desperta.png",
+"sha512": "5b410e16f9ab1d86bf901b0c368c52a8789ae2af31c0d0ef63b19720473da028e4c98c16d2b72c2d2a12f0cb77845d008f1f2b3f0db511d50a0f8910a55444c7"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/reliquia_dormente.png",
+"sha512": "e7b179d713028b96d1ba36380c750e1d8fbc462ed6aac26b8942ebb00db245ea87a0e8f43f1c8ffea2655b6cdd2bfd336fc667044617952b86e36c42f7e6757a"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/rolamento_frio.png",
+"sha512": "0e163855fd5f7b7b85a3711d9c494823be51e5a67867de7f893ea9ba17b35ced0a87f7983b03bd5329c7daccacacd145110f9bc15467e18cabddfe754a75b426"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/ruina_dos_deuses.png",
+"sha512": "595c497195cb20eea86c50718e31720711a0ae087af9bec0caba2fb9b5abb1ca686a03d0c8da361a422b5a06d0daef3eecb75e35e7b5f20511364e88c89d4b52"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/sal_prismatico_bruto.png",
+"sha512": "930457268ff7f0b680eab3b20c94dc277b1a2d4411f1ab861af33440bec9916f559aa67294ebe0cd411341025406376f26d6e4763505e6e32d024bd28f1af032"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/sal_prismatico_gema.png",
+"sha512": "fdd0c10c849ae37d316ae90d944ab3c7a791cb4b3afc1753c0af775e2eef4cd1414eff75a58a7456a5670e02ce41c13494f5533bdfc5b8e7daa04583bfb30071"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/sal_prismatico_po.png",
+"sha512": "2c0a9339efd4eca0a613d788786f012d8d6704912b1ed586e899040d504250d9a3c6e466734c9ff3c886cfe50f8ad14cefb0dae8392bbfa87903c99919ec607f"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/semicondutor.png",
+"sha512": "502bdfb370275f796cd5559fbcece775642d4c45eb68f9f81807c3abaa92e889a60764b24d066bfa462f5aa2a2f4bb01ee240c8fb98de66339a3c3ac764d11bb"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/talher_do_gourmet.png",
+"sha512": "61affeb3d2950e6c585972480f64dbb7855383fa1776bcd1ea0a22b287d6bb6ce5f1896f43332e050001415ae9680d12f87c83986a19aca626f64add98081b89"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/tridente_da_tempestade.png",
+"sha512": "14dd48e84c02869b8cb16370fc8c8a8e90da263f0e255f7f8d1588d06febbc38678cf0dac993539eca639169237cc3f798807ab5c380e42cdef7633b079e8461"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/valvula.png",
+"sha512": "2fb0605a62efad15f587060759e39b518c05bcd758f211d1c0623eaca37daab90d55b43ef847742597a298ff2c852bf407e81e7ba7cc6ea6e4bbf311b7779ef7"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/valvula_mestra.png",
+"sha512": "f6effd44807a89f609e1f95c3e54a26fa699474d199b00583efb80fb31e0bbfc8c6a1b7a74e81759549c4059b39e3c0fb85f2aec8c539464d270be73833eafff"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/vara_de_alento.png",
+"sha512": "1b2608e2a24cbec6c77e95522f97d92ffa101b2301be35334bb579b3586836795dfdef4bec94a21747a101d940006109ccf5341d88a4023abcca43c09f7cce3a"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/vara_de_broquel.png",
+"sha512": "788b5adaa7c03cf5ca4a59f5641942a04252ba8c4b403f9280f45123cf0372fe5b1473abc4d0fb3ff8eb54a7b5fca65274bd960c1373fa7ec19ba796cd4aa5db"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/vara_de_faisca.png",
+"sha512": "96812860bb614b255bef279b6575328a63279bf490ce24db5c9e72234f6ef8e516d02e16d3681fa95118b6362f2793b914ef14bb5864fa5d6d4941105d1f676f"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/item/vedacao.png",
+"sha512": "fb3eab8c4d7452f41048298697fe633f1fb13d09e76e5c07a20eae83189cbc8306d9ea3c17088ac7c6a2c4bc49b5fba1bcbf903bcf434350c9f56a2d42661a3d"
+},
+{
+"caminho": "kubejs/startup_scripts/abismo.js",
+"sha512": "e88480ea5bf826c2b56f923ce4dfa02aac975aee74ee47a332e13851b3401a790f9701239c89ee1a53d031909ddc17e447e95fe94a89b60e0d6c54898ecc2c65"
+},
+{
+"caminho": "mods/abismo-cenas-1.6.2.jar",
+"sha512": "ec0974735115fca5e7e7f76a59af9f2b150fc6b8442deeccef58074137f0a5be847e9d7121f66c03bce0b64a374de3232f4dbe1b21603eec495a1e0f180fe2d7"
 },
 {
 "caminho": "mods/abismo-nevoa-1.2.0.jar",
