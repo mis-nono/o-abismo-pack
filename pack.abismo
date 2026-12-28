@@ -1,8 +1,8 @@
-xwqOPnvIivmlycLfWKxMKprJDixQhyu0i2/84M0ayUrCW3AOrLvCArqDl5iNEhr6E2tCXGsN0Q4aEhss0rFKCg==
+EFGypN3WTHu3sGwaZCJQdsN2GOSEZ9m2RutlLw8+iOyDog6F1Yyu1X6bEmTJknNnMz1kZeA4gd4Hfrh0Dl3QBg==
 {
 "formato": 1,
-"serie": 2,
-"versao": "0.17.2",
+"serie": 3,
+"versao": "0.17.3",
 "minecraft": "1.21.1",
 "neoforge": "21.1.268",
 "completo": "https://github.com/mis-nono/o-abismo-pack",
@@ -11,6 +11,17 @@ xwqOPnvIivmlycLfWKxMKprJDixQhyu0i2/84M0ayUrCW3AOrLvCArqDl5iNEhr6E2tCXGsN0Q4aEhss
 "https://cdn.jsdelivr.net/gh/mis-nono/o-abismo-pack@main/"
 ],
 "novidades": [
+{
+"serie": 3,
+"versao": "0.17.3",
+"data": "28/12/2026",
+"itens": [
+"O Voxy saiu do pack: ele desenhava o terreno ao longe e pesava demais no PC.",
+"Nesta atualização ele sai sozinho da pasta mods e vai para um backup. Seus mundos, mapas, opções e mods próprios ficam como estão.",
+"Photon e Solas continuam no pack, e nenhum outro mod de vista distante entrou no lugar.",
+"Se a janela pedir para abrir o jogo de novo, é só abrir: acontece uma vez."
+]
+},
 {
 "serie": 2,
 "versao": "0.17.2",
@@ -157,16 +168,6 @@ xwqOPnvIivmlycLfWKxMKprJDixQhyu0i2/84M0ayUrCW3AOrLvCArqDl5iNEhr6E2tCXGsN0Q4aEhss
 "sha512": "67c2a7e2a9db6059c344fd00c287ce8fe88e2170f7260c2e4fee0041b5022a2d544fc55181b8fe1646f7ebad10c52ec675bd58d713fccd9451f761fc23a6bfc6",
 "links": [
 "arquivos/67c2a7e2a9db6059/ironfurnaces-common.toml"
-],
-"modo": "inicial",
-"desde": 1
-},
-{
-"caminho": "config/lss-client-config.yaml",
-"tamanho": 296,
-"sha512": "e4c9799c856e1dacd15c3603c0e691d825a9b3d2383d2043a59dd4c70998911261efbdb0c30152fa1782832a132242897e73cb3e89d52bd8553ff1ba37b63767",
-"links": [
-"arquivos/e4c9799c856e1dac/lss-client-config.yaml"
 ],
 "modo": "inicial",
 "desde": 1
@@ -11571,16 +11572,16 @@ xwqOPnvIivmlycLfWKxMKprJDixQhyu0i2/84M0ayUrCW3AOrLvCArqDl5iNEhr6E2tCXGsN0Q4aEhss
 "desde": 1
 },
 {
-"caminho": "mods/abismo-nevoa-1.3.0.jar",
-"tamanho": 29719,
-"sha512": "3b21630587706c962d53ef58117524ff53218f5022280292b04d85f83d0451cbc1a3ea8e89d4bc250b0f4b38c6393d54091cccb73113d4d143812a00f7a81e12",
+"caminho": "mods/abismo-nevoa-1.4.0.jar",
+"tamanho": 22714,
+"sha512": "28aa379584592cc0021b13278a5e618d6e2b840a0a18e70696a1a519b6cabc07b3defa10e7bad19d7c1fc18a205c42a02bbd065451f7d5c98e827bce5c28ae6d",
 "links": [
-"arquivos/3b21630587706c96/abismo-nevoa-1.3.0.jar"
+"arquivos/28aa379584592cc0/abismo-nevoa-1.4.0.jar"
 ],
 "ids": [
 "abismo_nevoa"
 ],
-"desde": 1
+"desde": 3
 },
 {
 "caminho": "mods/Abismo_Veios_1.3.0.jar",
@@ -12321,22 +12322,6 @@ xwqOPnvIivmlycLfWKxMKprJDixQhyu0i2/84M0ayUrCW3AOrLvCArqDl5iNEhr6E2tCXGsN0Q4aEhss
 "desde": 1
 },
 {
-"caminho": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
-"tamanho": 5612888,
-"sha512": "470ae4e8569484e6942a2f7e09a37ae58a58e0ad44f49f0d483db88024db19d41bfac3c68221c38623829871ade9d89bc5aa31cf0e682e798b2f9029b808011d",
-"links": [
-"https://cdn.modrinth.com/data/Aqlf1Shp/versions/C4eskNuR/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar"
-],
-"ids": [
-"fabric_api",
-"forgified_fabric_api"
-],
-"desde": 1,
-"iguais": [
-"50434296d92fbcecf26d8136587b01b87c8b5f8d5271f85a31e65522638f91ad59609dbad7ae6492e13a49477c34228e2dd5c0b3fad1ab4bc1885d7b5e808b53"
-]
-},
-{
 "caminho": "mods/fragmentum-5.6.0+1.21.1-neoforge.jar",
 "tamanho": 8066262,
 "sha512": "08705dad6f71a55b6d87dc16894c8400b7c7a8435cd12cd91581360c49d9657ef2b65f67d65380147d6312ed03ce8875c91f70d06caafe4fd7879c9d6d0d29d6",
@@ -12725,18 +12710,6 @@ xwqOPnvIivmlycLfWKxMKprJDixQhyu0i2/84M0ayUrCW3AOrLvCArqDl5iNEhr6E2tCXGsN0Q4aEhss
 "desde": 1
 },
 {
-"caminho": "mods/lod-server-support-neoforge-0.25.0-1.21.1.jar",
-"tamanho": 14760866,
-"sha512": "fa15b30aa7e9acedccc6e96bd43cfe3cb55d05c87b9dff5a223da231275a7bd55cfbdf5b3e8eb6071eb29808794cfca8dddb922c5fa15b6074c7f09d713da52f",
-"links": [
-"https://cdn.modrinth.com/data/lKiXKLvv/versions/qLW43SHy/lod-server-support-neoforge-0.25.0%2B1.21.1.jar"
-],
-"ids": [
-"lss"
-],
-"desde": 1
-},
-{
 "caminho": "mods/lootjs-neoforge-1.21.1-3.7.0.jar",
 "tamanho": 247689,
 "sha512": "fab507e70197e74ffba43bd400066f55ef58c2f91cb213efedf4acd2a2ad7876d9de905f02788a0b6831304c2177fdc9996c435bcf855eabdb4daca7581270bc",
@@ -13039,18 +13012,6 @@ xwqOPnvIivmlycLfWKxMKprJDixQhyu0i2/84M0ayUrCW3AOrLvCArqDl5iNEhr6E2tCXGsN0Q4aEhss
 "desde": 1
 },
 {
-"caminho": "mods/roxy-1.21.1-NeoForge-0.5.1.jar",
-"tamanho": 6420300,
-"sha512": "fc794cc1d8ef9e4535612ad0cb32f7999d42ee25de8c1aa8b4b2f3816df6067b09e25cd581544b7eb6447f1218f2d41b91ea6c55d292309d5a771edc8ba7223b",
-"links": [
-"https://cdn.modrinth.com/data/Ap78bKTp/versions/SQcEe4E5/roxy-1.21.1-NeoForge-0.5.1.jar"
-],
-"ids": [
-"roxy"
-],
-"desde": 1
-},
-{
 "caminho": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
 "tamanho": 77326,
 "sha512": "d0824bac1900142ac9a53e68f7ec3b4c0d33d9366bbd3f1d0d93eed860e5eb6b5e6f5a215a69bfffa70bcb48573ff49b5a12bbaa96096ceac6636000d506027a",
@@ -13271,18 +13232,6 @@ xwqOPnvIivmlycLfWKxMKprJDixQhyu0i2/84M0ayUrCW3AOrLvCArqDl5iNEhr6E2tCXGsN0Q4aEhss
 "desde": 1
 },
 {
-"caminho": "mods/voxy-0.2.16-beta+1.21.11.jar",
-"tamanho": 12620254,
-"sha512": "d5159e2e745a9c50f16c67c54303b8a991dc5a1954e5cd7edc235c6f24ad2a045cb493e128717ed4e97352366ae83b03b3d73815342421e631c2a8995c48cccb",
-"links": [
-"https://cdn.modrinth.com/data/fxxUqruK/versions/H3w2nVdU/voxy-0.2.16-beta%2B1.21.11.jar"
-],
-"ids": [
-"voxy"
-],
-"desde": 1
-},
-{
 "caminho": "mods/waystones-neoforge-1.21.1-21.1.48.jar",
 "tamanho": 1254655,
 "sha512": "470a7141d90b55fe0cb615ecec2f8d39b503cbd8a9203f6f9e906dca3ffdc1fbf98a0662440658af012829a4dcf36f0b412c102e3bddcd61366a2ed8efcd78f0",
@@ -13375,16 +13324,44 @@ xwqOPnvIivmlycLfWKxMKprJDixQhyu0i2/84M0ayUrCW3AOrLvCArqDl5iNEhr6E2tCXGsN0Q4aEhss
 ],
 "pacote": {
 "caminho": "kubejs/pequenos.zip",
-"tamanho": 704795,
-"sha512": "4c38c7b4e7006fdfb50509023114bb7580a4969bbd5a0e786e9898884ad61e0c67672b3419f7a5c58547d3ae65bd12b5782e58d5e7ba0c69aa53301e5eceac06",
+"tamanho": 704443,
+"sha512": "f80763e074a8420d4f348001a40b5445cec052c264136a494438ede5b2f7c937d770ae5a4e6de9dd0f35015895048fd6023a0d618de606690a14feb47528218a",
 "links": [
-"arquivos/4c38c7b4e7006fdf/pequenos.zip"
+"arquivos/f80763e074a8420d/pequenos.zip"
 ]
 },
 "antigos": [
 {
+"caminho": "config/lss-client-config.yaml",
+"sha512": "e4c9799c856e1dacd15c3603c0e691d825a9b3d2383d2043a59dd4c70998911261efbdb0c30152fa1782832a132242897e73cb3e89d52bd8553ff1ba37b63767"
+},
+{
 "caminho": "mods/abismo-nevoa-1.2.0.jar",
 "sha512": "6854801e03322f84b952d52164fe9391f26c796f7fcd5d988bc867c19dc3dfa60c120c5f290461b3ce2ef5824748c35a3880c7827b2236cb5d05664ac9165e24"
+},
+{
+"caminho": "mods/abismo-nevoa-1.3.0.jar",
+"sha512": "3b21630587706c962d53ef58117524ff53218f5022280292b04d85f83d0451cbc1a3ea8e89d4bc250b0f4b38c6393d54091cccb73113d4d143812a00f7a81e12"
+},
+{
+"caminho": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+"sha512": "470ae4e8569484e6942a2f7e09a37ae58a58e0ad44f49f0d483db88024db19d41bfac3c68221c38623829871ade9d89bc5aa31cf0e682e798b2f9029b808011d"
+},
+{
+"caminho": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+"sha512": "50434296d92fbcecf26d8136587b01b87c8b5f8d5271f85a31e65522638f91ad59609dbad7ae6492e13a49477c34228e2dd5c0b3fad1ab4bc1885d7b5e808b53"
+},
+{
+"caminho": "mods/lod-server-support-neoforge-0.25.0-1.21.1.jar",
+"sha512": "fa15b30aa7e9acedccc6e96bd43cfe3cb55d05c87b9dff5a223da231275a7bd55cfbdf5b3e8eb6071eb29808794cfca8dddb922c5fa15b6074c7f09d713da52f"
+},
+{
+"caminho": "mods/roxy-1.21.1-NeoForge-0.5.1.jar",
+"sha512": "fc794cc1d8ef9e4535612ad0cb32f7999d42ee25de8c1aa8b4b2f3816df6067b09e25cd581544b7eb6447f1218f2d41b91ea6c55d292309d5a771edc8ba7223b"
+},
+{
+"caminho": "mods/voxy-0.2.16-beta+1.21.11.jar",
+"sha512": "d5159e2e745a9c50f16c67c54303b8a991dc5a1954e5cd7edc235c6f24ad2a045cb493e128717ed4e97352366ae83b03b3d73815342421e631c2a8995c48cccb"
 }
 ]
 }

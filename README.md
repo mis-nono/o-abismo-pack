@@ -1,6 +1,6 @@
 # O Abismo: pack dos jogadores
 
-Versão atual: **0.17.2** (28/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 997 MB depois de instalado.
+Versão atual: **0.17.3** (28/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 958 MB depois de instalado.
 
 **Primeira vez:** baixe e importe no seu launcher.
 - App do CurseForge: [O_Abismo_CurseForge.zip](https://github.com/mis-nono/o-abismo-pack/raw/main/completo/O_Abismo_CurseForge.zip)
@@ -11,6 +11,12 @@ Versão atual: **0.17.2** (28/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 997
 **Depois disso** o pack se atualiza sozinho: ao abrir o jogo aparece uma janela com as novidades e o botão Atualizar pack.
 
 ## Novidades
+### 0.17.3 (28/12/2026)
+- O Voxy saiu do pack: ele desenhava o terreno ao longe e pesava demais no PC.
+- Nesta atualização ele sai sozinho da pasta mods e vai para um backup. Seus mundos, mapas, opções e mods próprios ficam como estão.
+- Photon e Solas continuam no pack, e nenhum outro mod de vista distante entrou no lugar.
+- Se a janela pedir para abrir o jogo de novo, é só abrir: acontece uma vez.
+
 ### 0.17.2 (28/12/2026)
 - O pack agora se atualiza sozinho: esta janela aparece ao abrir o jogo quando sai uma versão nova.
 - Só o que mudou é baixado, sem reinstalar nada.
