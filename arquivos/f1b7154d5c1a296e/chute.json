@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "c:plates/iron"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "Z": {
+      "item": "abismo:mancal"
+    }
+  },
+  "pattern": [
+    "AZ",
+    "I ",
+    "A "
+  ],
+  "result": {
+    "count": 4,
+    "id": "create:chute"
+  }
+}

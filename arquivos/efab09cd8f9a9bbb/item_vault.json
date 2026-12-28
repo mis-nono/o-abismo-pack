@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:plates/iron"
+    },
+    "C": {
+      "tag": "c:barrels/wooden"
+    },
+    "Z": {
+      "item": "abismo:lente"
+    }
+  },
+  "pattern": [
+    "BZ",
+    "C ",
+    "B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:item_vault"
+  }
+}

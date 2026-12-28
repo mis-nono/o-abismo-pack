@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "tag": "c:glass_blocks/cheap"
+    },
+    "O": {
+      "tag": "c:ingots/osmium"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "pattern": [
+    "ZGS",
+    "GOG",
+    "SGS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:steel_casing"
+  }
+}

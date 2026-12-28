@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "create:mechanical_piston"
+    },
+    "S": {
+      "tag": "c:slimeballs"
+    },
+    "Z": {
+      "item": "abismo:rolamento_frio"
+    }
+  },
+  "pattern": [
+    "SZ",
+    "P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:sticky_mechanical_piston"
+  }
+}

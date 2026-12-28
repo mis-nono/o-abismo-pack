@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AZA",
+    "ISI",
+    "SIA"
+  ],
+  "key": {
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "Z": {
+      "item": "abismo:ceramica"
+    }
+  },
+  "result": {
+    "id": "createdieselgenerators:hammer"
+  }
+}

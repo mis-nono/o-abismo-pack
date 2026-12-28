@@ -1,0 +1,37 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 120,
+  "eu": 8,
+  "item_inputs": [
+    {
+      "item": "abismo:cal_viva",
+      "amount": 8
+    },
+    {
+      "item": "abismo:mancal",
+      "amount": 8
+    },
+    {
+      "item": "abismo:rolamento_frio",
+      "amount": 8
+    },
+    {
+      "item": "abismo:lente",
+      "amount": 8
+    },
+    {
+      "item": "create:precision_mechanism",
+      "amount": 2
+    },
+    {
+      "item": "abismo:chassi",
+      "amount": 4
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "abismo:eixo_central",
+      "amount": 1
+    }
+  ]
+}

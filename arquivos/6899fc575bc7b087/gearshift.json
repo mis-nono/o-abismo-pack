@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create:andesite_casing"
+    },
+    {
+      "item": "create:cogwheel"
+    },
+    {
+      "tag": "c:dusts/redstone"
+    },
+    {
+      "item": "abismo:mancal"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:gearshift"
+  }
+}

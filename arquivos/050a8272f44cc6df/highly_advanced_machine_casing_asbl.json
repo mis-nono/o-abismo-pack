@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZCA",
+    "CHC",
+    "ACA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:plates/titanium"
+    },
+    "C": {
+      "tag": "c:plates/chromium"
+    },
+    "H": {
+      "item": "modern_industrialization:turbo_machine_hull"
+    },
+    "Z": {
+      "item": "abismo:isolante"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:highly_advanced_machine_casing"
+  }
+}

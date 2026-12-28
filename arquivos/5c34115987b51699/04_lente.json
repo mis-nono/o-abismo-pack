@@ -1,0 +1,23 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "abismo:cristal_sideral"
+    },
+    {
+      "item": "abismo:cal_viva"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:glass"
+    }
+  ],
+  "results": [
+    {
+      "id": "abismo:lente",
+      "count": 6
+    }
+  ]
+}

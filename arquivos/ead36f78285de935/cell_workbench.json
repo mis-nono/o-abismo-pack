@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "minecraft:wool"
+    },
+    "b": {
+      "item": "ae2:calculation_processor"
+    },
+    "c": {
+      "tag": "c:ingots/iron"
+    },
+    "d": {
+      "tag": "c:chests/wooden"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "pattern": [
+    "aba",
+    "Zdc",
+    "ccc"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:cell_workbench"
+  }
+}

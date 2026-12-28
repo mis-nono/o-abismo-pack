@@ -1,0 +1,45 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 200,
+  "eu": 8,
+  "item_inputs": [
+    {
+      "tag": "c:plates/steel",
+      "amount": 2
+    },
+    {
+      "item": "modern_industrialization:steel_tank",
+      "amount": 1
+    },
+    {
+      "item": "modern_industrialization:fire_clay_bricks",
+      "amount": 3
+    },
+    {
+      "item": "minecraft:furnace",
+      "amount": 1
+    },
+    {
+      "item": "create:steam_engine",
+      "amount": 1
+    },
+    {
+      "item": "create:precision_mechanism",
+      "amount": 1
+    },
+    {
+      "item": "abismo:refratario",
+      "amount": 1
+    },
+    {
+      "item": "abismo:blindagem",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "modern_industrialization:steel_boiler"
+    }
+  ]
+}

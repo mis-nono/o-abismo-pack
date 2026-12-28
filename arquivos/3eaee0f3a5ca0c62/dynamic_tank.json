@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "pattern": [
+    "ZS ",
+    "SBS",
+    " S "
+  ],
+  "result": {
+    "count": 4,
+    "id": "mekanism:dynamic_tank"
+  }
+}

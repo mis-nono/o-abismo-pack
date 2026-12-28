@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "mekanismgenerators:reactor_glass"
+    },
+    "R": {
+      "tag": "c:storage_blocks/redstone"
+    },
+    "Z": {
+      "item": "abismo:matriz"
+    }
+  },
+  "pattern": [
+    "ZG ",
+    "GRG",
+    " G "
+  ],
+  "result": {
+    "count": 2,
+    "id": "mekanismgenerators:laser_focus_matrix"
+  }
+}

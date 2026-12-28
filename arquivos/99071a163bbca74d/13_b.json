@@ -1,0 +1,37 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 120,
+  "eu": 8,
+  "item_inputs": [
+    {
+      "item": "abismo:valvula",
+      "amount": 8
+    },
+    {
+      "item": "abismo:ceramica",
+      "amount": 8
+    },
+    {
+      "item": "abismo:vedacao",
+      "amount": 8
+    },
+    {
+      "item": "abismo:refratario",
+      "amount": 8
+    },
+    {
+      "item": "modern_industrialization:steel_machine_casing",
+      "amount": 2
+    },
+    {
+      "item": "abismo:blindagem",
+      "amount": 4
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "abismo:camisa_pressao",
+      "amount": 1
+    }
+  ]
+}

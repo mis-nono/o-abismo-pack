@@ -1,0 +1,15 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "abismo:pirita_termal"
+    }
+  ],
+  "results": [
+    {
+      "id": "abismo:pirita_moida",
+      "count": 3
+    }
+  ],
+  "processing_time": 180
+}

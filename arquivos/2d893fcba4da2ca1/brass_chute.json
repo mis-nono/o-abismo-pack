@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_connected:feature_enabled",
+      "tag": "create_connected:brass_chute"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "create:brass_ingot"
+    },
+    "S": {
+      "item": "create:brass_sheet"
+    },
+    "Z": {
+      "item": "abismo:lente"
+    }
+  },
+  "pattern": [
+    "SZ",
+    "I ",
+    "S "
+  ],
+  "result": {
+    "count": 4,
+    "id": "create_connected:brass_chute"
+  }
+}

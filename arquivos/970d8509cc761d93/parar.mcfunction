@@ -1,0 +1,1 @@
+cam-server stop @s

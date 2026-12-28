@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "c:ingots/iron"
+    },
+    "b": {
+      "item": "ae2:formation_core"
+    },
+    "c": {
+      "item": "minecraft:piston"
+    },
+    "Z": {
+      "item": "abismo:isolante"
+    }
+  },
+  "pattern": [
+    "aba",
+    "Zc "
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:export_bus"
+  }
+}

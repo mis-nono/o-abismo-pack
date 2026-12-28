@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZOc",
+    "NbN",
+    "cAc"
+  ],
+  "key": {
+    "O": {
+      "item": "modern_industrialization:or_gate"
+    },
+    "c": {
+      "item": "modern_industrialization:electronic_circuit"
+    },
+    "N": {
+      "item": "modern_industrialization:not_gate"
+    },
+    "A": {
+      "item": "modern_industrialization:and_gate"
+    },
+    "b": {
+      "item": "modern_industrialization:digital_circuit_board"
+    },
+    "Z": {
+      "item": "abismo:isolante"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:digital_circuit"
+  }
+}

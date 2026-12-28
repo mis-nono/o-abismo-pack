@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZAA",
+    "AGA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:plates/stainless_steel"
+    },
+    "G": {
+      "tag": "c:gears/stainless_steel"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:clean_stainless_steel_machine_casing"
+  }
+}

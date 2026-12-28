@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "tZ",
+    "p ",
+    "S "
+  ],
+  "key": {
+    "t": {
+      "item": "modern_industrialization:steel_tank"
+    },
+    "p": {
+      "item": "modern_industrialization:pump"
+    },
+    "S": {
+      "item": "modern_industrialization:steel_machine_casing"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:large_tank_hatch"
+  }
+}

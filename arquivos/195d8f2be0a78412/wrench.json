@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "tag": "c:plates/gold"
+    },
+    "P": {
+      "item": "create:cogwheel"
+    },
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "Z": {
+      "item": "abismo:mancal"
+    }
+  },
+  "pattern": [
+    "GG",
+    "GP",
+    "ZS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:wrench"
+  }
+}

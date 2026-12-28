@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "c:rods/wooden"
+    },
+    "b": {
+      "tag": "c:ingots/copper"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "Z a",
+    "  b"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:crank"
+  }
+}

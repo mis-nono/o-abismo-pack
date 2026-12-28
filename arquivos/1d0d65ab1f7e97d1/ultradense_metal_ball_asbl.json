@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TZT",
+    "lIl",
+    "TlT"
+  ],
+  "key": {
+    "T": {
+      "item": "modern_industrialization:tungsten_large_plate"
+    },
+    "l": {
+      "tag": "c:plates/lead"
+    },
+    "I": {
+      "tag": "c:plates/iridium"
+    },
+    "Z": {
+      "item": "abismo:matriz"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:ultradense_metal_ball"
+  }
+}

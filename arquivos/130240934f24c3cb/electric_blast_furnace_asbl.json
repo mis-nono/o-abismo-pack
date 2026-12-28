@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZYC",
+    "CHC",
+    "CFC"
+  ],
+  "key": {
+    "C": {
+      "item": "modern_industrialization:cupronickel_wire_magnetic"
+    },
+    "H": {
+      "item": "modern_industrialization:basic_machine_hull"
+    },
+    "F": {
+      "item": "minecraft:blast_furnace"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    },
+    "Y": {
+      "item": "abismo:blindagem"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:electric_blast_furnace"
+  }
+}

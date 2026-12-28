@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PZP",
+    "GCG",
+    "Ypp"
+  ],
+  "key": {
+    "G": {
+      "tag": "c:gears/bronze"
+    },
+    "C": {
+      "item": "modern_industrialization:steel_machine_casing"
+    },
+    "p": {
+      "tag": "modern_industrialization:fluid_pipes"
+    },
+    "P": {
+      "tag": "modern_industrialization:item_pipes"
+    },
+    "Z": {
+      "item": "abismo:refratario"
+    },
+    "Y": {
+      "item": "abismo:blindagem"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:steel_packer",
+    "count": 1
+  }
+}

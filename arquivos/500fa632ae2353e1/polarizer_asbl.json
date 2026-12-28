@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZLw",
+    "pHp",
+    "wLw"
+  ],
+  "key": {
+    "w": {
+      "item": "modern_industrialization:tin_wire"
+    },
+    "H": {
+      "item": "modern_industrialization:basic_machine_hull"
+    },
+    "p": {
+      "item": "modern_industrialization:tin_cable"
+    },
+    "L": {
+      "item": "modern_industrialization:inductor"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:polarizer"
+  }
+}

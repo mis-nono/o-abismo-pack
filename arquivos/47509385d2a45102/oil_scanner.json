@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ACA",
+    "SIS",
+    "ZI "
+  ],
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "S": {
+      "tag": "c:plates/iron"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "C": {
+      "item": "minecraft:clock"
+    },
+    "Z": {
+      "item": "abismo:ceramica"
+    }
+  },
+  "result": {
+    "id": "createdieselgenerators:oil_scanner",
+    "count": 1
+  }
+}

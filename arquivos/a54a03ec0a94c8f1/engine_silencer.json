@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SWA",
+    "WPW",
+    "ZWS"
+  ],
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "S": {
+      "tag": "c:plates/iron"
+    },
+    "W": {
+      "tag": "minecraft:wool"
+    },
+    "P": {
+      "item": "create:fluid_pipe"
+    },
+    "Z": {
+      "item": "abismo:ceramica"
+    }
+  },
+  "result": {
+    "id": "createdieselgenerators:engine_silencer"
+  }
+}

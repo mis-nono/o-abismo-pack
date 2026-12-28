@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "c:plates/gold"
+    },
+    "D": {
+      "item": "create:depot"
+    },
+    "I": {
+      "item": "create:cogwheel"
+    },
+    "Z": {
+      "item": "abismo:rolamento_frio"
+    }
+  },
+  "pattern": [
+    "AZ",
+    "D ",
+    "I "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:weighted_ejector"
+  }
+}

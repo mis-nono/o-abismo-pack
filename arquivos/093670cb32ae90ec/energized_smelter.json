@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "mekanism:alloys/basic"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "G": {
+      "tag": "c:glass_blocks/cheap"
+    },
+    "X": {
+      "item": "mekanism:steel_casing"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "ZXG",
+    "ACA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:energized_smelter"
+  }
+}

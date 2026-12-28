@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "P": {
+      "tag": "c:ingots/copper"
+    },
+    "Z": {
+      "item": "abismo:rolamento_frio"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "PGP",
+    "Z  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:copper_diving_helmet"
+  }
+}

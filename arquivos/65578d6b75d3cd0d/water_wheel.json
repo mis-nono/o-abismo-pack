@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZLP",
+    "CSC",
+    "PLP"
+  ],
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "L": {
+      "tag": "minecraft:logs"
+    },
+    "C": {
+      "item": "minecraft:copper_block"
+    },
+    "S": {
+      "item": "create:shaft"
+    },
+    "Z": {
+      "item": "abismo:mancal"
+    }
+  },
+  "result": {
+    "id": "create:water_wheel",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZAA",
+    "AHA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:plates/stainless_steel"
+    },
+    "H": {
+      "item": "modern_industrialization:advanced_machine_hull"
+    },
+    "Z": {
+      "item": "abismo:isolante"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:turbo_machine_casing"
+  }
+}

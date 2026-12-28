@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZP ",
+    "cCc",
+    " P "
+  ],
+  "key": {
+    "C": {
+      "item": "create:copper_casing"
+    },
+    "c": {
+      "item": "minecraft:chain"
+    },
+    "P": {
+      "item": "create:fluid_pipe"
+    },
+    "Z": {
+      "item": "abismo:ceramica"
+    }
+  },
+  "result": {
+    "id": "createdieselgenerators:pumpjack_hole",
+    "count": 1
+  }
+}

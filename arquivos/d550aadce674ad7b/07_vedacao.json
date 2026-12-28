@@ -1,0 +1,31 @@
+{
+  "type": "modern_industrialization:mixer",
+  "duration": 120,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "item": "abismo:coral_mineral",
+      "amount": 1
+    },
+    {
+      "item": "abismo:rolamento_frio",
+      "amount": 1
+    },
+    {
+      "item": "abismo:ceramica",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "abismo:vedacao",
+      "amount": 8
+    }
+  ],
+  "fluid_inputs": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 250
+    }
+  ]
+}

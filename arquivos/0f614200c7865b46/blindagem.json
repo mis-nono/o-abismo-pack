@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:blackstone"
+    },
+    {
+      "item": "minecraft:sandstone"
+    },
+    {
+      "item": "minecraft:prismarine"
+    },
+    {
+      "item": "minecraft:polished_basalt"
+    },
+    {
+      "item": "abismo:valvula"
+    },
+    {
+      "item": "abismo:ceramica"
+    },
+    {
+      "item": "abismo:vedacao"
+    },
+    {
+      "item": "abismo:refratario"
+    }
+  ],
+  "result": {
+    "id": "abismo:blindagem",
+    "count": 4
+  }
+}

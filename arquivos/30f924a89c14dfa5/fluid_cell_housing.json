@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "ae2:quartz_glass"
+    },
+    "b": {
+      "tag": "c:dusts/redstone"
+    },
+    "c": {
+      "tag": "c:ingots/copper"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "pattern": [
+    "aba",
+    "bZb",
+    "ccc"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:fluid_cell_housing"
+  }
+}

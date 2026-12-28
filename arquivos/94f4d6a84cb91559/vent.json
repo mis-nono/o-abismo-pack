@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "mekanismgenerators:turbine_casing"
+    },
+    "B": {
+      "item": "minecraft:iron_bars"
+    },
+    "Z": {
+      "item": "abismo:isolante"
+    }
+  },
+  "pattern": [
+    "Z# ",
+    "#B#",
+    " # "
+  ],
+  "result": {
+    "count": 2,
+    "id": "mekanismgenerators:turbine_vent"
+  }
+}

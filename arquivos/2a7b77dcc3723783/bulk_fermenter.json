@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "Z  "
+  ],
+  "key": {
+    "B": {
+      "tag": "c:barrels/wooden"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "Z": {
+      "item": "abismo:ceramica"
+    }
+  },
+  "result": {
+    "id": "createdieselgenerators:bulk_fermenter"
+  }
+}

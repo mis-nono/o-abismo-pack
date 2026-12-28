@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "mekanism:sps_casing"
+    },
+    "C": {
+      "tag": "c:circuits/ultimate"
+    },
+    "Z": {
+      "item": "abismo:matriz"
+    }
+  },
+  "pattern": [
+    "Z# ",
+    "#C#",
+    " # "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:sps_port"
+  }
+}

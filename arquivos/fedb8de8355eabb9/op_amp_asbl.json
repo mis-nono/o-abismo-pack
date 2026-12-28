@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZTT",
+    "rdr",
+    "rTT"
+  ],
+  "key": {
+    "r": {
+      "item": "modern_industrialization:resistor"
+    },
+    "T": {
+      "item": "modern_industrialization:transistor"
+    },
+    "d": {
+      "item": "modern_industrialization:diode"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:op_amp"
+  }
+}

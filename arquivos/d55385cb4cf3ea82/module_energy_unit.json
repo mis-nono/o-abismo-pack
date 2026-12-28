@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "mekanism:basic_induction_cell"
+    },
+    "A": {
+      "tag": "c:alloys/advanced"
+    },
+    "H": {
+      "item": "mekanism:hdpe_sheet"
+    },
+    "P": {
+      "item": "mekanism:module_base"
+    },
+    "Z": {
+      "item": "abismo:matriz"
+    }
+  },
+  "pattern": [
+    "Z#A",
+    "APA",
+    "HHH"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:module_energy_unit"
+  }
+}

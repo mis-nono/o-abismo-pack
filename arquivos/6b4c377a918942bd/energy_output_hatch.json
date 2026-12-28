@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "U": {
+      "item": "modern_industrialization:advanced_machine_hull"
+    },
+    "V": {
+      "item": "modern_industrialization:electrum_cable"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "pattern": [
+    "UZ",
+    "V "
+  ],
+  "result": {
+    "count": 1,
+    "id": "modern_industrialization:mv_energy_output_hatch"
+  }
+}

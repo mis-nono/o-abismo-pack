@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create:electron_tube"
+    },
+    {
+      "item": "create:electron_tube"
+    },
+    {
+      "item": "abismo:lente"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "create:nixie_tube"
+  }
+}

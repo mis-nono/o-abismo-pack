@@ -1,0 +1,17 @@
+{
+  "type": "modern_industrialization:macerator",
+  "duration": 120,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "item": "abismo:fosforita",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "abismo:fosfato",
+      "amount": 4
+    }
+  ]
+}

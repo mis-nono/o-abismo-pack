@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "minecraft:iron_bars"
+    },
+    "S": {
+      "item": "create:copper_casing"
+    },
+    "Z": {
+      "item": "abismo:rolamento_frio"
+    }
+  },
+  "pattern": [
+    "PZ",
+    "S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:item_drain"
+  }
+}

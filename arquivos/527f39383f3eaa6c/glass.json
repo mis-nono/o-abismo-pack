@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "tag": "c:glass_blocks/cheap"
+    },
+    "I": {
+      "tag": "c:ingots/lead"
+    },
+    "S": {
+      "item": "mekanism:enriched_iron"
+    },
+    "Z": {
+      "item": "abismo:isolante"
+    }
+  },
+  "pattern": [
+    "SZS",
+    "IGI",
+    "SIS"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mekanismgenerators:reactor_glass"
+  }
+}

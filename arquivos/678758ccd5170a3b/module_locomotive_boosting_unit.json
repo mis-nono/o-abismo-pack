@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:diamond_leggings"
+    },
+    "A": {
+      "tag": "c:alloys/elite"
+    },
+    "E": {
+      "item": "mekanism:energy_tablet"
+    },
+    "H": {
+      "tag": "c:pellets/polonium"
+    },
+    "P": {
+      "item": "mekanism:module_base"
+    },
+    "Z": {
+      "item": "abismo:matriz"
+    }
+  },
+  "pattern": [
+    "A#A",
+    "EPE",
+    "ZHH"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:module_locomotive_boosting_unit"
+  }
+}

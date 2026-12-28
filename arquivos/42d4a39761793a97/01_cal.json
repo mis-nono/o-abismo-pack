@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "abismo:calcita_viva"
+  },
+  "result": {
+    "id": "abismo:cal_viva",
+    "count": 3
+  },
+  "experience": 0.35,
+  "cookingtime": 180
+}

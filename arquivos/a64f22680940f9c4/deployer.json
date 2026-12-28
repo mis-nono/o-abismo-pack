@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "create:electron_tube"
+    },
+    "C": {
+      "item": "create:andesite_casing"
+    },
+    "I": {
+      "item": "create:brass_hand"
+    },
+    "Z": {
+      "item": "abismo:lente"
+    },
+    "Y": {
+      "item": "abismo:chassi"
+    }
+  },
+  "pattern": [
+    "BZ",
+    "CY",
+    "I "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:deployer"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZA ",
+    "ADA",
+    "PCP"
+  ],
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "P": {
+      "item": "create:iron_sheet"
+    },
+    "C": {
+      "item": "create:andesite_casing"
+    },
+    "Z": {
+      "item": "abismo:rolamento_frio"
+    }
+  },
+  "result": {
+    "id": "create:mechanical_drill",
+    "count": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AFA",
+    "ZES",
+    "PBP"
+  ],
+  "key": {
+    "E": {
+      "item": "create:steam_engine"
+    },
+    "B": {
+      "tag": "c:storage_blocks/brass"
+    },
+    "S": {
+      "tag": "c:plates/brass"
+    },
+    "F": {
+      "item": "minecraft:flint_and_steel"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "P": {
+      "item": "create:fluid_pipe"
+    },
+    "Z": {
+      "item": "abismo:refratario"
+    }
+  },
+  "result": {
+    "id": "createdieselgenerators:huge_diesel_engine"
+  }
+}

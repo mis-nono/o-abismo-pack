@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "create:cuckoo_clock"
+    },
+    "C": {
+      "tag": "c:gunpowders"
+    },
+    "Z": {
+      "item": "abismo:rolamento_frio"
+    }
+  },
+  "pattern": [
+    "ZC ",
+    "CBC",
+    " C "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:mysterious_cuckoo_clock"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "Zra",
+    "rRr",
+    "ara"
+  ],
+  "key": {
+    "r": {
+      "tag": "c:plates/stainless_steel"
+    },
+    "R": {
+      "item": "modern_industrialization:stainless_steel_rotor"
+    },
+    "a": {
+      "tag": "c:plates/aluminum"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:air_intake"
+  }
+}

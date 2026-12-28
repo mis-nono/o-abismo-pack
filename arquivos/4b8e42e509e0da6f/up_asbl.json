@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZO ",
+    "IHI",
+    "I I"
+  ],
+  "key": {
+    "H": {
+      "item": "modern_industrialization:advanced_machine_hull"
+    },
+    "I": {
+      "item": "modern_industrialization:electrum_cable"
+    },
+    "O": {
+      "item": "modern_industrialization:aluminum_cable"
+    },
+    "Z": {
+      "item": "abismo:isolante"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:mv_hv_transformer"
+  }
+}

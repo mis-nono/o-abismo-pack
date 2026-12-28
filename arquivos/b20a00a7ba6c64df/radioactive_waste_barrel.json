@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/lead"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "Z": {
+      "item": "abismo:isolante"
+    }
+  },
+  "pattern": [
+    "SIS",
+    "IZI",
+    "SIS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:radioactive_waste_barrel"
+  }
+}

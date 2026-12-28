@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AYA",
+    "ZBZ",
+    "AZA"
+  ],
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "Z": {
+      "tag": "c:ingots/zinc"
+    },
+    "B": {
+      "item": "create:mechanical_bearing"
+    },
+    "Y": {
+      "item": "abismo:ceramica"
+    }
+  },
+  "result": {
+    "id": "createdieselgenerators:pumpjack_bearing"
+  }
+}

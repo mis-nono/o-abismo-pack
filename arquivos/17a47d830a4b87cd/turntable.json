@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "S": {
+      "item": "create:shaft"
+    },
+    "Z": {
+      "item": "abismo:rolamento_frio"
+    }
+  },
+  "pattern": [
+    "PZ",
+    "S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:turntable"
+  }
+}

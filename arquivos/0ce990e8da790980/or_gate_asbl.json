@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZA ",
+    "wdw",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "modern_industrialization:op_amp"
+    },
+    "w": {
+      "item": "modern_industrialization:aluminum_wire"
+    },
+    "d": {
+      "item": "modern_industrialization:diode"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:or_gate"
+  }
+}

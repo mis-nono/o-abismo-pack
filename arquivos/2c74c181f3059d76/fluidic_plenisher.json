@@ -1,0 +1,27 @@
+{
+  "type": "mekanism:mek_data",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "I": {
+      "tag": "c:ingots/tin"
+    },
+    "P": {
+      "item": "mekanism:electric_pump"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "pattern": [
+    "ZII",
+    "CPC",
+    "III"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:fluidic_plenisher"
+  }
+}

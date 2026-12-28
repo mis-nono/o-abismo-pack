@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:circuits/basic"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "pattern": [
+    "S#S",
+    "Z  "
+  ],
+  "result": {
+    "count": 8,
+    "id": "mekanism:basic_logistical_transporter"
+  }
+}

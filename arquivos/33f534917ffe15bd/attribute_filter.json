@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "c:nuggets/brass"
+    },
+    "S": {
+      "tag": "minecraft:wool"
+    },
+    "Z": {
+      "item": "abismo:lente"
+    }
+  },
+  "pattern": [
+    "ASA",
+    "Z  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:attribute_filter"
+  }
+}

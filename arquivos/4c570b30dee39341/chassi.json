@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:moss_block"
+    },
+    {
+      "item": "minecraft:tuff"
+    },
+    {
+      "item": "minecraft:packed_ice"
+    },
+    {
+      "item": "minecraft:smooth_basalt"
+    },
+    {
+      "item": "abismo:cal_viva"
+    },
+    {
+      "item": "abismo:mancal"
+    },
+    {
+      "item": "abismo:rolamento_frio"
+    },
+    {
+      "item": "abismo:lente"
+    }
+  ],
+  "result": {
+    "id": "abismo:chassi",
+    "count": 4
+  }
+}

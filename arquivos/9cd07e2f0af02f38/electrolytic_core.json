@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:dusts/gold"
+    },
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "I": {
+      "tag": "c:dusts/iron"
+    },
+    "O": {
+      "tag": "c:dusts/osmium"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "pattern": [
+    "AZA",
+    "IA#",
+    "AOA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:electrolytic_core"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "mekanism:mek_data",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "T": {
+      "item": "mekanism:basic_chemical_tank"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "pattern": [
+    "ZC ",
+    "ATA",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:scuba_tank"
+  }
+}

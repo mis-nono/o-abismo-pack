@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ae2:wireless_terminal"
+    },
+    {
+      "item": "minecraft:crafting_table"
+    },
+    {
+      "item": "ae2:calculation_processor"
+    },
+    {
+      "item": "abismo:isolante"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:wireless_crafting_terminal"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "ae2:smooth_sky_stone_block"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "aZa",
+    "aaa"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:smooth_sky_stone_chest"
+  }
+}

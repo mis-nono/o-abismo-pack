@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZBA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:andesite"
+    },
+    "B": {
+      "item": "create:zinc_ingot"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "Z": {
+      "item": "abismo:mancal"
+    }
+  },
+  "result": {
+    "id": "create:andesite_alloy",
+    "count": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:metallurgic_infusing",
+  "output": {
+    "id": "abismo:semente_ativa",
+    "count": 1
+  },
+  "item_input": {
+    "count": 1,
+    "item": "abismo:semente"
+  },
+  "per_tick_usage": false,
+  "chemical_input": {
+    "chemical": "mekanism:redstone",
+    "amount": 10
+  }
+}

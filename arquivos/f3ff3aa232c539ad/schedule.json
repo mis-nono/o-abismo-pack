@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:plates/obsidian"
+    },
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "abismo:lente"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "create:schedule"
+  }
+}

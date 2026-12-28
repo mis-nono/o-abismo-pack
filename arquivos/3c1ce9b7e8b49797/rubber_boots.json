@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SZS",
+    "S S"
+  ],
+  "key": {
+    "S": {
+      "item": "modern_industrialization:rubber_sheet"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:rubber_boots"
+  }
+}

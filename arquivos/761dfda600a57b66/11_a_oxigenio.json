@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:purifying",
+  "output": {
+    "id": "abismo:floco",
+    "count": 4
+  },
+  "item_input": {
+    "count": 1,
+    "item": "abismo:obsidiana_irisada"
+  },
+  "per_tick_usage": true,
+  "chemical_input": {
+    "chemical": "mekanism:oxygen",
+    "amount": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "R": {
+      "tag": "c:rods/iron"
+    },
+    "Z": {
+      "item": "abismo:lente"
+    }
+  },
+  "pattern": [
+    "PZ",
+    "R ",
+    "P "
+  ],
+  "result": {
+    "count": 24,
+    "id": "createaddition:spool"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZAA",
+    "AHA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:plates/aluminum"
+    },
+    "H": {
+      "item": "modern_industrialization:basic_machine_hull"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:advanced_machine_casing"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "c:rods/wooden"
+    },
+    "S": {
+      "item": "create:andesite_casing"
+    },
+    "Z": {
+      "item": "abismo:rolamento_frio"
+    }
+  },
+  "pattern": [
+    "PZ",
+    "S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:analog_lever"
+  }
+}

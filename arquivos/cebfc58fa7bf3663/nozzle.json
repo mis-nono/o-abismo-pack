@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "minecraft:wool"
+    },
+    "S": {
+      "item": "create:andesite_alloy"
+    },
+    "Z": {
+      "item": "abismo:rolamento_frio"
+    }
+  },
+  "pattern": [
+    "ZS ",
+    " C ",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:nozzle"
+  }
+}

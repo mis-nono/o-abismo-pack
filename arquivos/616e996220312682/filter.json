@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "c:nuggets/iron"
+    },
+    "S": {
+      "tag": "minecraft:wool"
+    },
+    "Z": {
+      "item": "abismo:rolamento_frio"
+    }
+  },
+  "pattern": [
+    "ASA",
+    "Z  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:filter"
+  }
+}

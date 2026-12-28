@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "bbb",
+    "ZHL",
+    "bbb"
+  ],
+  "key": {
+    "b": {
+      "item": "modern_industrialization:sodium_battery"
+    },
+    "H": {
+      "item": "modern_industrialization:turbo_machine_hull"
+    },
+    "L": {
+      "tag": "c:plates/battery_alloy"
+    },
+    "Z": {
+      "item": "abismo:isolante"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:hv_storage_unit"
+  }
+}

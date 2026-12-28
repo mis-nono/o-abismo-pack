@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "abismo:item/bussola_das_fendas_desperta"
+  }
+}

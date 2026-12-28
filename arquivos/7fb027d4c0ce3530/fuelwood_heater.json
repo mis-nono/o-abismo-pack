@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:furnace"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "X": {
+      "item": "mekanism:steel_casing"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "pattern": [
+    "ZCS",
+    "#X#",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:fuelwood_heater"
+  }
+}

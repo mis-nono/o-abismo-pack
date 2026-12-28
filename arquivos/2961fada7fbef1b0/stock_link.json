@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "create:item_vault"
+    },
+    "C": {
+      "item": "create:transmitter"
+    },
+    "Z": {
+      "item": "abismo:lente"
+    }
+  },
+  "pattern": [
+    "CZ",
+    "B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:stock_link"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "S": {
+      "item": "createaddition:spool"
+    },
+    "W": {
+      "tag": "c:wires/electrum"
+    },
+    "Z": {
+      "item": "abismo:lente"
+    }
+  },
+  "pattern": [
+    "ZW ",
+    "WSW",
+    " W "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createaddition:electrum_spool"
+  }
+}

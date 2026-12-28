@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:pellets/polonium"
+    },
+    "A": {
+      "tag": "c:alloys/ultimate"
+    },
+    "X": {
+      "item": "mekanism:steel_casing"
+    },
+    "Z": {
+      "item": "abismo:matriz"
+    }
+  },
+  "pattern": [
+    "Z#A",
+    "#X#",
+    "A#A"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mekanismgenerators:fusion_reactor_frame"
+  }
+}

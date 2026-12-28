@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rZ",
+    "c ",
+    "r "
+  ],
+  "key": {
+    "r": {
+      "item": "modern_industrialization:rubber_sheet"
+    },
+    "c": {
+      "tag": "c:plates/copper"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:analog_circuit_board"
+  }
+}

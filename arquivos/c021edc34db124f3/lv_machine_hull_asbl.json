@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PAP",
+    "ZCB",
+    "ccc"
+  ],
+  "key": {
+    "A": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "c": {
+      "item": "modern_industrialization:tin_cable"
+    },
+    "B": {
+      "item": "modern_industrialization:redstone_battery"
+    },
+    "C": {
+      "item": "modern_industrialization:steel_machine_casing"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:basic_machine_hull"
+  }
+}

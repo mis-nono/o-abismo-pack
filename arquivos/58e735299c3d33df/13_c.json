@@ -1,0 +1,37 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 120,
+  "eu": 8,
+  "item_inputs": [
+    {
+      "item": "abismo:bobina",
+      "amount": 8
+    },
+    {
+      "item": "abismo:semicondutor",
+      "amount": 8
+    },
+    {
+      "item": "abismo:isolante",
+      "amount": 8
+    },
+    {
+      "item": "abismo:matriz",
+      "amount": 8
+    },
+    {
+      "item": "ae2:engineering_processor",
+      "amount": 2
+    },
+    {
+      "item": "abismo:blindagem_final",
+      "amount": 4
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "abismo:painel_controle",
+      "amount": 1
+    }
+  ]
+}

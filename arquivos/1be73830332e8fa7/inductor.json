@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "Zww",
+    "wrw",
+    "www"
+  ],
+  "key": {
+    "r": {
+      "tag": "c:rods/steel"
+    },
+    "w": {
+      "item": "modern_industrialization:copper_wire"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:inductor"
+  }
+}

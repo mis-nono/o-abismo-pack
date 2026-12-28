@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "ae2:all_fluix"
+    },
+    "b": {
+      "tag": "c:ingots/iron"
+    },
+    "c": {
+      "item": "ae2:annihilation_core"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "bcb",
+    "Z  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:annihilation_plane"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZPG",
+    "YAC",
+    "BIB"
+  ],
+  "key": {
+    "G": {
+      "item": "create:golden_sheet"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "C": {
+      "item": "create:copper_sheet"
+    },
+    "A": {
+      "item": "create:brass_ingot"
+    },
+    "B": {
+      "item": "minecraft:copper_block"
+    },
+    "I": {
+      "item": "minecraft:piston"
+    },
+    "Z": {
+      "item": "abismo:valvula"
+    },
+    "Y": {
+      "item": "abismo:chassi"
+    }
+  },
+  "result": {
+    "id": "create:steam_engine",
+    "count": 1
+  }
+}

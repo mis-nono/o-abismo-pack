@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZpY",
+    "rHr",
+    "GpG"
+  ],
+  "key": {
+    "G": {
+      "tag": "c:gears/bronze"
+    },
+    "H": {
+      "item": "modern_industrialization:steel_machine_casing"
+    },
+    "p": {
+      "tag": "modern_industrialization:fluid_pipes"
+    },
+    "r": {
+      "item": "modern_industrialization:bronze_rotor"
+    },
+    "Z": {
+      "item": "abismo:refratario"
+    },
+    "Y": {
+      "item": "abismo:blindagem"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:steel_wiremill"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "mekanism:mek_data",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:dusts/diamond"
+    },
+    "I": {
+      "tag": "c:ingots/bronze"
+    },
+    "P": {
+      "item": "mekanism:jetpack"
+    },
+    "S": {
+      "tag": "c:storage_blocks/steel"
+    },
+    "Z": {
+      "item": "abismo:isolante"
+    }
+  },
+  "pattern": [
+    "#Z#",
+    "ISI",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:jetpack_armored"
+  }
+}

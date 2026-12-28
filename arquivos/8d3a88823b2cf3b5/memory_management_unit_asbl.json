@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZWW",
+    "wPw",
+    "WWW"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/emerald"
+    },
+    "w": {
+      "item": "modern_industrialization:silicon_wafer"
+    },
+    "W": {
+      "item": "modern_industrialization:platinum_fine_wire"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:memory_management_unit",
+    "count": 1
+  }
+}

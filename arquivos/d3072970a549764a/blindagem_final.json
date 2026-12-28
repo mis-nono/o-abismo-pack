@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:deepslate_tiles"
+    },
+    {
+      "item": "minecraft:red_nether_bricks"
+    },
+    {
+      "item": "minecraft:polished_blackstone"
+    },
+    {
+      "item": "minecraft:deepslate_bricks"
+    },
+    {
+      "item": "abismo:bobina"
+    },
+    {
+      "item": "abismo:semicondutor"
+    },
+    {
+      "item": "abismo:isolante"
+    },
+    {
+      "item": "abismo:matriz"
+    }
+  ],
+  "result": {
+    "id": "abismo:blindagem_final",
+    "count": 4
+  }
+}

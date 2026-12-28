@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "c:ingots/copper"
+    },
+    "P": {
+      "tag": "c:plates/gold"
+    },
+    "Z": {
+      "item": "abismo:valvula"
+    }
+  },
+  "pattern": [
+    "PZ",
+    "C "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:steam_whistle"
+  }
+}

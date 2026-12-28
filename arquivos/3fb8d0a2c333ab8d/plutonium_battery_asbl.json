@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "cac",
+    "BZB",
+    "BrB"
+  ],
+  "key": {
+    "a": {
+      "tag": "c:plates/battery_alloy"
+    },
+    "c": {
+      "item": "modern_industrialization:superconductor_cable"
+    },
+    "B": {
+      "item": "modern_industrialization:battery_alloy_curved_plate"
+    },
+    "r": {
+      "tag": "c:dusts/plutonium"
+    },
+    "Z": {
+      "item": "abismo:matriz"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:plutonium_battery"
+  }
+}

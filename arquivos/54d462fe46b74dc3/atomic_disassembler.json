@@ -1,0 +1,30 @@
+{
+  "type": "mekanism:mek_data",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "tag": "mekanism:alloys/atomic"
+    },
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "E": {
+      "item": "mekanism:energy_tablet"
+    },
+    "I": {
+      "tag": "c:ingots/refined_obsidian"
+    },
+    "Z": {
+      "item": "abismo:matriz"
+    }
+  },
+  "pattern": [
+    "AEA",
+    "A#A",
+    "ZI "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:atomic_disassembler"
+  }
+}

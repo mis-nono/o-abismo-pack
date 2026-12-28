@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "c:glass_blocks/cheap"
+    },
+    "b": {
+      "item": "ae2:drive"
+    },
+    "c": {
+      "item": "ae2:fluix_glass_cable"
+    },
+    "d": {
+      "tag": "c:ingots/iron"
+    },
+    "e": {
+      "item": "ae2:logic_processor"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "pattern": [
+    "Zaa",
+    "bcb",
+    "ded"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:io_port"
+  }
+}

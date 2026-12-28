@@ -1,0 +1,33 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 120,
+  "eu": 8,
+  "item_inputs": [
+    {
+      "item": "abismo:eixo_central",
+      "amount": 2
+    },
+    {
+      "item": "abismo:camisa_pressao",
+      "amount": 2
+    },
+    {
+      "item": "abismo:painel_controle",
+      "amount": 2
+    },
+    {
+      "item": "mekanism:alloy_atomic",
+      "amount": 4
+    },
+    {
+      "item": "modern_industrialization:electronic_circuit",
+      "amount": 4
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "abismo:coracao",
+      "amount": 1
+    }
+  ]
+}

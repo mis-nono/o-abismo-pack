@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZPP",
+    "PGP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "G": {
+      "tag": "c:gears/steel"
+    },
+    "Z": {
+      "item": "abismo:refratario"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:steel_machine_casing"
+  }
+}

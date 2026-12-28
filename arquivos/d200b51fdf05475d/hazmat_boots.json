@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": {
+      "tag": "c:dyes/black"
+    },
+    "I": {
+      "tag": "c:ingots/lead"
+    },
+    "Z": {
+      "item": "abismo:isolante"
+    }
+  },
+  "pattern": [
+    "IZI",
+    "IDI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:hazmat_boots"
+  }
+}

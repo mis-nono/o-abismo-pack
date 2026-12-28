@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZT#",
+    "EFP",
+    "BBB"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:plates/bronze"
+    },
+    "T": {
+      "item": "modern_industrialization:bronze_tank"
+    },
+    "B": {
+      "item": "modern_industrialization:fire_clay_bricks"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "E": {
+      "item": "create:steam_engine"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "Z": {
+      "item": "abismo:valvula"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:bronze_boiler",
+    "count": 1
+  }
+}

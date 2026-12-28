@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:obsidian"
+    },
+    "A": {
+      "tag": "c:alloys/elite"
+    },
+    "H": {
+      "tag": "c:pellets/polonium"
+    },
+    "P": {
+      "item": "mekanism:module_base"
+    },
+    "Z": {
+      "item": "abismo:matriz"
+    }
+  },
+  "pattern": [
+    "AZA",
+    "#P#",
+    "H#H"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:module_gyroscopic_stabilization_unit"
+  }
+}

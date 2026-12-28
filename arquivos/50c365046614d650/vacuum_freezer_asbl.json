@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZPP",
+    "CHC",
+    "pCp"
+  ],
+  "key": {
+    "C": {
+      "item": "modern_industrialization:electronic_circuit"
+    },
+    "H": {
+      "item": "modern_industrialization:advanced_machine_hull"
+    },
+    "P": {
+      "item": "modern_industrialization:large_pump"
+    },
+    "p": {
+      "item": "modern_industrialization:aluminum_large_plate"
+    },
+    "Z": {
+      "item": "abismo:isolante"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:vacuum_freezer"
+  }
+}

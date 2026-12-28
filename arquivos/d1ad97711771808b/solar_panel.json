@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "G": {
+      "tag": "c:glass_panes"
+    },
+    "O": {
+      "tag": "c:ingots/osmium"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "pattern": [
+    "ZGG",
+    "RAR",
+    "OOO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismgenerators:solar_panel"
+  }
+}

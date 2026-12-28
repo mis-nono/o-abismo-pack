@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:dried_kelp"
+    },
+    "Z": {
+      "item": "abismo:mancal"
+    }
+  },
+  "pattern": [
+    "DDD",
+    "DDD",
+    "Z  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:belt_connector"
+  }
+}

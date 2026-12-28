@@ -1,0 +1,14 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "abismo:po_frio"
+    }
+  ],
+  "results": [
+    {
+      "id": "abismo:rolamento_frio",
+      "count": 2
+    }
+  ]
+}

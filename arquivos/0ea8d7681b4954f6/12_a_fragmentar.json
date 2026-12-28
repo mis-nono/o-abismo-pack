@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crushing",
+  "output": {
+    "id": "abismo:semente",
+    "count": 3
+  },
+  "input": {
+    "count": 1,
+    "item": "abismo:nucleo_bruto"
+  }
+}

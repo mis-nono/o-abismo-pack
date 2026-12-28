@@ -1,0 +1,15 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "abismo:quartzo_glacial"
+    }
+  ],
+  "results": [
+    {
+      "id": "abismo:po_frio",
+      "count": 3
+    }
+  ],
+  "processing_time": 120
+}

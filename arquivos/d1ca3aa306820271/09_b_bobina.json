@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "abismo:fio"
+    },
+    {
+      "item": "abismo:fio"
+    },
+    {
+      "item": "abismo:lente"
+    },
+    {
+      "item": "modern_industrialization:copper_wire"
+    }
+  ],
+  "result": {
+    "id": "abismo:bobina",
+    "count": 5
+  }
+}

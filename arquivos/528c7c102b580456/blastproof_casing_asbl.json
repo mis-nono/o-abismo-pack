@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "AZA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:plates/blastproof_alloy"
+    },
+    "Z": {
+      "item": "abismo:isolante"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:blastproof_casing"
+  }
+}

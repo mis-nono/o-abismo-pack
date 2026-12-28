@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "abismo:bobina"
+    },
+    {
+      "item": "minecraft:iron_block"
+    },
+    {
+      "item": "ae2:certus_quartz_crystal"
+    },
+    {
+      "item": "minecraft:quartz"
+    }
+  ],
+  "result": {
+    "id": "ae2:silicon_press",
+    "count": 1
+  }
+}

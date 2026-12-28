@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:dusts/wood"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "pattern": [
+    "##Z",
+    "## "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:cardboard_box"
+  }
+}

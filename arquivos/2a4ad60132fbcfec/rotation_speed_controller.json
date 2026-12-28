@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "create:precision_mechanism"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    },
+    "Z": {
+      "item": "abismo:valvula"
+    },
+    "Y": {
+      "item": "abismo:chassi"
+    }
+  },
+  "pattern": [
+    "BZ",
+    "CY"
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:rotation_speed_controller"
+  }
+}

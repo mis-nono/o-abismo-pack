@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:dusts/tin"
+    },
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "G": {
+      "tag": "c:glass_blocks/cheap"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "pattern": [
+    "ZG ",
+    "A#A",
+    " G "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:upgrade_filter"
+  }
+}

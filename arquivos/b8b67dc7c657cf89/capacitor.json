@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZP ",
+    "wSw",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/gold"
+    },
+    "w": {
+      "item": "modern_industrialization:copper_wire"
+    },
+    "S": {
+      "item": "modern_industrialization:rubber_sheet"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:capacitor"
+  }
+}

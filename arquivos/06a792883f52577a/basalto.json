@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:cobblestone"
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    },
+    {
+      "item": "abismo:po_frio"
+    }
+  ],
+  "result": {
+    "id": "minecraft:smooth_basalt",
+    "count": 4
+  }
+}

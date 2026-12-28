@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "abismo:item/reliquia_contrapeso_desperta"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "cZr",
+    "wmw",
+    "rwc"
+  ],
+  "key": {
+    "m": {
+      "item": "modern_industrialization:stainless_steel_rod_magnetic"
+    },
+    "r": {
+      "tag": "c:rods/stainless_steel"
+    },
+    "c": {
+      "item": "modern_industrialization:aluminum_cable"
+    },
+    "w": {
+      "item": "modern_industrialization:annealed_copper_wire"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:advanced_motor"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "mekanism:alloys/basic"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "_": {
+      "tag": "mekanism:stone_crafting_materials"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "pattern": [
+    "_C_",
+    "AZA",
+    "___"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:basic_bin"
+  }
+}

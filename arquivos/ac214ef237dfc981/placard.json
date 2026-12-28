@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:item_frame"
+    },
+    {
+      "tag": "c:plates/brass"
+    },
+    {
+      "item": "abismo:rolamento_frio"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:placard"
+  }
+}

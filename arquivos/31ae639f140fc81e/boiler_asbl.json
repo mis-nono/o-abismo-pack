@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZT#",
+    "EFP",
+    "YBB"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:plates/steel"
+    },
+    "T": {
+      "item": "modern_industrialization:steel_tank"
+    },
+    "B": {
+      "item": "modern_industrialization:fire_clay_bricks"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "E": {
+      "item": "create:steam_engine"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "Z": {
+      "item": "abismo:refratario"
+    },
+    "Y": {
+      "item": "abismo:blindagem"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:steel_boiler",
+    "count": 1
+  }
+}

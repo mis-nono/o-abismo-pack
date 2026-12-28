@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:compressing",
+  "output": {
+    "id": "abismo:isolante",
+    "count": 3
+  },
+  "item_input": {
+    "count": 1,
+    "item": "abismo:floco"
+  },
+  "per_tick_usage": true,
+  "chemical_input": {
+    "chemical": "mekanism:osmium",
+    "amount": 1
+  }
+}

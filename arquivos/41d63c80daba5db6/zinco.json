@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "abismo:hematita_listada"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "abismo:cal_viva"
+    }
+  ],
+  "result": {
+    "id": "create:zinc_ingot",
+    "count": 3
+  }
+}

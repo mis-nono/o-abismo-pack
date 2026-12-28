@@ -1,0 +1,31 @@
+{
+  "type": "create:mechanical_crafting",
+  "pattern": [
+    "AIA",
+    "YS ",
+    "AIA",
+    "ZSZ",
+    "AZA"
+  ],
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "Z": {
+      "tag": "c:ingots/zinc"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "S": {
+      "item": "create:shaft"
+    },
+    "Y": {
+      "item": "abismo:ceramica"
+    }
+  },
+  "accept_mirrored": true,
+  "result": {
+    "id": "createdieselgenerators:pumpjack_crank"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "Zbb",
+    "LHL",
+    "bbb"
+  ],
+  "key": {
+    "b": {
+      "item": "modern_industrialization:redstone_battery"
+    },
+    "H": {
+      "item": "modern_industrialization:basic_machine_hull"
+    },
+    "L": {
+      "tag": "c:plates/battery_alloy"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:lv_storage_unit"
+  }
+}

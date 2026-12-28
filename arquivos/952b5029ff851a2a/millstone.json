@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ACA",
+    "ZSI",
+    "BBB"
+  ],
+  "key": {
+    "C": {
+      "item": "create:cogwheel"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "create:andesite_casing"
+    },
+    "B": {
+      "item": "minecraft:smooth_stone"
+    },
+    "Z": {
+      "item": "abismo:mancal"
+    }
+  },
+  "result": {
+    "id": "create:millstone",
+    "count": 1
+  }
+}

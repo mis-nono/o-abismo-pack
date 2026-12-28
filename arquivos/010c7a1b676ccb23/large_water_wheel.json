@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LAL",
+    "ZWP",
+    "LAL"
+  ],
+  "key": {
+    "L": {
+      "tag": "minecraft:logs"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "P": {
+      "item": "minecraft:iron_ingot"
+    },
+    "W": {
+      "item": "create:water_wheel"
+    },
+    "Z": {
+      "item": "abismo:mancal"
+    }
+  },
+  "result": {
+    "id": "create:large_water_wheel",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZAA",
+    "AHA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:plates/bronze"
+    },
+    "H": {
+      "item": "modern_industrialization:fire_clay_bricks"
+    },
+    "Z": {
+      "item": "abismo:vedacao"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:bronze_plated_bricks"
+  }
+}

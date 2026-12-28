@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "mekanism:qio_dashboard"
+    },
+    "A": {
+      "tag": "c:pellets/polonium"
+    },
+    "T": {
+      "item": "mekanism:teleportation_core"
+    },
+    "Z": {
+      "item": "abismo:matriz"
+    }
+  },
+  "pattern": [
+    "ZAA",
+    "A#A",
+    "ATA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:portable_qio_dashboard"
+  }
+}

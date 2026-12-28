@@ -1,0 +1,38 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "C": {
+      "item": "createaddition:capacitor"
+    },
+    "R": {
+      "tag": "c:rods/iron"
+    },
+    "S": {
+      "item": "createaddition:copper_spool"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    },
+    "Y": {
+      "item": "abismo:chassi"
+    }
+  },
+  "pattern": [
+    "ZYA  ",
+    " BSB ",
+    "BSRSB",
+    " BCB "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createaddition:electric_motor"
+  }
+}

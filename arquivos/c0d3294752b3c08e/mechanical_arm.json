@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    },
+    "I": {
+      "item": "create:precision_mechanism"
+    },
+    "L": {
+      "tag": "c:plates/brass"
+    },
+    "Z": {
+      "item": "abismo:valvula"
+    },
+    "Y": {
+      "item": "abismo:chassi"
+    }
+  },
+  "pattern": [
+    "LLA",
+    "LZY",
+    "IC "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:mechanical_arm"
+  }
+}

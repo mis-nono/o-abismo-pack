@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZUP",
+    "PCP",
+    "cPc"
+  ],
+  "key": {
+    "P": {
+      "item": "modern_industrialization:superconductor_plate"
+    },
+    "U": {
+      "item": "modern_industrialization:highly_advanced_upgrade"
+    },
+    "C": {
+      "item": "modern_industrialization:superconductor_coil"
+    },
+    "c": {
+      "item": "modern_industrialization:cooling_cell"
+    },
+    "Z": {
+      "item": "abismo:bobina"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:gravichestplate"
+  }
+}

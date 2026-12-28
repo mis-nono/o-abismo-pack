@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "AIA",
+    "Z  "
+  ],
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "C": {
+      "item": "minecraft:clock"
+    },
+    "P": {
+      "item": "create:fluid_pipe"
+    },
+    "Z": {
+      "item": "abismo:refratario"
+    }
+  },
+  "result": {
+    "id": "createdieselgenerators:distillation_controller",
+    "count": 4
+  }
+}

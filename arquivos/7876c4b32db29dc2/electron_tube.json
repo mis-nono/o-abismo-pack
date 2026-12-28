@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": {
+      "item": "create:polished_rose_quartz"
+    },
+    "N": {
+      "tag": "c:plates/iron"
+    },
+    "Z": {
+      "item": "abismo:lente"
+    }
+  },
+  "pattern": [
+    "LZ",
+    "N "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:electron_tube"
+  }
+}

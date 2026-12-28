@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "minecraft:wool"
+    },
+    "I": {
+      "tag": "mekanism:muffling_center"
+    },
+    "Z": {
+      "item": "abismo:semicondutor"
+    }
+  },
+  "pattern": [
+    "Z# ",
+    "#I#",
+    " # "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:upgrade_muffling"
+  }
+}

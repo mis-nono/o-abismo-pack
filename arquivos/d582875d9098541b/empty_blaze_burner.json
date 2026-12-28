@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "c:netherracks"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "Z": {
+      "item": "abismo:rolamento_frio"
+    }
+  },
+  "pattern": [
+    "ZI ",
+    "IAI",
+    " I "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:empty_blaze_burner"
+  }
+}

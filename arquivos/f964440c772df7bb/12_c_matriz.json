@@ -1,0 +1,29 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 120,
+  "eu": 8,
+  "item_inputs": [
+    {
+      "item": "abismo:semente_ativa",
+      "amount": 1
+    },
+    {
+      "item": "abismo:refratario",
+      "amount": 1
+    },
+    {
+      "item": "abismo:isolante",
+      "amount": 1
+    },
+    {
+      "item": "mekanism:alloy_infused",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "abismo:matriz",
+      "amount": 5
+    }
+  ]
+}
