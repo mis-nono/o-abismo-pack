@@ -1,4 +1,4 @@
-xNdheTTcs81sERfIdwI3bcAmU4g+NJ250V04X40xqPVVrBjdQeJSSwcxhhoa0aZhpar0ICqPmweHc0nNeO9nCQ==
+xwqOPnvIivmlycLfWKxMKprJDixQhyu0i2/84M0ayUrCW3AOrLvCArqDl5iNEhr6E2tCXGsN0Q4aEhss0rFKCg==
 {
 "formato": 1,
 "serie": 2,
@@ -11548,10 +11548,10 @@ xNdheTTcs81sERfIdwI3bcAmU4g+NJ250V04X40xqPVVrBjdQeJSSwcxhhoa0aZhpar0ICqPmweHc0nN
 },
 {
 "caminho": "mods/abismo-atualizador-1.0.0.jar",
-"tamanho": 85654,
-"sha512": "d7558451229f78307287483f4d166c98940b573422848381492cd58fd8d2dc35325e62e5fe26db9ef8568d28ca9b232afd6b0bf99eff19f8a6f3b8242d464328",
+"tamanho": 85797,
+"sha512": "4ac625b85e4f8d6345d38c6ed99ce5a14344d271e89df8b95de0cde610c8a7d80b0120c94863f8355a576db9a982bf7c01b5ccb55e7fa401eeb03604c8c90c4e",
 "links": [
-"arquivos/d7558451229f7830/abismo-atualizador-1.0.0.jar"
+"arquivos/4ac625b85e4f8d63/abismo-atualizador-1.0.0.jar"
 ],
 "ids": [
 "abismo_atualizador"
@@ -12331,7 +12331,10 @@ xNdheTTcs81sERfIdwI3bcAmU4g+NJ250V04X40xqPVVrBjdQeJSSwcxhhoa0aZhpar0ICqPmweHc0nN
 "fabric_api",
 "forgified_fabric_api"
 ],
-"desde": 1
+"desde": 1,
+"iguais": [
+"50434296d92fbcecf26d8136587b01b87c8b5f8d5271f85a31e65522638f91ad59609dbad7ae6492e13a49477c34228e2dd5c0b3fad1ab4bc1885d7b5e808b53"
+]
 },
 {
 "caminho": "mods/fragmentum-5.6.0+1.21.1-neoforge.jar",
@@ -12656,7 +12659,10 @@ xNdheTTcs81sERfIdwI3bcAmU4g+NJ250V04X40xqPVVrBjdQeJSSwcxhhoa0aZhpar0ICqPmweHc0nN
 "ids": [
 "kubejs"
 ],
-"desde": 1
+"desde": 1,
+"iguais": [
+"a77488c2ead57b1195244a7176abbe982d6197ccce09996376c36c78560cd7795c1b09bad9053037d3931d47b921bb5de0d58149d0704207c39e21f024361b58"
+]
 },
 {
 "caminho": "mods/L_Ender's Cataclysm 1.21.1-3.33.jar",
@@ -13015,7 +13021,10 @@ xNdheTTcs81sERfIdwI3bcAmU4g+NJ250V04X40xqPVVrBjdQeJSSwcxhhoa0aZhpar0ICqPmweHc0nN
 "ids": [
 "rhino"
 ],
-"desde": 1
+"desde": 1,
+"iguais": [
+"ef9dc03e13ebcc2c8c3507396e5b0de551bb2376b966507efcd0c0140b74dfd3e17859ab8672ed3ddd37cda9999e689ae83f155a7dcdbb663cfcf7dcf50ecee7"
+]
 },
 {
 "caminho": "mods/rottencreatures-neoforge-1.21.1-1.1.2.jar",
@@ -13113,7 +13122,10 @@ xNdheTTcs81sERfIdwI3bcAmU4g+NJ250V04X40xqPVVrBjdQeJSSwcxhhoa0aZhpar0ICqPmweHc0nN
 "ids": [
 "sophisticatedbackpacks"
 ],
-"desde": 1
+"desde": 1,
+"iguais": [
+"fd5be975f6cfa9b495fe8c10c3a433f47586abbac1838affb12ca56f5fe33c5427f6420e26cdcf4af593349105b32f3ba9932a53f9601e61a0d91fa04c17508b"
+]
 },
 {
 "caminho": "mods/sophisticatedcore-1.21.1-1.5.51.2541.jar",
@@ -13125,7 +13137,10 @@ xNdheTTcs81sERfIdwI3bcAmU4g+NJ250V04X40xqPVVrBjdQeJSSwcxhhoa0aZhpar0ICqPmweHc0nN
 "ids": [
 "sophisticatedcore"
 ],
-"desde": 1
+"desde": 1,
+"iguais": [
+"cd0379299667470a36dafba42d38834b7742aa8aabf0e24dae5a7c5ad311614f0a4b5e8f866852b2f12b5fcedc2fa146be7780ac7407126ea9faae9aabb0f510"
+]
 },
 {
 "caminho": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
@@ -13161,7 +13176,10 @@ xNdheTTcs81sERfIdwI3bcAmU4g+NJ250V04X40xqPVVrBjdQeJSSwcxhhoa0aZhpar0ICqPmweHc0nN
 "ids": [
 "storagedrawers"
 ],
-"desde": 1
+"desde": 1,
+"iguais": [
+"cb237aab04bc667ca7dc56efa1cb638b3f42af2f24524c45cc9999226180b112a0c97c61d13c105d47dbecbee5cbfbba29a2e3b2e284103656a08533c5525e48"
+]
 },
 {
 "caminho": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
@@ -13185,7 +13203,10 @@ xNdheTTcs81sERfIdwI3bcAmU4g+NJ250V04X40xqPVVrBjdQeJSSwcxhhoa0aZhpar0ICqPmweHc0nN
 "ids": [
 "terrablender"
 ],
-"desde": 1
+"desde": 1,
+"iguais": [
+"d51720b21b4cdaeaf962416575f27209219941b8a0067b0bccab478227f32ad9d91a2b94469925bb7b810ffb446d15b02a5381a5425b3f54739f2f174034870e"
+]
 },
 {
 "caminho": "mods/twilightforest-1.21.1-4.8.3345-universal.jar",
