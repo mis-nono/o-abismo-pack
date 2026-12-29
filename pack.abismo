@@ -1,8 +1,8 @@
-Ca/i2nnb80dtcTTImKXxbgXg5zwkueRlmh90R1a8BfLtvPnPZMpZNd92ErY4Av7UlB59eNZwyqsIdrbCvSEaCg==
+vBcxX9v2TIdK2CwaI0MTpVo8iNuj803G7U5c/v6sH0twPe/jvUnL6s8auVh889jfpRsEqveIxAYfr05tXngRCQ==
 {
 "formato": 1,
-"serie": 5,
-"versao": "0.19.1",
+"serie": 6,
+"versao": "0.19.2",
 "minecraft": "1.21.1",
 "neoforge": "21.1.268",
 "completo": "https://github.com/mis-nono/o-abismo-pack",
@@ -11,6 +11,16 @@ Ca/i2nnb80dtcTTImKXxbgXg5zwkueRlmh90R1a8BfLtvPnPZMpZNd92ErY4Av7UlB59eNZwyqsIdrbC
 "https://cdn.jsdelivr.net/gh/mis-nono/o-abismo-pack@main/"
 ],
 "novidades": [
+{
+"serie": 6,
+"versao": "0.19.2",
+"data": "29/12/2026",
+"itens": [
+"Quem não tem conta original agora também pode jogar: cria uma senha na primeira entrada.",
+"Quem tem conta original continua entrando direto, sem senha, com tudo o que já tinha.",
+"Seus mundos, mapas, opções e mods próprios ficam como estão."
+]
+},
 {
 "serie": 5,
 "versao": "0.19.1",
@@ -11692,6 +11702,18 @@ Ca/i2nnb80dtcTTImKXxbgXg5zwkueRlmh90R1a8BfLtvPnPZMpZNd92ErY4Av7UlB59eNZwyqsIdrbC
 "abismo_nevoa"
 ],
 "desde": 3
+},
+{
+"caminho": "mods/abismo-porta-1.0.0.jar",
+"tamanho": 42867,
+"sha512": "fa98734e9cfefe6c800d1b8cfb03bb0dbc39b7b6e7592df9e69307e8dfefd788211395fe73db768cb138492cb5205309a415f1df8918588d47384a96565a1e68",
+"links": [
+"arquivos/fa98734e9cfefe6c/abismo-porta-1.0.0.jar"
+],
+"ids": [
+"abismo_porta"
+],
+"desde": 6
 },
 {
 "caminho": "mods/Abismo_Veios_1.3.1.jar",
