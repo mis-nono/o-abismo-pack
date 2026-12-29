@@ -1,6 +1,6 @@
 # O Abismo: pack dos jogadores
 
-Versão atual: **0.18.0** (28/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 958 MB depois de instalado.
+Versão atual: **0.19.1** (28/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 960 MB depois de instalado.
 
 **Primeira vez:** baixe e importe no seu launcher.
 - App do CurseForge: [O_Abismo_CurseForge.zip](https://github.com/mis-nono/o-abismo-pack/raw/main/completo/O_Abismo_CurseForge.zip)
@@ -11,6 +11,15 @@ Versão atual: **0.18.0** (28/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 958
 **Depois disso** o pack se atualiza sozinho: ao abrir o jogo aparece uma janela com as novidades e o botão Atualizar pack.
 
 ## Novidades
+### 0.19.1 (28/12/2026)
+- As Minas de Ferro foram refeitas: mapa, viagens, livro de missões e lugares novos.
+- Os baús das Minas agora guardam um saque para cada pessoa: ninguém fica sem por ter chegado depois.
+- Os barris das quatro primeiras cavernas deixaram de estar vazios, também com um saque para cada pessoa.
+- Alguns baús e barris têm cadeado, que se abre num jogo de pinos. São opcionais.
+- Gestos: aperte F6 para abrir a roda e escolher um. Dá para trocar os gestos da roda na mesma tela.
+- Mods novos: Lootr, Clavis, OctoLib e Emotecraft.
+- Seus mundos, mapas, opções e mods próprios ficam como estão.
+
 ### 0.18.0 (28/12/2026)
 - Livro de missões novo, com uma pasta para cada camada.
 - Dá para formar uma party com outras pessoas pelo próprio jogo.

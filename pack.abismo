@@ -1,8 +1,8 @@
-deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+XHlOaAg==
+Ca/i2nnb80dtcTTImKXxbgXg5zwkueRlmh90R1a8BfLtvPnPZMpZNd92ErY4Av7UlB59eNZwyqsIdrbCvSEaCg==
 {
 "formato": 1,
-"serie": 4,
-"versao": "0.18.0",
+"serie": 5,
+"versao": "0.19.1",
 "minecraft": "1.21.1",
 "neoforge": "21.1.268",
 "completo": "https://github.com/mis-nono/o-abismo-pack",
@@ -11,6 +11,20 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 "https://cdn.jsdelivr.net/gh/mis-nono/o-abismo-pack@main/"
 ],
 "novidades": [
+{
+"serie": 5,
+"versao": "0.19.1",
+"data": "28/12/2026",
+"itens": [
+"As Minas de Ferro foram refeitas: mapa, viagens, livro de missões e lugares novos.",
+"Os baús das Minas agora guardam um saque para cada pessoa: ninguém fica sem por ter chegado depois.",
+"Os barris das quatro primeiras cavernas deixaram de estar vazios, também com um saque para cada pessoa.",
+"Alguns baús e barris têm cadeado, que se abre num jogo de pinos. São opcionais.",
+"Gestos: aperte F6 para abrir a roda e escolher um. Dá para trocar os gestos da roda na mesma tela.",
+"Mods novos: Lootr, Clavis, OctoLib e Emotecraft.",
+"Seus mundos, mapas, opções e mods próprios ficam como estão."
+]
+},
 {
 "serie": 4,
 "versao": "0.18.0",
@@ -139,6 +153,16 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 "desde": 1
 },
 {
+"caminho": "config/clavis.yaml",
+"tamanho": 2174,
+"sha512": "05a039d035d8a31ed548ecd2d09dd0eaeb90fcb22336adbf79edb2eea475157b8bcd9b960e144f236fc9bd3d8bd163d1292820ebe1f3759010ed8d16c2bd822a",
+"links": [
+"arquivos/05a039d035d8a31e/clavis.yaml"
+],
+"modo": "inicial",
+"desde": 5
+},
+{
 "caminho": "config/easy_villagers-server.toml",
 "tamanho": 1918,
 "sha512": "09e05e56fb34faa106165641e63479f5e7ee4a8c682c8168e80a85b2af378da6b95d95f28dc91b4dd8c138d5a7eee3c032e8afbf66c755f1485147d806a0afc5",
@@ -147,6 +171,16 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 ],
 "modo": "inicial",
 "desde": 1
+},
+{
+"caminho": "config/emotecraft.json",
+"tamanho": 1164,
+"sha512": "b275b3fb90e15ee031535091c1d4a24ba3ff83f1f3f7992e9eecc574deeeb5eedcc889395c0602a7d626dedd6619391197825844c60d1ee1637dacb5296f8766",
+"links": [
+"arquivos/b275b3fb90e15ee0/emotecraft.json"
+],
+"modo": "inicial",
+"desde": 5
 },
 {
 "caminho": "config/explorerscompass-common.toml",
@@ -187,6 +221,16 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 ],
 "modo": "inicial",
 "desde": 1
+},
+{
+"caminho": "config/lootr-common.toml",
+"tamanho": 8943,
+"sha512": "5b292cb19d068409245bcdc26243d599193142e7e3ebb34c58982740fe5b0e4192d7eb53003f02c953c1104b69f87298467cd68a0d0a8f379e1af57c19305aee",
+"links": [
+"arquivos/5b292cb19d068409/lootr-common.toml"
+],
+"modo": "inicial",
+"desde": 5
 },
 {
 "caminho": "config/modern_industrialization-startup.toml",
@@ -496,12 +540,12 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 },
 {
 "caminho": "kubejs/assets/abismo/textures/block/mineral_02.png",
-"tamanho": 6202,
-"sha512": "63817c98fd8b077c897700815fdd4e7248ced085efd2968d523b64b5f8f9b3793463ddd2eed44bf742830c0c3efcabb230dea402114b22b883fa80d7e0111678",
+"tamanho": 6397,
+"sha512": "1ee14b90183400dac1bcee339a2a03b877e922a405713e688699548f5cb7c0c42d995bebee729cfe76a672d0988e525278713d4dd807b08813f145204d0a1ded",
 "links": [
-"arquivos/63817c98fd8b077c/mineral_02.png"
+"arquivos/1ee14b90183400da/mineral_02.png"
 ],
-"desde": 1
+"desde": 5
 },
 {
 "caminho": "kubejs/assets/abismo/textures/block/mineral_03.png",
@@ -11477,12 +11521,12 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 },
 {
 "caminho": "kubejs/startup_scripts/abismo.js",
-"tamanho": 8768,
-"sha512": "a538116ec9a0edbc22b81b8bd58a4d9dbe8815201dc532d1c1e1afebbcff0805fa3161c838717492003b63379217edfc2ccf95c4d82e73116170f81775e924c8",
+"tamanho": 8752,
+"sha512": "657066db2234be561665eda380127d79a6a818aaec2e65778e8c0271993b1e4ab38834a690d027d0e942b524b1b00ac6ac50a77016395164599c5d87003543e9",
 "links": [
-"arquivos/a538116ec9a0edbc/abismo.js"
+"arquivos/657066db2234be56/abismo.js"
 ],
-"desde": 4
+"desde": 5
 },
 {
 "caminho": "kubejs/startup_scripts/abismo_c04.js",
@@ -11614,28 +11658,28 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 "desde": 2
 },
 {
-"caminho": "mods/abismo-cenas-1.8.2.jar",
-"tamanho": 5772771,
-"sha512": "f25e98784f64d61d82fb649e9b43850a0a29a34c7001998857148c2d1f5bc100ad8aed4a077cf28def03c115b62f3c51225b20c8e726ff809a9773158eb7322b",
+"caminho": "mods/abismo-cenas-1.9.1.jar",
+"tamanho": 5782502,
+"sha512": "3d462a47852cf16202bb0d854c022b20a98b79d0be59f7a74d6ad6c655e1437970d77e253d1a05f42f4b677edaa85475ff0b37f8017da11201d5449121e1ff9c",
 "links": [
-"arquivos/f25e98784f64d61d/abismo-cenas-1.8.2.jar"
+"arquivos/3d462a47852cf162/abismo-cenas-1.9.1.jar"
 ],
 "ids": [
 "abismo_cenas"
 ],
-"desde": 4
+"desde": 5
 },
 {
-"caminho": "mods/abismo-leve-1.0.0.jar",
-"tamanho": 14736,
-"sha512": "c682c2ecad9858c1c93c8b24a38860a72e945c2b85d60994c4fa5fdb27231f58f526e6d9d21d6c084db0217cae93b412fbf6bd8a91c7d864ec67b4816f913697",
+"caminho": "mods/abismo-leve-1.1.0.jar",
+"tamanho": 34622,
+"sha512": "cfb4af5b7b7dc9b5bbe47a108f596689f9e0fd056db9644125cf09c488e2a9afb2e252065e7c6f6208fe7b36f58890ffc66d41f4e9d37265848f81d6e7465f69",
 "links": [
-"arquivos/c682c2ecad9858c1/abismo-leve-1.0.0.jar"
+"arquivos/cfb4af5b7b7dc9b5/abismo-leve-1.1.0.jar"
 ],
 "ids": [
 "abismo_leve"
 ],
-"desde": 4
+"desde": 5
 },
 {
 "caminho": "mods/abismo-nevoa-1.4.0.jar",
@@ -11650,16 +11694,16 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 "desde": 3
 },
 {
-"caminho": "mods/Abismo_Veios_1.3.0.jar",
-"tamanho": 54709,
-"sha512": "a6faf760a0b81722cca3c5d3768d86c2b14940cf40ee81a08fd3406ad59b99f8270cfedf9a7c7a813f2bc12e64e37ecd2c503b40b409540844aba082e743b153",
+"caminho": "mods/Abismo_Veios_1.3.1.jar",
+"tamanho": 54332,
+"sha512": "12803fde072cbb2e50513f8eae1cb91030c6ce33806b55b4bd2e30ec3e9c2d3b77332cfc460c77739009eebc4d4c099a832278c7856968478e0c3189c8cfc59d",
 "links": [
-"arquivos/a6faf760a0b81722/Abismo_Veios_1.3.0.jar"
+"arquivos/12803fde072cbb2e/Abismo_Veios_1.3.1.jar"
 ],
 "ids": [
 "abismo_veios"
 ],
-"desde": 1
+"desde": 5
 },
 {
 "caminho": "mods/AdvancedCoreInfo-neoforge-1.21.1-1.7.0.jar",
@@ -12001,6 +12045,18 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 "desde": 1
 },
 {
+"caminho": "mods/Clavis-NEOFORGE-0.2.13+1.21.1.jar",
+"tamanho": 322447,
+"sha512": "e28b0516591471272542843cc9bea9032c0d1c6e0791a70919b402d90c9b26be87f15d21ea2912b9cf87e3bba134c00e21e8fceac9ee0283c0b53c99ac20b5f4",
+"links": [
+"https://cdn.modrinth.com/data/y9Xnig6p/versions/pncc8FpD/Clavis-NEOFORGE-0.2.13%2B1.21.1.jar"
+],
+"ids": [
+"clavis"
+],
+"desde": 5
+},
+{
 "caminho": "mods/clientcrafting-1.21-2.1.jar",
 "tamanho": 7144,
 "sha512": "99a7a64738fe4bb1494783a414c31785364089a1cd77fba9a736cf34e85e0b0a80eacfe41f622a604bf7e8506507d69b07acab3b41240d94286460ecc1826177",
@@ -12302,6 +12358,18 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 "easy_villagers"
 ],
 "desde": 1
+},
+{
+"caminho": "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+"tamanho": 861829,
+"sha512": "b9e59249f1fd2ad33c042561bdcebad74b3c1c82de86e4e11d0066e500c0c231ddf79487685367b47386370c8f7c763138ab5ba3f84d03e3b87667ecd2576dd1",
+"links": [
+"https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar"
+],
+"ids": [
+"emotecraft"
+],
+"desde": 5
 },
 {
 "caminho": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
@@ -12788,6 +12856,18 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 "desde": 1
 },
 {
+"caminho": "mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
+"tamanho": 1075929,
+"sha512": "7496051c1ba98f8801b8eb81773d1baec16166c3d2c5682476bd6f9433f794095099cea609fd5610525edb7c450b1bacd0011a31763e91c77c9a0034c8245ca3",
+"links": [
+"https://cdn.modrinth.com/data/EltpO5cN/versions/SPOrIzX8/lootr-neoforge-1.21.1-1.11.38.127.jar"
+],
+"ids": [
+"lootr"
+],
+"desde": 5
+},
+{
 "caminho": "mods/Mekanism-1.21.1-10.7.19.85.jar",
 "tamanho": 11976009,
 "sha512": "66745825330a98f3e4a5ea3a44aff8b00870f715c144edc38dd2f61b4240589600b58ae89efac3b54dbb5aa430b1059dac1a28fd71cac5cc9002bbeb5ba3f22b",
@@ -12904,6 +12984,18 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 "mutantmonsters"
 ],
 "desde": 1
+},
+{
+"caminho": "mods/OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
+"tamanho": 546125,
+"sha512": "f7b2b16890a5c4cc361f2b8352643d29a7608c57099136f27b3320bed0b90ec8013bc2a1ae20a165cf207f980b32557c7f770007fce44ea1cdae50b679478a8e",
+"links": [
+"https://cdn.modrinth.com/data/RH2KUdKJ/versions/aIleBDMN/OctoLib-NEOFORGE-0.6.3.3%2B1.21.jar"
+],
+"ids": [
+"octolib"
+],
+"desde": 5
 },
 {
 "caminho": "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
@@ -13390,10 +13482,10 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 ],
 "pacote": {
 "caminho": "kubejs/pequenos.zip",
-"tamanho": 561954,
-"sha512": "d6f6f4e7507d2aa3daf12205b11d3ea079229ac16a08da73b175ca1ee8c57e17e6e0c02f403b8fc690d698ca69cb5d72fed2985d431b2a802d2df36954fe473b",
+"tamanho": 566991,
+"sha512": "27ca7818e1d60a9b38144cd862e1615235210357d54ed0babcb134ec941c6afc99a6a70533f4e0956e4b5088b435e87cecd90b55ecb5c3e5f1c322185c029d5f",
 "links": [
-"arquivos/d6f6f4e7507d2aa3/pequenos.zip"
+"arquivos/27ca7818e1d60a9b/pequenos.zip"
 ]
 },
 "antigos": [
@@ -13404,6 +13496,10 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 {
 "caminho": "kubejs/assets/abismo/textures/block/mineral_01.png",
 "sha512": "b9f2d39acb08ad230afe06ea5b76103485fd8924a446467aec2f95bbfd2b956719cec6f044e814fc536190a5d73dc7624dfc35d47c6bfd4e086c0b0d401c4da8"
+},
+{
+"caminho": "kubejs/assets/abismo/textures/block/mineral_02.png",
+"sha512": "63817c98fd8b077c897700815fdd4e7248ced085efd2968d523b64b5f8f9b3793463ddd2eed44bf742830c0c3efcabb230dea402114b22b883fa80d7e0111678"
 },
 {
 "caminho": "kubejs/assets/abismo/textures/block/mineral_14.png",
@@ -13679,11 +13775,27 @@ deAc2WmlgdVARQdngvlo4VlBvr8nh7b+I0SICBkS6J19fo7/rEX1lHsDgp7WZXQLI29vQVaQn/ruHL+X
 },
 {
 "caminho": "kubejs/startup_scripts/abismo.js",
+"sha512": "a538116ec9a0edbc22b81b8bd58a4d9dbe8815201dc532d1c1e1afebbcff0805fa3161c838717492003b63379217edfc2ccf95c4d82e73116170f81775e924c8"
+},
+{
+"caminho": "kubejs/startup_scripts/abismo.js",
 "sha512": "e88480ea5bf826c2b56f923ce4dfa02aac975aee74ee47a332e13851b3401a790f9701239c89ee1a53d031909ddc17e447e95fe94a89b60e0d6c54898ecc2c65"
+},
+{
+"caminho": "mods/Abismo_Veios_1.3.0.jar",
+"sha512": "a6faf760a0b81722cca3c5d3768d86c2b14940cf40ee81a08fd3406ad59b99f8270cfedf9a7c7a813f2bc12e64e37ecd2c503b40b409540844aba082e743b153"
 },
 {
 "caminho": "mods/abismo-cenas-1.6.2.jar",
 "sha512": "ec0974735115fca5e7e7f76a59af9f2b150fc6b8442deeccef58074137f0a5be847e9d7121f66c03bce0b64a374de3232f4dbe1b21603eec495a1e0f180fe2d7"
+},
+{
+"caminho": "mods/abismo-cenas-1.8.2.jar",
+"sha512": "f25e98784f64d61d82fb649e9b43850a0a29a34c7001998857148c2d1f5bc100ad8aed4a077cf28def03c115b62f3c51225b20c8e726ff809a9773158eb7322b"
+},
+{
+"caminho": "mods/abismo-leve-1.0.0.jar",
+"sha512": "c682c2ecad9858c1c93c8b24a38860a72e945c2b85d60994c4fa5fdb27231f58f526e6d9d21d6c084db0217cae93b412fbf6bd8a91c7d864ec67b4816f913697"
 },
 {
 "caminho": "mods/abismo-nevoa-1.2.0.jar",
