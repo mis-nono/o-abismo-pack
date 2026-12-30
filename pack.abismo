@@ -1,8 +1,8 @@
-vBcxX9v2TIdK2CwaI0MTpVo8iNuj803G7U5c/v6sH0twPe/jvUnL6s8auVh889jfpRsEqveIxAYfr05tXngRCQ==
+lWBvYRy3Me6Uh91iVI9j3d/6nTWst4PGxPBcLqnbFjKUVd4a5DcvLjd4ILfcirZIUskEPKBaxNh1ytpOGccEDg==
 {
 "formato": 1,
-"serie": 6,
-"versao": "0.19.2",
+"serie": 7,
+"versao": "0.21.0",
 "minecraft": "1.21.1",
 "neoforge": "21.1.268",
 "completo": "https://github.com/mis-nono/o-abismo-pack",
@@ -11,6 +11,18 @@ vBcxX9v2TIdK2CwaI0MTpVo8iNuj803G7U5c/v6sH0twPe/jvUnL6s8auVh889jfpRsEqveIxAYfr05t
 "https://cdn.jsdelivr.net/gh/mis-nono/o-abismo-pack@main/"
 ],
 "novidades": [
+{
+"serie": 7,
+"versao": "0.21.0",
+"data": "29/12/2026",
+"itens": [
+"A Geleira Oca foi refeita: mapa, lugares, lutas e livro de missões novos.",
+"A Loja da Coroa abriu: vitrine que muda a cada hora, coleções e um livro de Mineração de Veio.",
+"O mural, a bolsa e os contratos têm telas novas, com muito mais missões das quatro primeiras cavernas.",
+"A câmera agora é a do Camerapture, no lugar do Exposure. As fotos antigas são convertidas.",
+"Seus mundos, mapas, opções e mods próprios ficam como estão."
+]
+},
 {
 "serie": 6,
 "versao": "0.19.2",
@@ -234,13 +246,13 @@ vBcxX9v2TIdK2CwaI0MTpVo8iNuj803G7U5c/v6sH0twPe/jvUnL6s8auVh889jfpRsEqveIxAYfr05t
 },
 {
 "caminho": "config/lootr-common.toml",
-"tamanho": 8943,
-"sha512": "5b292cb19d068409245bcdc26243d599193142e7e3ebb34c58982740fe5b0e4192d7eb53003f02c953c1104b69f87298467cd68a0d0a8f379e1af57c19305aee",
+"tamanho": 9115,
+"sha512": "5a7bf0e0d679c479f51de6abd2340fe7dcad195f8621b80dac0d1ec25901b91baec06a3c7735af1133b0168724556237ecc9614294751febddd8cb072aa9f871",
 "links": [
-"arquivos/5b292cb19d068409/lootr-common.toml"
+"arquivos/5a7bf0e0d679c479/lootr-common.toml"
 ],
 "modo": "inicial",
-"desde": 5
+"desde": 7
 },
 {
 "caminho": "config/modern_industrialization-startup.toml",
@@ -1564,6 +1576,15 @@ vBcxX9v2TIdK2CwaI0MTpVo8iNuj803G7U5c/v6sH0twPe/jvUnL6s8auVh889jfpRsEqveIxAYfr05t
 "arquivos/428ff50b172e8568/pt_br.json"
 ],
 "desde": 1
+},
+{
+"caminho": "kubejs/assets/camerapture/lang/pt_br.json",
+"tamanho": 3055,
+"sha512": "cb90870ac52e14b785e5e2bcc26d0240b1228de7709bbb45e096e46a4a6cb38a870dad4f8c35d5b818e779f34d77b87640955248bb8a2bdbd9f0301bd24ad8df",
+"links": [
+"arquivos/cb90870ac52e14b7/pt_br.json"
+],
+"desde": 7
 },
 {
 "caminho": "kubejs/assets/ftbquests/lang/en_us.json",
@@ -11668,16 +11689,16 @@ vBcxX9v2TIdK2CwaI0MTpVo8iNuj803G7U5c/v6sH0twPe/jvUnL6s8auVh889jfpRsEqveIxAYfr05t
 "desde": 2
 },
 {
-"caminho": "mods/abismo-cenas-1.9.1.jar",
-"tamanho": 5782502,
-"sha512": "3d462a47852cf16202bb0d854c022b20a98b79d0be59f7a74d6ad6c655e1437970d77e253d1a05f42f4b677edaa85475ff0b37f8017da11201d5449121e1ff9c",
+"caminho": "mods/abismo-cenas-1.10.0.jar",
+"tamanho": 6019218,
+"sha512": "6aabc718def7a850cb81551e6cbef5c1ae9b51cb718c75d2160e6878151caf679bb90802672dec4009e9252b18d034890c27298624cc17d22276e5bd73d723c9",
 "links": [
-"arquivos/3d462a47852cf162/abismo-cenas-1.9.1.jar"
+"arquivos/6aabc718def7a850/abismo-cenas-1.10.0.jar"
 ],
 "ids": [
 "abismo_cenas"
 ],
-"desde": 5
+"desde": 7
 },
 {
 "caminho": "mods/abismo-leve-1.1.0.jar",
@@ -12016,6 +12037,18 @@ vBcxX9v2TIdK2CwaI0MTpVo8iNuj803G7U5c/v6sH0twPe/jvUnL6s8auVh889jfpRsEqveIxAYfr05t
 "bosses_of_mass_destruction"
 ],
 "desde": 1
+},
+{
+"caminho": "mods/Camerapture-1.10.12+mc1.21.1-neoforge.jar",
+"tamanho": 1977667,
+"sha512": "c6457df1a81f0b48efec54d0e03057afd22d169f10cda97549192300a0d818f9b7551e2aa4008999d207615d06104b529c72728d1ebafb210b6d2adfafb0f3d8",
+"links": [
+"https://cdn.modrinth.com/data/9dzLWnmZ/versions/bCB7PwmA/Camerapture-1.10.12%2Bmc1.21.1-neoforge.jar"
+],
+"ids": [
+"camerapture"
+],
+"desde": 7
 },
 {
 "caminho": "mods/CerbonsAPI-NeoForge-1.21-1.3.0.jar",
@@ -12426,18 +12459,6 @@ vBcxX9v2TIdK2CwaI0MTpVo8iNuj803G7U5c/v6sH0twPe/jvUnL6s8auVh889jfpRsEqveIxAYfr05t
 ],
 "ids": [
 "explorerscompass"
-],
-"desde": 1
-},
-{
-"caminho": "mods/exposure-neoforge-1.21.1-1.9.21.jar",
-"tamanho": 2206630,
-"sha512": "920602f69d1b115956553a351538a0d75b48fc7a2df3a0c8c9c83b7f046d32a46c7b77ad530f9e4119d3b6e4ed405f76133aedbf3135e5ece12435e14a84fef4",
-"links": [
-"https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar"
-],
-"ids": [
-"exposure"
 ],
 "desde": 1
 },
@@ -13504,13 +13525,17 @@ vBcxX9v2TIdK2CwaI0MTpVo8iNuj803G7U5c/v6sH0twPe/jvUnL6s8auVh889jfpRsEqveIxAYfr05t
 ],
 "pacote": {
 "caminho": "kubejs/pequenos.zip",
-"tamanho": 566991,
-"sha512": "27ca7818e1d60a9b38144cd862e1615235210357d54ed0babcb134ec941c6afc99a6a70533f4e0956e4b5088b435e87cecd90b55ecb5c3e5f1c322185c029d5f",
+"tamanho": 568221,
+"sha512": "35cb5fb956be32675c60f19e435e5df06d0db8d2f8ea48864c632873a4d35e3aabbaf01c9d393d4e3a31439751c24264f7ee57b55c2470ca7d2abed6ca69c3fb",
 "links": [
-"arquivos/27ca7818e1d60a9b/pequenos.zip"
+"arquivos/35cb5fb956be3267/pequenos.zip"
 ]
 },
 "antigos": [
+{
+"caminho": "config/lootr-common.toml",
+"sha512": "5b292cb19d068409245bcdc26243d599193142e7e3ebb34c58982740fe5b0e4192d7eb53003f02c953c1104b69f87298467cd68a0d0a8f379e1af57c19305aee"
+},
 {
 "caminho": "config/lss-client-config.yaml",
 "sha512": "e4c9799c856e1dacd15c3603c0e691d825a9b3d2383d2043a59dd4c70998911261efbdb0c30152fa1782832a132242897e73cb3e89d52bd8553ff1ba37b63767"
@@ -13816,6 +13841,10 @@ vBcxX9v2TIdK2CwaI0MTpVo8iNuj803G7U5c/v6sH0twPe/jvUnL6s8auVh889jfpRsEqveIxAYfr05t
 "sha512": "f25e98784f64d61d82fb649e9b43850a0a29a34c7001998857148c2d1f5bc100ad8aed4a077cf28def03c115b62f3c51225b20c8e726ff809a9773158eb7322b"
 },
 {
+"caminho": "mods/abismo-cenas-1.9.1.jar",
+"sha512": "3d462a47852cf16202bb0d854c022b20a98b79d0be59f7a74d6ad6c655e1437970d77e253d1a05f42f4b677edaa85475ff0b37f8017da11201d5449121e1ff9c"
+},
+{
 "caminho": "mods/abismo-leve-1.0.0.jar",
 "sha512": "c682c2ecad9858c1c93c8b24a38860a72e945c2b85d60994c4fa5fdb27231f58f526e6d9d21d6c084db0217cae93b412fbf6bd8a91c7d864ec67b4816f913697"
 },
@@ -13826,6 +13855,10 @@ vBcxX9v2TIdK2CwaI0MTpVo8iNuj803G7U5c/v6sH0twPe/jvUnL6s8auVh889jfpRsEqveIxAYfr05t
 {
 "caminho": "mods/abismo-nevoa-1.3.0.jar",
 "sha512": "3b21630587706c962d53ef58117524ff53218f5022280292b04d85f83d0451cbc1a3ea8e89d4bc250b0f4b38c6393d54091cccb73113d4d143812a00f7a81e12"
+},
+{
+"caminho": "mods/exposure-neoforge-1.21.1-1.9.21.jar",
+"sha512": "920602f69d1b115956553a351538a0d75b48fc7a2df3a0c8c9c83b7f046d32a46c7b77ad530f9e4119d3b6e4ed405f76133aedbf3135e5ece12435e14a84fef4"
 },
 {
 "caminho": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
