@@ -1,6 +1,6 @@
 # O Abismo: pack dos jogadores
 
-Versão atual: **0.22.1** (30/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 963 MB depois de instalado.
+Versão atual: **0.23.0** (30/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 965 MB depois de instalado.
 
 **Primeira vez:** baixe e importe no seu launcher.
 - App do CurseForge: [O_Abismo_CurseForge.zip](https://github.com/mis-nono/o-abismo-pack/raw/main/completo/O_Abismo_CurseForge.zip)
@@ -11,6 +11,12 @@ Versão atual: **0.22.1** (30/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 963
 **Depois disso** o pack se atualiza sozinho: ao abrir o jogo aparece uma janela com as novidades e o botão Atualizar pack.
 
 ## Novidades
+### 0.23.0 (30/12/2026)
+- Bancadas próprias: cada camada agora tem a sua bancada, com bloco, nome e tela só dela.
+- O progresso e as receitas de todos continuam como estavam.
+- Este pack é necessário para entrar no servidor a partir de agora.
+- Seus mundos, mapas, opções e mods próprios ficam como estão.
+
 ### 0.22.1 (30/12/2026)
 - Fechaduras: a tela dos pinos agora mostra quanto o baú vai render: 125%, 150% ou 250% do saque normal, conforme a cor.
 - Seus mundos, mapas, opções e mods próprios ficam como estão.

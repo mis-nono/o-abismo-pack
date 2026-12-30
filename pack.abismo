@@ -1,8 +1,8 @@
-nxePnzjoccUZPdl8pgSdb5UzTnlIwX5bDlZNAtxiOyhWg/OQBT4WqBc6pWTDR7sIsc16uJaZ4k92iiAbxW4uDQ==
+z8KUQJjTvh8eho73RPlNl29R6J6HkBuPgU/t1O3Ckp/bvTrJ6p/nvjyMvfjM0ezhwhPIVCBw3GpYOLvh69BsBA==
 {
 "formato": 1,
-"serie": 9,
-"versao": "0.22.1",
+"serie": 10,
+"versao": "0.23.0",
 "minecraft": "1.21.1",
 "neoforge": "21.1.268",
 "completo": "https://github.com/mis-nono/o-abismo-pack",
@@ -11,6 +11,17 @@ nxePnzjoccUZPdl8pgSdb5UzTnlIwX5bDlZNAtxiOyhWg/OQBT4WqBc6pWTDR7sIsc16uJaZ4k92iiAb
 "https://cdn.jsdelivr.net/gh/mis-nono/o-abismo-pack@main/"
 ],
 "novidades": [
+{
+"serie": 10,
+"versao": "0.23.0",
+"data": "30/12/2026",
+"itens": [
+"Bancadas próprias: cada camada agora tem a sua bancada, com bloco, nome e tela só dela.",
+"O progresso e as receitas de todos continuam como estavam.",
+"Este pack é necessário para entrar no servidor a partir de agora.",
+"Seus mundos, mapas, opções e mods próprios ficam como estão."
+]
+},
 {
 "serie": 9,
 "versao": "0.22.1",
@@ -11707,6 +11718,18 @@ nxePnzjoccUZPdl8pgSdb5UzTnlIwX5bDlZNAtxiOyhWg/OQBT4WqBc6pWTDR7sIsc16uJaZ4k92iiAb
 "abismo_atualizador"
 ],
 "desde": 2
+},
+{
+"caminho": "mods/abismo-bancadas-1.0.0.jar",
+"tamanho": 1168426,
+"sha512": "b4cecd029922b8bea47e56b3a2b83dccbb34591c6c5308efcd79cde478166032f4098c60ca2aad0207fcfdca71f938c5b788159fd7f52861c57e84cf1fcdc1a5",
+"links": [
+"arquivos/b4cecd029922b8be/abismo-bancadas-1.0.0.jar"
+],
+"ids": [
+"abismo_bancadas"
+],
+"desde": 10
 },
 {
 "caminho": "mods/abismo-cenas-1.10.0.jar",
