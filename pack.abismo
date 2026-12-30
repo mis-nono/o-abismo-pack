@@ -1,8 +1,8 @@
-z8KUQJjTvh8eho73RPlNl29R6J6HkBuPgU/t1O3Ckp/bvTrJ6p/nvjyMvfjM0ezhwhPIVCBw3GpYOLvh69BsBA==
+FztRc0tU5zhqe3QnJ24ZNt3GUzsbtMoc0jYsN75x0A8oOSm6SbM7erhzuost0//RrDpgwn+2I84LfvkF4D7bCQ==
 {
 "formato": 1,
-"serie": 10,
-"versao": "0.23.0",
+"serie": 11,
+"versao": "0.24.0",
 "minecraft": "1.21.1",
 "neoforge": "21.1.268",
 "completo": "https://github.com/mis-nono/o-abismo-pack",
@@ -11,6 +11,17 @@ z8KUQJjTvh8eho73RPlNl29R6J6HkBuPgU/t1O3Ckp/bvTrJ6p/nvjyMvfjM0ezhwhPIVCBw3GpYOLvh
 "https://cdn.jsdelivr.net/gh/mis-nono/o-abismo-pack@main/"
 ],
 "novidades": [
+{
+"serie": 11,
+"versao": "0.24.0",
+"data": "30/12/2026",
+"itens": [
+"As bancadas ficaram mais fáceis de usar: menos material, um lugar só para os itens de missão e todas as receitas no JEI.",
+"O progresso e os itens de todos continuam como estavam.",
+"Este pack é necessário para entrar no servidor a partir de agora.",
+"Seus mundos, mapas, opções e mods próprios ficam como estão."
+]
+},
 {
 "serie": 10,
 "versao": "0.23.0",
@@ -11720,16 +11731,16 @@ z8KUQJjTvh8eho73RPlNl29R6J6HkBuPgU/t1O3Ckp/bvTrJ6p/nvjyMvfjM0ezhwhPIVCBw3GpYOLvh
 "desde": 2
 },
 {
-"caminho": "mods/abismo-bancadas-1.0.0.jar",
-"tamanho": 1168426,
-"sha512": "b4cecd029922b8bea47e56b3a2b83dccbb34591c6c5308efcd79cde478166032f4098c60ca2aad0207fcfdca71f938c5b788159fd7f52861c57e84cf1fcdc1a5",
+"caminho": "mods/abismo-bancadas-1.1.0.jar",
+"tamanho": 1193291,
+"sha512": "3f77aa922b43bd8afd2c1961c3df94cf1726bcc1098b0adb1d4625fa8e272af5d41329ba75fae8589b30f5ea69c1657d8b1f9f499d696e500c31e138e4578621",
 "links": [
-"arquivos/b4cecd029922b8be/abismo-bancadas-1.0.0.jar"
+"arquivos/3f77aa922b43bd8a/abismo-bancadas-1.1.0.jar"
 ],
 "ids": [
 "abismo_bancadas"
 ],
-"desde": 10
+"desde": 11
 },
 {
 "caminho": "mods/abismo-cenas-1.10.0.jar",
@@ -13901,6 +13912,10 @@ z8KUQJjTvh8eho73RPlNl29R6J6HkBuPgU/t1O3Ckp/bvTrJ6p/nvjyMvfjM0ezhwhPIVCBw3GpYOLvh
 {
 "caminho": "mods/Abismo_Veios_1.3.0.jar",
 "sha512": "a6faf760a0b81722cca3c5d3768d86c2b14940cf40ee81a08fd3406ad59b99f8270cfedf9a7c7a813f2bc12e64e37ecd2c503b40b409540844aba082e743b153"
+},
+{
+"caminho": "mods/abismo-bancadas-1.0.0.jar",
+"sha512": "b4cecd029922b8bea47e56b3a2b83dccbb34591c6c5308efcd79cde478166032f4098c60ca2aad0207fcfdca71f938c5b788159fd7f52861c57e84cf1fcdc1a5"
 },
 {
 "caminho": "mods/abismo-cenas-1.6.2.jar",
