@@ -1,8 +1,8 @@
-lFO8UZWbgK8BxDojjizK8XgBphFqGVaL+TLFudola2j8t9mju/CEmtCw0lSioSCwVLN2WbQ6ZTU3DdON+tthBA==
+nxePnzjoccUZPdl8pgSdb5UzTnlIwX5bDlZNAtxiOyhWg/OQBT4WqBc6pWTDR7sIsc16uJaZ4k92iiAbxW4uDQ==
 {
 "formato": 1,
-"serie": 8,
-"versao": "0.22.0",
+"serie": 9,
+"versao": "0.22.1",
 "minecraft": "1.21.1",
 "neoforge": "21.1.268",
 "completo": "https://github.com/mis-nono/o-abismo-pack",
@@ -11,6 +11,15 @@ lFO8UZWbgK8BxDojjizK8XgBphFqGVaL+TLFudola2j8t9mju/CEmtCw0lSioSCwVLN2WbQ6ZTU3DdON
 "https://cdn.jsdelivr.net/gh/mis-nono/o-abismo-pack@main/"
 ],
 "novidades": [
+{
+"serie": 9,
+"versao": "0.22.1",
+"data": "30/12/2026",
+"itens": [
+"Fechaduras: a tela dos pinos agora mostra quanto o baú vai render: 125%, 150% ou 250% do saque normal, conforme a cor.",
+"Seus mundos, mapas, opções e mods próprios ficam como estão."
+]
+},
 {
 "serie": 8,
 "versao": "0.22.0",
@@ -11712,16 +11721,16 @@ lFO8UZWbgK8BxDojjizK8XgBphFqGVaL+TLFudola2j8t9mju/CEmtCw0lSioSCwVLN2WbQ6ZTU3DdON
 "desde": 7
 },
 {
-"caminho": "mods/abismo-leve-1.1.0.jar",
-"tamanho": 34622,
-"sha512": "cfb4af5b7b7dc9b5bbe47a108f596689f9e0fd056db9644125cf09c488e2a9afb2e252065e7c6f6208fe7b36f58890ffc66d41f4e9d37265848f81d6e7465f69",
+"caminho": "mods/abismo-leve-1.2.0.jar",
+"tamanho": 34703,
+"sha512": "e354151031c86a1cabd0af65491db8d0513900415a1202288032b029c136bdf407cf0e99b24b7fc9d2edfd9850d3c002cda3fe110df929f907ec9a55698f6bde",
 "links": [
-"arquivos/cfb4af5b7b7dc9b5/abismo-leve-1.1.0.jar"
+"arquivos/e354151031c86a1c/abismo-leve-1.2.0.jar"
 ],
 "ids": [
 "abismo_leve"
 ],
-"desde": 5
+"desde": 9
 },
 {
 "caminho": "mods/abismo-nevoa-1.4.0.jar",
@@ -13885,6 +13894,10 @@ lFO8UZWbgK8BxDojjizK8XgBphFqGVaL+TLFudola2j8t9mju/CEmtCw0lSioSCwVLN2WbQ6ZTU3DdON
 {
 "caminho": "mods/abismo-leve-1.0.0.jar",
 "sha512": "c682c2ecad9858c1c93c8b24a38860a72e945c2b85d60994c4fa5fdb27231f58f526e6d9d21d6c084db0217cae93b412fbf6bd8a91c7d864ec67b4816f913697"
+},
+{
+"caminho": "mods/abismo-leve-1.1.0.jar",
+"sha512": "cfb4af5b7b7dc9b5bbe47a108f596689f9e0fd056db9644125cf09c488e2a9afb2e252065e7c6f6208fe7b36f58890ffc66d41f4e9d37265848f81d6e7465f69"
 },
 {
 "caminho": "mods/abismo-nevoa-1.2.0.jar",
