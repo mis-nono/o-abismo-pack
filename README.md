@@ -1,6 +1,6 @@
 # O Abismo: pack dos jogadores
 
-Versão atual: **0.21.0** (29/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 960 MB depois de instalado.
+Versão atual: **0.22.0** (30/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 963 MB depois de instalado.
 
 **Primeira vez:** baixe e importe no seu launcher.
 - App do CurseForge: [O_Abismo_CurseForge.zip](https://github.com/mis-nono/o-abismo-pack/raw/main/completo/O_Abismo_CurseForge.zip)
@@ -11,6 +11,12 @@ Versão atual: **0.21.0** (29/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 960
 **Depois disso** o pack se atualiza sozinho: ao abrir o jogo aparece uma janela com as novidades e o botão Atualizar pack.
 
 ## Novidades
+### 0.22.0 (30/12/2026)
+- Dois mods novos de armazenamento: Sophisticated Storage (baús e barris que melhoram) e Tom's Simple Storage (terminal que junta os seus baús).
+- As receitas dos dois foram adaptadas ao servidor: veja no JEI.
+- Este pack é necessário para entrar no servidor a partir de agora.
+- Seus mundos, mapas, opções e mods próprios ficam como estão.
+
 ### 0.21.0 (29/12/2026)
 - A Geleira Oca foi refeita: mapa, lugares, lutas e livro de missões novos.
 - A Loja da Coroa abriu: vitrine que muda a cada hora, coleções e um livro de Mineração de Veio.

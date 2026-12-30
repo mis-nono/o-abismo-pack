@@ -1,8 +1,8 @@
-lWBvYRy3Me6Uh91iVI9j3d/6nTWst4PGxPBcLqnbFjKUVd4a5DcvLjd4ILfcirZIUskEPKBaxNh1ytpOGccEDg==
+lFO8UZWbgK8BxDojjizK8XgBphFqGVaL+TLFudola2j8t9mju/CEmtCw0lSioSCwVLN2WbQ6ZTU3DdON+tthBA==
 {
 "formato": 1,
-"serie": 7,
-"versao": "0.21.0",
+"serie": 8,
+"versao": "0.22.0",
 "minecraft": "1.21.1",
 "neoforge": "21.1.268",
 "completo": "https://github.com/mis-nono/o-abismo-pack",
@@ -11,6 +11,17 @@ lWBvYRy3Me6Uh91iVI9j3d/6nTWst4PGxPBcLqnbFjKUVd4a5DcvLjd4ILfcirZIUskEPKBaxNh1ytpO
 "https://cdn.jsdelivr.net/gh/mis-nono/o-abismo-pack@main/"
 ],
 "novidades": [
+{
+"serie": 8,
+"versao": "0.22.0",
+"data": "30/12/2026",
+"itens": [
+"Dois mods novos de armazenamento: Sophisticated Storage (baús e barris que melhoram) e Tom's Simple Storage (terminal que junta os seus baús).",
+"As receitas dos dois foram adaptadas ao servidor: veja no JEI.",
+"Este pack é necessário para entrar no servidor a partir de agora.",
+"Seus mundos, mapas, opções e mods próprios ficam como estão."
+]
+},
 {
 "serie": 7,
 "versao": "0.21.0",
@@ -13305,6 +13316,21 @@ lWBvYRy3Me6Uh91iVI9j3d/6nTWst4PGxPBcLqnbFjKUVd4a5DcvLjd4ILfcirZIUskEPKBaxNh1ytpO
 ]
 },
 {
+"caminho": "mods/sophisticatedstorage-1.21.1-1.6.31.2284.jar",
+"tamanho": 2120828,
+"sha512": "f74d856c6623545c18316eae1bf13666639b1664cf9d2ec956e8698e2eaf4fd3c5168e76b348bd40611e576d5fe890ee25821829057505096748bc8838d48984",
+"links": [
+"https://cdn.modrinth.com/data/hMlaZH8f/versions/UqI8RVOa/sophisticatedstorage-1.21.1-1.6.31.2284.jar"
+],
+"ids": [
+"sophisticatedstorage"
+],
+"desde": 8,
+"iguais": [
+"a99680be2559a4de030372663efe49d64a6bb1b5eade5f86432b462fa8747c3af4673cc7cc9abcd67b2fc01125348310d074ea6252eed02eaa2c39e0445141c2"
+]
+},
+{
 "caminho": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
 "tamanho": 207659,
 "sha512": "970410d5b9eeaf2f821c5656a7ccd546c3bc8f84b914e8f502e7e71d4ee1ab4f527c12e13398508b75cdd78cf4ce457ff751651330c330e344d74c947bdf9567",
@@ -13369,6 +13395,18 @@ lWBvYRy3Me6Uh91iVI9j3d/6nTWst4PGxPBcLqnbFjKUVd4a5DcvLjd4ILfcirZIUskEPKBaxNh1ytpO
 "iguais": [
 "d51720b21b4cdaeaf962416575f27209219941b8a0067b0bccab478227f32ad9d91a2b94469925bb7b810ffb446d15b02a5381a5425b3f54739f2f174034870e"
 ]
+},
+{
+"caminho": "mods/toms_storage-1.21-2.4.2.jar",
+"tamanho": 856803,
+"sha512": "53db61b4486616b3a78dfff83b58f9424dd9bf525ea3db4e444ff0403fb70aa9ab7fc097dff2f49665e480bce936b32be76b3051a5aff217898b2b94d846d30b",
+"links": [
+"https://cdn.modrinth.com/data/XZNI4Cpy/versions/WQAMoIMC/toms_storage-1.21-2.4.2.jar"
+],
+"ids": [
+"toms_storage"
+],
+"desde": 8
 },
 {
 "caminho": "mods/twilightforest-1.21.1-4.8.3345-universal.jar",
