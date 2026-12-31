@@ -1,8 +1,8 @@
-jI+V5GpVS/SFfcDvuAtozCxJK5VVjorYSdylmPHcF83y3oupwAT9TG6I9nJMSf00/IWF0abDKP10OCQlid+PDA==
+TcjAxBD9PoVf+F54azq7AZ+lyw5ORQD/+qsFPGyXLdXb9zVFDmdhCwqjV4SMPP0C6LENas3Q6jOdnKSI9XirAA==
 {
 "formato": 1,
-"serie": 12,
-"versao": "0.25.1",
+"serie": 13,
+"versao": "0.26.0",
 "minecraft": "1.21.1",
 "neoforge": "21.1.268",
 "completo": "https://github.com/mis-nono/o-abismo-pack",
@@ -11,6 +11,18 @@ jI+V5GpVS/SFfcDvuAtozCxJK5VVjorYSdylmPHcF83y3oupwAT9TG6I9nJMSf00/IWF0abDKP10OCQl
 "https://cdn.jsdelivr.net/gh/mis-nono/o-abismo-pack@main/"
 ],
 "novidades": [
+{
+"serie": 13,
+"versao": "0.26.0",
+"data": "30/12/2026",
+"itens": [
+"As magias agora são conjuradas pela voz: ligue o microfone das magias e diga o nome da magia.",
+"A tecla do microfone das magias e a língua, português ou inglês, estão nas opções da voz.",
+"A fala é reconhecida no seu computador: nenhum som sai dele.",
+"Este pack é necessário para entrar no servidor a partir de agora.",
+"Seus mundos, mapas, opções e mods próprios ficam como estão."
+]
+},
 {
 "serie": 12,
 "versao": "0.25.1",
@@ -11826,6 +11838,30 @@ jI+V5GpVS/SFfcDvuAtozCxJK5VVjorYSdylmPHcF83y3oupwAT9TG6I9nJMSf00/IWF0abDKP10OCQl
 "abismo_porta"
 ],
 "desde": 12
+},
+{
+"caminho": "mods/abismo-voz-1.0.0.jar",
+"tamanho": 25801996,
+"sha512": "e8badea4d7b41dfa4ad96d6a58fb669930c9d44a4f9edf7bbc32457842c7d9329dc309a7e79cd6a695c465d867835e6c8a744bdba800817ac22894cbe038f778",
+"links": [
+"arquivos/e8badea4d7b41dfa/abismo-voz-1.0.0.jar"
+],
+"ids": [
+"abismo_voz"
+],
+"desde": 13
+},
+{
+"caminho": "mods/abismo-voz-modelos-1.0.0.jar",
+"tamanho": 73672750,
+"sha512": "37f5ce864de5825458790be6cf820e2fcb0a9d109df9e9ce8c6ddbef6624a6096dee9261f518b74a9c0414d416b78af0a3561005bafc194f5303682a5d423e7b",
+"links": [
+"arquivos/37f5ce864de58254/abismo-voz-modelos-1.0.0.jar"
+],
+"ids": [
+"abismo_voz_modelos"
+],
+"desde": 13
 },
 {
 "caminho": "mods/Abismo_Veios_1.3.1.jar",

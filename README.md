@@ -1,16 +1,25 @@
 # O Abismo: pack dos jogadores
 
-Versão atual: **0.25.1** (30/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 968 MB depois de instalado.
+Versão atual: **0.26.0** (30/12/2026), Minecraft 1.21.1, NeoForge 21.1.268, 1067 MB depois de instalado.
 
 **Primeira vez:** baixe e importe no seu launcher.
 - App do CurseForge: [O_Abismo_CurseForge.zip](https://github.com/mis-nono/o-abismo-pack/raw/main/completo/O_Abismo_CurseForge.zip)
 - App do Modrinth: [O_Abismo_Modrinth.mrpack](https://github.com/mis-nono/o-abismo-pack/raw/main/completo/O_Abismo_Modrinth.mrpack)
+
+Na primeira vez que o jogo abrir, a janela do pack baixa o que falta (74 MB): clique em Atualizar pack.
 
 **Já joga com o pack 0.17 ou mais novo?** Não precisa reinstalar: baixe o [abismo-atualizador.jar](https://github.com/mis-nono/o-abismo-pack/raw/main/completo/abismo-atualizador.jar), ponha na pasta `mods` do pack e abra o jogo. É só uma vez.
 
 **Depois disso** o pack se atualiza sozinho: ao abrir o jogo aparece uma janela com as novidades e o botão Atualizar pack.
 
 ## Novidades
+### 0.26.0 (30/12/2026)
+- As magias agora são conjuradas pela voz: ligue o microfone das magias e diga o nome da magia.
+- A tecla do microfone das magias e a língua, português ou inglês, estão nas opções da voz.
+- A fala é reconhecida no seu computador: nenhum som sai dele.
+- Este pack é necessário para entrar no servidor a partir de agora.
+- Seus mundos, mapas, opções e mods próprios ficam como estão.
+
 ### 0.25.1 (30/12/2026)
 - A Garganta das Caldeiras foi refeita inteira: a falha, as caldeiras e as salas.
 - Peças, sons e viagens novas entre o Observatório, as Caldeiras e a Pedreira.
