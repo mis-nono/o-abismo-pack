@@ -1,8 +1,8 @@
-FztRc0tU5zhqe3QnJ24ZNt3GUzsbtMoc0jYsN75x0A8oOSm6SbM7erhzuost0//RrDpgwn+2I84LfvkF4D7bCQ==
+jI+V5GpVS/SFfcDvuAtozCxJK5VVjorYSdylmPHcF83y3oupwAT9TG6I9nJMSf00/IWF0abDKP10OCQlid+PDA==
 {
 "formato": 1,
-"serie": 11,
-"versao": "0.24.0",
+"serie": 12,
+"versao": "0.25.1",
 "minecraft": "1.21.1",
 "neoforge": "21.1.268",
 "completo": "https://github.com/mis-nono/o-abismo-pack",
@@ -11,6 +11,19 @@ FztRc0tU5zhqe3QnJ24ZNt3GUzsbtMoc0jYsN75x0A8oOSm6SbM7erhzuost0//RrDpgwn+2I84LfvkF
 "https://cdn.jsdelivr.net/gh/mis-nono/o-abismo-pack@main/"
 ],
 "novidades": [
+{
+"serie": 12,
+"versao": "0.25.1",
+"data": "30/12/2026",
+"itens": [
+"A Garganta das Caldeiras foi refeita inteira: a falha, as caldeiras e as salas.",
+"Peças, sons e viagens novas entre o Observatório, as Caldeiras e a Pedreira.",
+"Quem joga sem conta original pode escolher a própria skin: Esc, Minha skin.",
+"O progresso e os itens de todos continuam como estavam.",
+"Este pack é necessário para entrar no servidor a partir de agora.",
+"Seus mundos, mapas, opções e mods próprios ficam como estão."
+]
+},
 {
 "serie": 11,
 "versao": "0.24.0",
@@ -11719,6 +11732,18 @@ FztRc0tU5zhqe3QnJ24ZNt3GUzsbtMoc0jYsN75x0A8oOSm6SbM7erhzuost0//RrDpgwn+2I84LfvkF
 "desde": 1
 },
 {
+"caminho": "mods/abismo-ambiente-1.0.0.jar",
+"tamanho": 2391393,
+"sha512": "8661f5c6c2a779b3b9f14e2b8b1fd27722b43144e8949d551cceb510ff0605cbbc2e5aa4d880da477edd0926e5d8288a0ff39c7784a614507ef24ab872636695",
+"links": [
+"arquivos/8661f5c6c2a779b3/abismo-ambiente-1.0.0.jar"
+],
+"ids": [
+"abismo_ambiente"
+],
+"desde": 12
+},
+{
 "caminho": "mods/abismo-atualizador-1.0.0.jar",
 "tamanho": 85797,
 "sha512": "4ac625b85e4f8d6345d38c6ed99ce5a14344d271e89df8b95de0cde610c8a7d80b0120c94863f8355a576db9a982bf7c01b5ccb55e7fa401eeb03604c8c90c4e",
@@ -11743,16 +11768,16 @@ FztRc0tU5zhqe3QnJ24ZNt3GUzsbtMoc0jYsN75x0A8oOSm6SbM7erhzuost0//RrDpgwn+2I84LfvkF
 "desde": 11
 },
 {
-"caminho": "mods/abismo-cenas-1.10.0.jar",
-"tamanho": 6019218,
-"sha512": "6aabc718def7a850cb81551e6cbef5c1ae9b51cb718c75d2160e6878151caf679bb90802672dec4009e9252b18d034890c27298624cc17d22276e5bd73d723c9",
+"caminho": "mods/abismo-cenas-1.12.1.jar",
+"tamanho": 6104227,
+"sha512": "bdabfe46a2ebbf526abea0fa619f708d7616a645daac91c0248fc0b5d76dae57c885b3f6624b25815b3a464f7f6a1e8825e1dc6c2811bb7b2cc2e00f1237b9e4",
 "links": [
-"arquivos/6aabc718def7a850/abismo-cenas-1.10.0.jar"
+"arquivos/bdabfe46a2ebbf52/abismo-cenas-1.12.1.jar"
 ],
 "ids": [
 "abismo_cenas"
 ],
-"desde": 7
+"desde": 12
 },
 {
 "caminho": "mods/abismo-leve-1.2.0.jar",
@@ -11779,16 +11804,28 @@ FztRc0tU5zhqe3QnJ24ZNt3GUzsbtMoc0jYsN75x0A8oOSm6SbM7erhzuost0//RrDpgwn+2I84LfvkF
 "desde": 3
 },
 {
-"caminho": "mods/abismo-porta-1.0.0.jar",
-"tamanho": 42867,
-"sha512": "fa98734e9cfefe6c800d1b8cfb03bb0dbc39b7b6e7592df9e69307e8dfefd788211395fe73db768cb138492cb5205309a415f1df8918588d47384a96565a1e68",
+"caminho": "mods/abismo-pecas-1.0.0.jar",
+"tamanho": 429491,
+"sha512": "676f392b7af94839e205f282af3f1ca9df848e91a85c37c7a93e112764f4a4336c0df5da52f3f1483baacf5668a186c32b3d25d3cfbb7f9d2f95cbe543213045",
 "links": [
-"arquivos/fa98734e9cfefe6c/abismo-porta-1.0.0.jar"
+"arquivos/676f392b7af94839/abismo-pecas-1.0.0.jar"
+],
+"ids": [
+"abismo_pecas"
+],
+"desde": 12
+},
+{
+"caminho": "mods/abismo-porta-1.1.0.jar",
+"tamanho": 81642,
+"sha512": "18a4dd6f513ea345a1a8f83df509b7ada02ff6374765af1a5ed887769939e9c1c05e914400363cb59fc0b3d33f5d49bc9a5158a5e1366c1dffbd149dafa97666",
+"links": [
+"arquivos/18a4dd6f513ea345/abismo-porta-1.1.0.jar"
 ],
 "ids": [
 "abismo_porta"
 ],
-"desde": 6
+"desde": 12
 },
 {
 "caminho": "mods/Abismo_Veios_1.3.1.jar",
@@ -13918,6 +13955,10 @@ FztRc0tU5zhqe3QnJ24ZNt3GUzsbtMoc0jYsN75x0A8oOSm6SbM7erhzuost0//RrDpgwn+2I84LfvkF
 "sha512": "b4cecd029922b8bea47e56b3a2b83dccbb34591c6c5308efcd79cde478166032f4098c60ca2aad0207fcfdca71f938c5b788159fd7f52861c57e84cf1fcdc1a5"
 },
 {
+"caminho": "mods/abismo-cenas-1.10.0.jar",
+"sha512": "6aabc718def7a850cb81551e6cbef5c1ae9b51cb718c75d2160e6878151caf679bb90802672dec4009e9252b18d034890c27298624cc17d22276e5bd73d723c9"
+},
+{
 "caminho": "mods/abismo-cenas-1.6.2.jar",
 "sha512": "ec0974735115fca5e7e7f76a59af9f2b150fc6b8442deeccef58074137f0a5be847e9d7121f66c03bce0b64a374de3232f4dbe1b21603eec495a1e0f180fe2d7"
 },
@@ -13944,6 +13985,10 @@ FztRc0tU5zhqe3QnJ24ZNt3GUzsbtMoc0jYsN75x0A8oOSm6SbM7erhzuost0//RrDpgwn+2I84LfvkF
 {
 "caminho": "mods/abismo-nevoa-1.3.0.jar",
 "sha512": "3b21630587706c962d53ef58117524ff53218f5022280292b04d85f83d0451cbc1a3ea8e89d4bc250b0f4b38c6393d54091cccb73113d4d143812a00f7a81e12"
+},
+{
+"caminho": "mods/abismo-porta-1.0.0.jar",
+"sha512": "fa98734e9cfefe6c800d1b8cfb03bb0dbc39b7b6e7592df9e69307e8dfefd788211395fe73db768cb138492cb5205309a415f1df8918588d47384a96565a1e68"
 },
 {
 "caminho": "mods/exposure-neoforge-1.21.1-1.9.21.jar",
