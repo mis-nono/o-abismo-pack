@@ -1,13 +1,13 @@
-cMiQgpCh3hS2rEygHw0dqCFIVnxqS3RhqHygja/zPHGqaWwIelXdYqjBcgKX2BVAaOB5E5AVBHwJngPCVqGvDA==
+mtNk5kEPXovsNO5tYFF7Kygkh4MK3XCFXjzvWZxPuCq0iont5Bf+u08er6dJP6uBsf2ywdJuboXxRiPjg9lRCQ==
 {
 "formato": 1,
-"serie": 15,
-"versao": "0.41.0",
-"emitida": 1798682499,
-"vence": 1798855299,
+"serie": 16,
+"versao": "0.41.1",
+"emitida": 1798724489,
+"vence": 1798897289,
 "cofre": {
-"link": "servidor/4f2771ed0a281d14.cofre",
-"tamanho": 40590976,
-"sha512": "4f2771ed0a281d143ef663e19dbe6ad28049d5ef5dbde6e087fc6d35a3abbfaf04594cb037635c6ae93e8e92cf940c6538faa75aa3c7152ff2b4bca4a94259ec"
+"link": "servidor/ac77d3f1ffc7cfba.cofre",
+"tamanho": 40632084,
+"sha512": "ac77d3f1ffc7cfba1b7536ceeb2c02d8327ab0399b79a1a04eb6914321ea0be363bee06a8b17dd269f93ac67618b987b78f17b7153e32e2995f884386245f56e"
 }
 }
